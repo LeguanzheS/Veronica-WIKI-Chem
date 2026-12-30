@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "ddb78e25f5bb7c79cd7e8e261057ae14ae699c3f7b9e5b1fe17f644a983af24e",
+  "patch_id": "0001",
+  "page_id": "regioselective-borylation.md",
+  "time": "2026-12-15T21:04:47.824Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: regioselective-borylation.md\ntitle: 区域选择性硼化\naliases:\n  - 硼化区域选择性\nkeywords:\n  - 位置异构体\n  - 合成路线与多共振骨架构建\n---\n\n# 区域选择性硼化\n\n## 简介\n\n::: wiki-intro\n同一前体存在多个可反应位置时，不同位置形成碳硼键的倾向决定区域选择性。区分产物时先确认成键位置，再比较分离产率。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：位置异构体[^1]\n:::\n\n## 大环内外的成键位置\n\nACCz 产生 in-B-ACCz 与 ex-B-ACCz，研究以单晶结构区分内硼化和外硼化。发光颜色可以辅助比较，最终归属依赖结构证据。[^1]\n\n## 桥接单元的空间约束\n\n23cIC 系列以电子效应和位阻调节多个反应位点。比较 Tbu-exo 和 Ad-tph-endo 时，外围基团也有改变，光谱差异不能全部归于关环方向。[^2]\n\n::: wiki-related\n- [[synthesis-strategies|合成路线与多共振骨架构建]]\n- [[keshri-2025-accz|ACCz 的内外硼化与紫蓝光对照]]\n- [[fan-2026-23cic-borylation|23cIC 多位点硼化得到 exo 绿光和 endo 圆偏振黄光]]\n:::\n\n::: wiki-sources\n[^1]: ACCz 的内外硼化与紫蓝光对照，[电子页 2，Fig. 1](../raw/imports/papers/keshri-2025-accz.pdf#page=2)。\n[^2]: 23cIC 多位点硼化得到 exo 绿光和 endo 圆偏振黄光，[电子页 2，吲哚咔唑构型与多位点硼化设计](../raw/imports/papers/fan-2026-23cic-borylation.pdf#page=2)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:47.973Z"
+}

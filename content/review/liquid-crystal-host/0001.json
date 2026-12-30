@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "a3c469c32056433b998e712a692966b50a534ee887ee288eeeee1c3ec501cac1",
+  "patch_id": "0001",
+  "page_id": "liquid-crystal-host.md",
+  "time": "2026-12-15T21:04:37.788Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: liquid-crystal-host.md\ntitle: 液晶发光主体\naliases:\n  - 柱状液晶主体\n  - Liquid-crystalline host\nkeywords:\n  - 介相\n  - 取向\n  - 主体敏化\n---\n\n# 液晶发光主体\n\n## 简介\n\n::: wiki-intro\n液晶主体在特定条件下具有一定程度的取向或位置有序性。用作发光层基质时，还需检查主体吸收激发光后能否向客体传能。[^1]\n:::\n\n::: wiki-infobox\n- 配方角色：承载客体的液晶材料[^1]\n:::\n\n## 同样浓度下的谱宽差异\n\n[[knoller-2024-lc-host-bczbn|BCzBN 掺杂的柱状液晶体系]]固定 1 wt% 客体。LC1、LC4、LC8 和 LC12 中的半峰宽依次为 47、42、14 和 15 nm。作者据激发主体后以客体为主的发射讨论 Förster 转移。[^1][^2]\n\n## 怎样同时考察效率\n\nLC4 的 PLQY 为 68%，LC8 和 LC12 分别为 41% 与 44%。窄带组的量子产率并未同步提高。另需区分液晶主体与[[knoller-2024-bon-lc-excimer|自身形成液晶相的 BON-LC 发射体]]，后者在纯膜中还出现宽带发光。[^2][^3][^4]\n\n::: wiki-related\n- [[horizontal-dipole|发光跃迁偶极取向]]\n- [[forster-radius|Förster 半径]]\n:::\n\n::: wiki-sources\n[^1]: 液晶主体中的 BCzBN 窄带发光，[原文电子页 1](../raw/imports/papers/knoller-2024-lc-host-bczbn.pdf#page=1)。\n[^2]: 液晶主体中的 BCzBN 窄带发光，[原文电子页 6，Table 1](../raw/imports/papers/knoller-2024-lc-host-bczbn.pdf#page=6)。\n[^3]: BON-LC 的柱状液晶相及激基缔合物发光，[原文电子页 1](../raw/imports/papers/knoller-2024-bon-lc-excimer.pdf#page=1)。\n[^4]: BON-LC 的柱状液晶相及激基缔合物发光，[原文电子页 3，Figure 2 与光谱讨论](../raw/imports/papers/knoller-2024-bon-lc-excimer.pdf#page=3)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:37.927Z"
+}

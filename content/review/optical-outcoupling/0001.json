@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "125b1d34812744c182ee10382a1d11ffa686901fc44c75d40b0acdb7ffd88a74",
+  "patch_id": "0001",
+  "page_id": "optical-outcoupling.md",
+  "time": "2026-12-15T21:01:52.491Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: optical-outcoupling.md\ntitle: OLED 光取出效率\naliases:\n  - 出光效率\n  - Light outcoupling efficiency\nkeywords:\n  - 微腔\n  - 角分布\n  - 光学损失\n---\n\n# OLED 光取出效率\n\n## 简介\n\n::: wiki-intro\n光取出效率表示内部产生的光子中有多少离开器件进入外部空间。发光偶极方向、薄膜堆叠和界面形貌都会影响光的传播。[^1]\n:::\n\n::: wiki-infobox\n- 考察对象：内部产生的光子向器件外部的传输[^1]\n:::\n\n## 起伏结构能带来多少增益\n\n[[kim-gicl-top|顶发射微腔对照]]里，平面 P-O2 和起伏 G-O2 的平均峰值 EQE 分别为 34.2% 与 68.2%，约相差两倍。这里的两倍是外量子效率比值。若要据此反推光取出效率比，还需检验内部发光效率是否相同。[^1][^2]\n\n## 增益与滚降是否同步\n\n同一组在 1,000 cd/m² 的相对滚降从 2.7% 增至 4.6%。起伏器件有更高的峰值，也有更大的相对降幅。评估实际输出时，可同时比较工作亮度下的效率和角分布。[^1]\n\n::: wiki-related\n- [[horizontal-dipole|发光跃迁偶极取向]]\n- [[top-emission-width-gain|顶发射把谱带压得更窄，电流效率就提高得更多吗？]]\n:::\n\n::: wiki-sources\n[^1]: 顶发射微腔的缓坡起伏结构能否同时改善出光和滚降，[电子页 9，成对器件峰值与滚降](../raw/imports/papers/kim-gicl-top.pdf#page=9)。\n[^2]: 顶发射微腔的缓坡起伏结构能否同时改善出光和滚降，[电子页 12，跨发光体系比较边界](../raw/imports/papers/kim-gicl-top.pdf#page=12)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:01:52.557Z"
+}

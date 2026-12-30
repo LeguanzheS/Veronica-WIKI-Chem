@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "33e7e7d6437dd6988ac1fd102e95e7f27f187489d57433e1cbd258081f57f65b",
+  "patch_id": "0001",
+  "page_id": "green-cavity-lt80.md",
+  "time": "2026-12-15T21:11:38.961Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: green-cavity-lt80.md\ntitle: BN-Tpl-Ph 的 409、422 和 4012 小时能放在同一张寿命榜上吗？\naliases:\n  - 绿光微腔寿命口径\nkeywords:\n  - BN-Tpl-Ph\n  - 微腔\n  - LT80\n---\n\n# BN-Tpl-Ph 的 409、422 和 4012 小时能放在同一张寿命榜上吗？\n\n## 简介\n\n::: wiki-intro\n409 h 和 422 h 虽然接近，初始亮度却相差五倍。真正可先比较的是同在 5,000 cd/m² 起测的两个三元器件。\n:::\n\n::: wiki-infobox\n- 研究对象：BN-Tpl-Ph\n- 对照内容：绿光微腔寿命口径\n:::\n\n## 先拆开实测和计算\n\nDMIC-TRZ 中均掺 3 wt% 发射体，三元器件另含 10 wt% Ir(ppy)₃。表内寿命终点统一为 LT80。 数据取自[[liu-2026-bn-tpl-ph|BN-Tpl-Ph 的绿光底发射与顶发射微腔对照]]。[^1]\n\n| 架构 | 实测初始亮度（cd/m²） | 实测（h） | 外推到 1,000 cd/m²（h） |\n|---|---:|---:|---:|\n| 底发射二元 | 1000 | 422 | — |\n| 底发射三元 | 5000 | 240 | 4012 |\n| 顶发射三元 | 5000 | 409 | — |\n\n## 只比较条件相同的两行\n\n三元顶发射与底发射的实测寿命比约为 1.70。底发射三元的 4012 h 则按指数 1.75 从 240 h 推得。拿 4012 与 409 直接相除，会把亮度换算与架构效应混在一起。[^1]\n\n## 结论的适用范围\n\n要验证二元与三元器件在低亮度下的差别，可在初始 1,000 cd/m² 下直接补测三元器件，并将实测曲线与外推值并列。\n\n::: wiki-related\n- [[top-emitting-oled|顶发射 OLED]]\n- [[lifetime-extrapolation|OLED 亮度加速寿命外推]]\n:::\n\n::: wiki-sources\n[^1]: BN-Tpl-Ph 的绿光底发射与顶发射微腔对照，[主文电子页 7](../raw/imports/papers/liu-2026-bn-tpl-ph.pdf#page=7)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:11:39.024Z"
+}

@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "7ef3ac8e92ff8a31f1638c83b4ae9919fba7d60e8b37661babd33932500ea1e2",
+  "patch_id": "0001",
+  "page_id": "electronic-correlation.md",
+  "time": "2026-12-15T21:04:43.542Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: electronic-correlation.md\ntitle: 电子相关与双激发\naliases:\n  - 双激发成分\nkeywords:\n  - 激发态计算\n  - 单重态与三重态能隙\n---\n\n# 电子相关与双激发\n\n## 简介\n\n::: wiki-intro\n电子相关描述平均场以外电子运动的相互影响。双激发指相对于参考组态有两个电子改变占据，处理这类组态的能力会影响激发能的相对位置。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：激发态计算[^1]\n:::\n\n## SCS-CC2 的能隙误差\n\nHall 等报告 SCS-CC2 对能隙的平均绝对偏差为 0.04 eV，将改善与部分纳入双激发联系起来。[^1]\n\n## 混合参考方法的对照\n\n50 种 MR 发光体的自旋翻转研究也考察双激发对线性响应方法的影响。判断改进时要分别查看 S₁、T₁ 的偏差，两态同向偏移可能在作差后抵消。[^2]\n\n::: wiki-related\n- [[singlet-triplet-gap|单重态与三重态能隙]]\n- [[hall-2022-correlation|MR-TADF 激发态计算的电子相关基准]]\n- [[mrsf-2024-mr-energetics|混合参考自旋翻转 TDDFT 的 50 个多重共振发光体基准]]\n:::\n\n::: wiki-sources\n[^1]: MR-TADF 激发态计算的电子相关基准，[本地手稿电子页 15，Table 1 及前段](../raw/imports/papers/hall-2022-correlation.pdf#page=15)。\n[^2]: 混合参考自旋翻转 TDDFT 的 50 个多重共振发光体基准，[原件电子页 6，Discussion and conclusions，方法和样本](../raw/imports/papers/mrsf-2024-mr-energetics.pdf#page=6)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:43.673Z"
+}

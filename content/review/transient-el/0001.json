@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "c743546ac8873ef9ae07b9bbabb0af7c21ebc0d9a23acb840c39d178006d9012",
+  "patch_id": "0001",
+  "page_id": "transient-el.md",
+  "time": "2026-12-15T21:04:41.490Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: transient-el.md\ntitle: 瞬态电致发光\naliases:\n  - 瞬态 EL\n  - Transient electroluminescence\nkeywords:\n  - 电压脉冲\n  - 载流子积累\n  - 复合动力学\n---\n\n# 瞬态电致发光\n\n## 简介\n\n::: wiki-intro\n瞬态电致发光记录电驱动改变前后器件的发光强度随时间的变化。电荷输运、积累与激子衰减都可能参与瞬态信号。[^1]\n:::\n\n::: wiki-infobox\n- 观测量：电驱动变化时的光强响应[^1]\n:::\n\n## 怎样解释发光尖峰\n\n[[altankhuyag-mqp-host-stability|MQP 主体系列]]固定 1 wt% ν-DABNA 和 20 wt% HDT-1。作者将 3mqp 的较浅 HOMO 及较弱的瞬态发光尖峰与较少的载流子积累联系起来。该组的峰值效率、工作效率、寿命分别由 1mqp、4mqp、3mqp 领先。[^1][^2][^3]\n\n## 怎样交叉检验\n\n[[fan-2025-fmo-blue|CzDB 氰基取代系列]]将瞬态 EL 与单载流子器件和阻抗谱并列。先检查电流变化是否集中于某一载流子，再解释尖峰，有助于区分电荷效应和发光分子本身的衰减。[^4]\n\n::: wiki-related\n- [[single-carrier-device|单载流子器件]]\n- [[carrier-trapping|敏化器件中的载流子俘获]]\n:::\n\n::: wiki-sources\n[^1]: Altankhuyag 等 · 烃类主体的载流子积累与蓝光寿命，[电子页 8，器件结构与主体能级](../raw/imports/papers/altankhuyag-mqp-host-stability.pdf#page=8)。\n[^2]: Altankhuyag 等 · 烃类主体的载流子积累与蓝光寿命，[电子页 14，瞬态电致发光解释](../raw/imports/papers/altankhuyag-mqp-host-stability.pdf#page=14)。\n[^3]: Altankhuyag 等 · 烃类主体的载流子积累与蓝光寿命，[电子页 13，表 2 与图中初始亮度](../raw/imports/papers/altankhuyag-mqp-host-stability.pdf#page=13)。\n[^4]: 氰基取代调节深蓝超荧光器件的能级和载流子俘获，[电子页 5，Fig. 3 的能级、单载流子与 EL 对照](../raw/imports/papers/fan-2025-fmo-blue.pdf#page=5)、[电子页 6，Fig. 4 的稳定性条件](../raw/imports/papers/fan-2025-fmo-blue.pdf#page=6)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:41.629Z"
+}

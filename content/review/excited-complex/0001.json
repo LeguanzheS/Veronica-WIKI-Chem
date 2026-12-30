@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "8cfbb69c6a59f15c5e6f2a3edac1321ab260146ab5fc5cdfffb2e9baae1fa1e7",
+  "patch_id": "0001",
+  "page_id": "excited-complex.md",
+  "time": "2026-12-15T21:01:51.519Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: excited-complex.md\ntitle: 激基复合物\naliases:\n  - Exciplex\n  - 激发态复合物\nkeywords:\n  - 供体\n  - 受体\n  - 敏化主体\n---\n\n# 激基复合物\n\n## 简介\n\n::: wiki-intro\n激基复合物是不同分子在激发状态下形成的复合物。发光层中形成激基复合物的组分与最终发光的组分可能不同。[^1]\n:::\n\n::: wiki-infobox\n- 组分比例示例：两种主体按 1∶1 摩尔比混合[^1]\n:::\n\n## 怎样辨认配方中三种角色\n\n[[chen-2022-czobn-bn1|手性 CzOBN／POT2T 体系]]以 R 或 S 构型的 CzOBN 搭配 POT2T，两者按等摩尔混合，再加入 1 mol% BN1。作者用光谱和寿命讨论从激基复合物向 BN1 的能量转移，并将薄膜发光归于 BN1。[^1]\n\n## 同一峰位能分辨手性吗\n\n两组器件的 EL 峰都在 510 nm，半峰全宽均为 42 nm，电致发光不对称因子却呈相反符号。若只保留峰位和带宽，就会丢失两组器件的偏振差异。[^2]\n\n::: wiki-related\n- [[energy-transfer|能量转移、分子内级联与超荧光]]\n- [[el-dissymmetry|电致发光不对称因子]]\n:::\n\n::: wiki-sources\n[^1]: CzOBN 共主体敏化的 BN1 圆偏振电致发光，[电子页 4，能量转移和摩尔比](../raw/imports/papers/chen-2022-czobn-bn1.pdf#page=4)。\n[^2]: CzOBN 共主体敏化的 BN1 圆偏振电致发光，[电子页 5，Fig. 4 和 Table 2](../raw/imports/papers/chen-2022-czobn-bn1.pdf#page=5)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:01:51.598Z"
+}

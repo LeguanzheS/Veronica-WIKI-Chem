@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "5a3edd97210400b6f8b4f8cf114fa9dfcc35c0a081b45b4db0cfdf1abf470256",
+  "patch_id": "0001",
+  "page_id": "color-coordinates.md",
+  "time": "2026-12-15T21:01:50.567Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: color-coordinates.md\ntitle: CIE 色度坐标\naliases:\n  - CIE xy\n  - CIE 1931 色度坐标\nkeywords:\n  - 发光颜色\n  - 色纯度\n  - 电致发光\n---\n\n# CIE 色度坐标\n\n## 简介\n\n::: wiki-intro\nCIE xy 色度坐标通过两个归一化分量表示光的色度。坐标取决于光谱分布。只给一个峰位无法恢复整条光谱对应的坐标。[^1]\n:::\n\n::: wiki-infobox\n- 分量：x 与 y[^1]\n:::\n\n## 怎样保留一组完整记录\n\n[[luo-dpabn-icz|D-DPABN-ICz 器件]]给出的电致发光峰为 445 nm、半峰全宽为 27 nm、色度坐标为 (0.153, 0.055)。表中另有 10 与 100 cd/m² 两档工作效率，不能把色度分量 y 读成亮度。[^1]\n\n## 正文与表格不一致时\n\n[[kang-2024-nbisicz|NBisICz-PCz 与 NBisICz-DPA 磷光敏化器件]]在 Table 3 的 CIE y 分别为 0.076 与 0.085，正文为 0.070 与 0.083。做颜色筛选时应给出所用版本，保留另一处异文，避免在临界值附近误判。[^2][^3]\n\n::: wiki-related\n- [[半峰全宽]]\n- [[white-emission-layer|白光 OLED 的发光层分区]]\n:::\n\n::: wiki-sources\n[^1]: Luo 等 · DPABN-ICz 的深蓝发光与低亮度滚降，[电子页 7，表 2 与结论](../raw/imports/papers/luo-dpabn-icz.pdf#page=7)。\n[^2]: NBisICz 蓝光的三重态融合与磷光敏化，[电子页 8，Table 3，浓度、效率和 LT60](../raw/imports/papers/kang-2024-nbisicz.pdf#page=8)。\n[^3]: NBisICz 蓝光的三重态融合与磷光敏化，[电子页 9，Fig. 8，光谱和正文](../raw/imports/papers/kang-2024-nbisicz.pdf#page=9)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:01:50.629Z"
+}

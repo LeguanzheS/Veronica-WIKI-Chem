@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "4ed9a9b59031b64f1250048f6df9293d8e2e6dad3e738d4616a8e6105ef51d4a",
+  "patch_id": "0001",
+  "page_id": "dbadczph-host-dose.md",
+  "time": "2026-12-15T21:11:38.335Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: dbadczph-host-dose.md\ntitle: DBADCzPh 的掺量从 6% 加倍到 12%，两种主体都能换来更多高亮输出吗？\naliases:\n  - 同一发射体的浓度响应\nkeywords:\n  - DBADCzPh\n  - PPF\n  - mCBP\n  - 掺杂比例\n---\n\n# DBADCzPh 的掺量从 6% 加倍到 12%，两种主体都能换来更多高亮输出吗？\n\n## 简介\n\n::: wiki-intro\n两种主体的峰值效率都上升，但在 1,000 cd/m² 下，只有 PPF 组的效率提高。\n:::\n\n::: wiki-infobox\n- 研究对象：DBADCzPh\n- 对照内容：同一发射体的浓度响应\n:::\n\n## 比较同一跨度的掺量变化\n\n取直接发光器件的两个掺量，以同一主体内的差值分析响应方向。掺量按质量计，工作 EQE 取 1,000 cd/m²。 数据取自[[barman-2025-dbadczph|DBACzPh／DBADCzPh 的双主体和水平取向]]。[^1]\n\n| 主体 | 6 wt% 峰值 EQE（%） | 12 wt% 峰值 EQE（%） | 6 wt% 工作 EQE（%） | 12 wt% 工作 EQE（%） |\n|---|---:|---:|---:|---:|\n| mCBP | 14.5 | 21.0 | 5.8 | 4.8 |\n| PPF | 23.7 | 42.5 | 9.6 | 13.5 |\n\n## 两条浓度响应线相差多少\n\n在工作点，mCBP 组下降 1.0 个百分点，PPF 组上升 3.9 个百分点。两条响应的差为 4.9 个百分点。仅独立报告各主体的最佳值会隐藏这一差异。[^1]\n\n## 结论的适用范围\n\n若继续提高掺量，应检查 15 wt% 的读数和匹配薄膜的光物理。不能把一个掺量下的薄膜量子产率直接分配给整个器件浓度序列。\n\n::: wiki-related\n- [[concentration-quenching|掺杂浓度、光谱展宽与效率猝灭]]\n- [[oled-rolloff|OLED 外量子效率滚降]]\n:::\n\n::: wiki-sources\n[^1]: DBACzPh／DBADCzPh 的双主体和水平取向，[主文电子页 12](../raw/imports/papers/barman-2025-dbadczph.pdf#page=12)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:11:38.414Z"
+}

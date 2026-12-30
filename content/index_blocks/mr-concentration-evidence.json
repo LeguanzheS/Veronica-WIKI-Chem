@@ -1,0 +1,15 @@
+{
+  "block_id": "mr-concentration-evidence",
+  "title": "浓度升高时的快衰减，是三重态回收还是损失加速？",
+  "title_page_id": "concentration-rate-paradox.md",
+  "groups": [
+    {
+      "members": [
+        "gan-2026-pendulum-bn.md",
+        "tsagaantsooj-2025-czbn-lasing.md",
+        "guo-2025-4tcz2b.md",
+        "chen-2025-dbsebn.md"
+      ]
+    }
+  ]
+}

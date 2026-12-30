@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "b3301a7cebda71ebf37f2d5947caa8a3a333d9f7b967df59cdde8ca9fb60a8a0",
+  "patch_id": "0001",
+  "page_id": "angular-eqe.md",
+  "time": "2026-12-15T21:01:50.133Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: angular-eqe.md\ntitle: 外量子效率的角积分修正\naliases:\n  - 角积分 EQE\n  - Angular integration of EQE\nkeywords:\n  - 角分布\n  - 外量子效率\n  - 出光\n---\n\n# 外量子效率的角积分修正\n\n## 简介\n\n::: wiki-intro\n角积分修正利用器件在不同方向上的发光强度估计总出光。只测一个方向时，换算总光通量会依赖对发光角分布的假设。[^1]\n:::\n\n::: wiki-infobox\n- 比较基准：同一器件与亮度[^1]\n:::\n\n## 一台器件的两套结果\n\n[[lee-2023-dba-dad|DBA-DTMCz 敏化 ν-DABNA 的器件]]给出峰值 EQE 43.9%，角积分后为 42.2%。在 1,000 cd/m² 下，原表值和修正值分别为 37.5% 与 35.9%。括号内外的数值来自同一器件。[^1][^2]\n\n## 怎样计算效率保持率\n\n以工作亮度下 EQE 除以峰值 EQE，原表数据得到 37.5 ÷ 43.9 ≈ 85.4%，修正数据得到 35.9 ÷ 42.2 ≈ 85.1%。把修正后的工作亮度值除以未修正的峰值会得到约 81.8%，多算了一部分滚降。[^2]\n\n::: wiki-related\n- [[外量子效率]]\n- [[oled-rolloff|OLED 外量子效率滚降]]\n:::\n\n::: wiki-sources\n[^1]: DBA-DmICz／DBA-DTMCz 敏化 ν-DABNA 的角积分效率，[电子页 6，角积分处理和超荧光谱带](../raw/imports/papers/lee-2023-dba-dad.pdf#page=6)。\n[^2]: DBA-DmICz／DBA-DTMCz 敏化 ν-DABNA 的角积分效率，[电子页 7，Table 2，原表及括号内修正 EQE](../raw/imports/papers/lee-2023-dba-dad.pdf#page=7)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:01:50.194Z"
+}

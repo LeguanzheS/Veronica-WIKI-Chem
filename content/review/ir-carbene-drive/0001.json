@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "25fba8c2f8e9a36ee9dd225ca69999343494a8da5ccb296be628b133533376c2",
+  "patch_id": "0001",
+  "page_id": "ir-carbene-drive.md",
+  "time": "2026-12-15T21:11:39.342Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: ir-carbene-drive.md\ntitle: f-ct9a 的开启电压相同，能否省掉高亮浓度扫描？\naliases:\n  - 铱卡宾开启电压与高亮筛选\nkeywords:\n  - f-ct9a\n  - 开启电压\n  - 高亮效率\n  - 驱动窗口\n---\n\n# f-ct9a 的开启电压相同，能否省掉高亮浓度扫描？\n\n## 简介\n\n::: wiki-intro\n四种掺量均在 2.6 V 开启，最高工作效率对应的掺量却随亮度改变。\n:::\n\n::: wiki-infobox\n- 研究对象：f-ct9a\n- 对照内容：铱卡宾开启电压与高亮筛选\n:::\n\n## 把两个高亮档放在同一行\n\n采用器件 I 的直接磷光发光层，混合主体 SiCzCz 与 SiTrzCz2 配比 65∶35。下表三个效率列均为 EQE（%）。 数据取自[[wu-2024-ir-ct9-cyano|氰基取代铱卡宾 f-ct9a–c 与 ν-DABNA 磷光敏化]]。[^1]\n\n| f-ct9a 质量分数 | 峰值 | 1,000 cd/m² | 5,000 cd/m² |\n|---|---:|---:|---:|\n| 10% | 23.9 | 17.8 | 15.1 |\n| 15% | 23.8 | 19.4 | 16.8 |\n| 20% | 25.9 | 20.0 | 16.1 |\n| 25% | 22.7 | 18.0 | 15.5 |\n\n## 提高到 5,000 cd/m² 的代价\n\n从 1,000 到 5,000 cd/m²，15% 组减少 2.6 个百分点，20% 组减少 3.9 个百分点。两者排序因此反转。相同开启电压只说明低亮区达到判据时的电压一致。[^1]\n\n## 结论的适用范围\n\n若准备把 f-ct9a 用作敏化剂，还要加入终端后重测这一序列。这里的直接磷光结果只能帮助选定下一轮扫描范围。\n\n::: wiki-related\n- [[oled-rolloff|OLED 外量子效率滚降]]\n- [[power-efficacy|OLED 功率效率]]\n:::\n\n::: wiki-sources\n[^1]: 氰基取代铱卡宾 f-ct9a–c 与 ν-DABNA 磷光敏化，[主文电子页 7](../raw/imports/papers/wu-2024-ir-ct9-cyano.pdf#page=7)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:11:39.403Z"
+}

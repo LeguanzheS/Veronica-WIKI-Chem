@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "94f03300af1f6916e4323bdd9a9f2ec3a34d0d10eaa8cd5e8a562b8c392348fa",
+  "patch_id": "0001",
+  "page_id": "prediction-error.md",
+  "time": "2026-12-15T21:04:47.103Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: prediction-error.md\ntitle: 平均绝对误差与参照数据\naliases:\n  - MAE\nkeywords:\n  - 计算基准\n  - 分子模型的分组留出验证\n---\n\n# 平均绝对误差与参照数据\n\n## 简介\n\n::: wiki-intro\n平均绝对误差是每个预测值与相应参照值之差的绝对值的算术平均，单位与目标性质相同。比较模型时需要同时核对样本、参照来源和物理量定义。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：计算基准[^1]\n:::\n\n## 参照不同的两组数值\n\nSOGCN 手稿报告能隙 MAE 为 0.037 eV，参照中混有实验与计算数据。另列的 0.051 eV 对应理论计算相对实验的偏差，两数相减不能直接表示模型改善幅度。[^1][^2]\n\n## 怎样处理原文术语差异\n\n五种发射体的计算校验中，0.026 eV 在正文与摘要中分别称作平均绝对差和标准差。前者衡量偏差大小，后者描述分散程度。复用前宜从逐项数据重算并保留两处说法。[^3][^4]\n\n::: wiki-related\n- [[grouped-validation|分子模型的分组留出验证]]\n- [[li-2024-sogcn-mr220-manuscript|SOGCN 与 MR220 的性质预测及设计分子验证]]\n- [[sanyam-2023-ccsd-screening|五个实测发射体校验与十五个计算候选]]\n:::\n\n::: wiki-sources\n[^1]: SOGCN 与 MR220 的性质预测及设计分子验证，[原件电子页 1，摘要](../raw/imports/papers/li-2024-sogcn-mr220-manuscript.pdf#page=1)。\n[^2]: SOGCN 与 MR220 的性质预测及设计分子验证，[原件电子页 18，结论与计算参照](../raw/imports/papers/li-2024-sogcn-mr220-manuscript.pdf#page=18)。\n[^3]: 五个实测发射体校验与十五个计算候选，[原文电子页 5](../raw/imports/papers/sanyam-2023-ccsd-screening.pdf#page=5)。\n[^4]: 五个实测发射体校验与十五个计算候选，[原文电子页 1](../raw/imports/papers/sanyam-2023-ccsd-screening.pdf#page=1)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:47.243Z"
+}

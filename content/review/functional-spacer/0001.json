@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "f931d46f18f7a83f4092ad48290320da56674924792919e4fcedc4c885ba668b",
+  "patch_id": "0001",
+  "page_id": "functional-spacer.md",
+  "time": "2026-12-15T21:04:36.198Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: functional-spacer.md\ntitle: 发光层功能间隔层\naliases:\n  - 功能间隔层\n  - Functional spacer\nkeywords:\n  - 载流子复合区\n  - 界面调控\n  - 超荧光\n---\n\n# 发光层功能间隔层\n\n## 简介\n\n::: wiki-intro\n功能间隔层插在主发光层与邻层之间，改变界面附近的材料组成。间隔层本身也可能含发光客体，因此必须单独标明配方。[^1]\n:::\n\n::: wiki-infobox\n- 结构变量：间隔层的位置、配方与厚度[^1]\n:::\n\n## 如何找到只增加一层的对照\n\n[[tang-2024-hbnco-spacer|h-BNCO 器件]]的 D3 在 PIC-TRZ2 和 h-BNCO 之外加入 8 wt% 4CzIPN。D4 又在三元层与 SF3-TRZ 之间插入 5 nm 的 PIC-TRZ2／1 wt% h-BNCO 层。直接比较 D3 和 D4 能保留原有的敏化配方。[^1][^2]\n\n## 如何计算寿命增量\n\nD3、D4 在初始 1,000 cd/m² 下的 LT95 分别为 322 与 437 h，差值为 115 h。D1 只有 46 h，但从 D1 到 D4 还换了主体并引入敏化剂，不能将全部增量归给间隔层。[^3]\n\n::: wiki-related\n- [[hole-transport-layer|空穴传输层]]\n- [[oled-stability|OLED 运行寿命与降解证据]]\n:::\n\n::: wiki-sources\n[^1]: h-BNCO 的 4CzIPN 敏化与功能间隔层，[电子页 3，D1–D3 配方及 D2 口径](../raw/imports/papers/tang-2024-hbnco-spacer.pdf#page=3)。\n[^2]: h-BNCO 的 4CzIPN 敏化与功能间隔层，[电子页 6，Fig. 5，D4 功能间隔层和稳定性曲线](../raw/imports/papers/tang-2024-hbnco-spacer.pdf#page=6)。\n[^3]: h-BNCO 的 4CzIPN 敏化与功能间隔层，[电子页 7，Table 1，D1–D4 等亮度效率与 LT95](../raw/imports/papers/tang-2024-hbnco-spacer.pdf#page=7)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:36.328Z"
+}

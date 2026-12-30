@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "8592fe4e96f4dd6eab030461ed70ed87c996ab3f535740591698b1563e359f0f",
+  "patch_id": "0001",
+  "page_id": "oscillator-strength.md",
+  "time": "2026-12-15T21:01:52.626Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: oscillator-strength.md\ntitle: 振子强度\naliases:\n  - Oscillator strength\n  - 跃迁振子强度\nkeywords:\n  - 电子跃迁\n  - 跃迁强度\n  - 理论计算\n---\n\n# 振子强度\n\n## 简介\n\n::: wiki-intro\n振子强度 f 表示指定电子跃迁的相对强度。比较计算结果时，需保留初末态、计算构型与方法。[^1]\n:::\n\n::: wiki-infobox\n- 量纲：无量纲[^1]\n:::\n\n## 同一计算里的两个候选\n\n[[nikhitha-lr-sr-hybrid|A1 与 A3 的表 1]]给出 f 为 0.091 和 0.271，后者约是前者的三倍。两者的单三重态能隙也不同，不能用振子强度的倍数替代自旋转换速率之比。[^1][^2]\n\n## 筛选中怎样使用\n\n[[zhou-dqao-screen|74 个 DQAO 候选的计算筛选]]中，氮对位引入受体有利于提高振子强度、降低重组能，引入供体则更利于缩小单三重态能隙。评估这些候选时，可分列 f、能隙和重组能，再以实测发光量子产率检验筛选结果。[^3]\n\n::: wiki-related\n- [[光致发光量子产率]]\n- [[molecular-reorganization|分子内重组能]]\n:::\n\n::: wiki-sources\n[^1]: Nikhitha 与 Mondal · 混合长短程电荷转移的计算筛选，[电子页 5，表 1 能级与振子强度](../raw/imports/papers/nikhitha-lr-sr-hybrid.pdf#page=5)。\n[^2]: Nikhitha 与 Mondal · 混合长短程电荷转移的计算筛选，[电子页 8，表 2 模拟速率](../raw/imports/papers/nikhitha-lr-sr-hybrid.pdf#page=8)。\n[^3]: DQAO 的 74 个结构候选怎样筛选，[电子页 1，摘要，74 个目标与重组能近似](../raw/imports/papers/zhou-dqao-screen.pdf#page=1)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:01:52.697Z"
+}

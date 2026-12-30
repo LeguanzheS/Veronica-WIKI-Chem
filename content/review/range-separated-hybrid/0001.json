@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "0591d247568ae4254ec99c1f0697559aa3f0758475baf8652187400ffc68aa75",
+  "patch_id": "0001",
+  "page_id": "range-separated-hybrid.md",
+  "time": "2026-12-15T21:04:47.588Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: range-separated-hybrid.md\ntitle: 长程校正与范围分离参数\naliases:\n  - 范围分离泛函\nkeywords:\n  - 长程交换\n  - 电子相关与双激发\n---\n\n# 长程校正与范围分离参数\n\n## 简介\n\n::: wiki-intro\n范围分离泛函以电子间距离区分短程与长程交换。调节参数改变两种处理间的过渡尺度，最合适的设置依赖目标性质。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：长程交换[^1]\n:::\n\n## 从峰位到速率\n\n在 26 个给受体发射体中，调参改善了部分吸收和发射能，却没有同时改善所有能隙和跃迁速率。[^1][^2]\n\n## 起始轨道的影响\n\nKang 与 Kim 在所选 MR 体系中看好调参的 LC-ω*HPBE 与 STEOM-DLPNO-CCSD 组合。这个比较包含后续相关计算，单独使用起始泛函时需另行验证。[^3]\n\n::: wiki-related\n- [[electronic-correlation|电子相关与双激发]]\n- [[range-separation-benchmark|预测 TADF 性质时，何时值得调节长程校正参数]]\n- [[kang-2024-steom-benchmark|MR-TADF 激发态的 TDDFT 与 STEOM-DLPNO-CCSD 比较]]\n:::\n\n::: wiki-sources\n[^1]: 预测 TADF 性质时，何时值得调节长程校正参数，[电子页 1，摘要，26 个发射体与评估范围](../raw/imports/papers/range-separation-benchmark.pdf#page=1)。\n[^2]: 预测 TADF 性质时，何时值得调节长程校正参数，[电子页 11，结论，基态与激发态表现](../raw/imports/papers/range-separation-benchmark.pdf#page=11)。\n[^3]: MR-TADF 激发态的 TDDFT 与 STEOM-DLPNO-CCSD 比较，[原文电子页 4，Table 2；电子页 5 续见 Table 3](../raw/imports/papers/kang-2024-steom-benchmark.pdf#page=4)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:47.712Z"
+}

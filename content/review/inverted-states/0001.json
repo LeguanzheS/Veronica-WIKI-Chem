@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "effc179280cabcf3e65f8158abd79e9c45206f9d73b0e3f4f72a5fa4ffb73bac",
+  "patch_id": "0001",
+  "page_id": "inverted-states.md",
+  "time": "2026-12-15T21:04:44.860Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: inverted-states.md\ntitle: 单三重态能级反转\naliases:\n  - INVEST\nkeywords:\n  - 负能隙\n  - 单重态与三重态能隙\n---\n\n# 单三重态能级反转\n\n## 简介\n\n::: wiki-intro\n当最低激发单重态低于最低三重态时，按 E(S₁) − E(T₁) 定义的能隙为负。接近零的预测尤其需要检查电子相关方法和构型。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：负能隙[^1]\n:::\n\n## 方法敏感性\n\n线性扩展的 B/N 骨架中，部分候选出现负的垂直能隙。双杂化、EOM-CCSD 与 SCS-CC2 的比较可用于检查同一骨架的符号是否稳定。[^1][^2]\n\n## 反转幅度与速率\n\nA1 和 A3 的预测能隙依次为 −0.063 与 −0.014 eV，计算 kRISC 为 3.35 × 10⁶ 与 1.60 × 10⁷ s⁻¹。更深的倒置在这组计算中没有对应更快的转换。[^3][^4]\n\n::: wiki-related\n- [[singlet-triplet-gap|单重态与三重态能隙]]\n- [[pu-2023-bn-inverted-gap-preprint|线性扩展 B/N 骨架的反转能隙预测]]\n- [[nikhitha-lr-sr-hybrid|Nikhitha 与 Mondal · 混合长短程电荷转移的计算筛选]]\n:::\n\n::: wiki-sources\n[^1]: 线性扩展 B/N 骨架的反转能隙预测，[原文电子页 1](../raw/imports/papers/pu-2023-bn-inverted-gap-preprint.pdf#page=1)。\n[^2]: 线性扩展 B/N 骨架的反转能隙预测，[原文电子页 10，Table 1](../raw/imports/papers/pu-2023-bn-inverted-gap-preprint.pdf#page=10)。\n[^3]: Nikhitha 与 Mondal · 混合长短程电荷转移的计算筛选，[电子页 5，表 1 能级与振子强度](../raw/imports/papers/nikhitha-lr-sr-hybrid.pdf#page=5)。\n[^4]: Nikhitha 与 Mondal · 混合长短程电荷转移的计算筛选，[电子页 8，表 2 模拟速率](../raw/imports/papers/nikhitha-lr-sr-hybrid.pdf#page=8)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:44.984Z"
+}

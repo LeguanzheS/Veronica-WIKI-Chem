@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "2db3c497339803c877f52ed8412c30591ecfe1bd834b5252b971a57c0897da23",
+  "patch_id": "0001",
+  "page_id": "sfx-solvent-robustness.md",
+  "time": "2026-12-15T21:07:23.913Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: sfx-solvent-robustness.md\ntitle: 螺环连接互换带来的约 20 nm 调色，换溶剂后还在吗？\naliases:\n  - SFX-2BN 与 SFX-3BN 的光物理对照\nkeywords:\n  - SFX-2BN\n  - SFX-3BN\n  - PL 半峰全宽\n  - PL 峰值\n---\n\n# 螺环连接互换带来的约 20 nm 调色，换溶剂后还在吗？\n\n## 简介\n\n::: wiki-intro\n两种同分子式 SFX 异构体在三种溶剂里始终有 20–21 nm 的峰位差，半峰宽却明显受环境影响。\n:::\n\n::: wiki-infobox\n- 研究对象：SFX-2BN 与 SFX-3BN\n- 对照范围：正己烷、二氯甲烷、甲醇\n:::\n\n## SFX-2BN 和 SFX-3BN 的配对数据\n\n论文见[[li-2025-sfx-bn|SFX-2BN 与 SFX-3BN]]，结构可分别查看[SFX-2BN](/molecules/FIG-18375378ED7EB734)和[SFX-3BN](/molecules/LIB-098ED0E53E3D8A8C)。[^1]\n\nSFX-2BN 与 SFX-3BN 分别让氧处在硼和氮的对位。选取补充资料 Table S5 中三种溶剂下的发射光谱。\n\n| 条件 | 指标 | SFX-2BN | SFX-3BN | 来源 |\n|---|---|---:|---:|---|\n| 正己烷 | PL 半峰全宽（nm） | 18 | 20 | [^2] |\n| 正己烷 | PL 峰值（nm） | 446 | 467 | [^2] |\n| 二氯甲烷 | PL 半峰全宽（nm） | 29 | 33 | [^2] |\n| 二氯甲烷 | PL 峰值（nm） | 465 | 486 | [^2] |\n| 甲醇 | PL 半峰全宽（nm） | 33 | 38 | [^2] |\n| 甲醇 | PL 峰值（nm） | 460 | 480 | [^2] |\n\n两个结构的螺碳与氧在中心芳环上的连接互换。SFX-3BN 相对 SFX-2BN 的红移依次为 21、21、20 nm。正己烷至甲醇的半峰宽增量则分别为 15 和 18 nm。若目标是换环境后仍可区分两个发射峰，需要把谱带重叠也纳入评价。\n\n## 另一组异构体的溶剂响应\n\n4CzmICz／4CzpICz 在正己烷、二氯甲烷、乙腈中的峰位差依次为 29、29、20 nm。前两点相同不足以保证第三种溶剂也相同。对照数据见[[li-2026-4czicz|4CzmICz 与 4CzpICz]]。[^3]\n\n## 证据边界\n\n三种溶剂之间不止极性一个变量。可在相同吸光度下测量谱带积分重叠，并用独立溶剂组复核峰位差的稳定范围。\n\n::: wiki-sources\n[^1]: SFX-2BN 与 SFX-3BN，[补充资料电子页 21，Scheme 1, both full final positional-isomer structures](../raw/imports/papers/li-2025-sfx-bn-si.pdf#page=21)。\n[^2]: SFX-2BN 与 SFX-3BN，[补充资料电子页 15，SI Table S5–S6，七溶剂光谱与 3 wt% 膜动力学](../raw/imports/papers/li-2025-sfx-bn-si.pdf#page=15)。\n[^3]: 4CzmICz 与 4CzpICz，[补充资料电子页 9，SI Figure S7／Table S3，溶剂和浓度膜/粉末的谱](../raw/imports/papers/li-2026-4czicz-si.pdf#page=9)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:07:23.976Z"
+}

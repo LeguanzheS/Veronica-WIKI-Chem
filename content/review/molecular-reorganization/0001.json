@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "4cca29d496ad52b7b1fbac7ac66875b7f2b962a17d73e3f53936c3a93280fea6",
+  "patch_id": "0001",
+  "page_id": "molecular-reorganization.md",
+  "time": "2026-12-15T21:01:52.348Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: molecular-reorganization.md\ntitle: 分子内重组能\naliases:\n  - 内重组能\n  - Intramolecular reorganization energy\nkeywords:\n  - 结构弛豫\n  - 键长\n  - 振动模式\n---\n\n# 分子内重组能\n\n## 简介\n\n::: wiki-intro\n分子内重组能刻画电子态改变时，分子构型调整所涉及的能量代价。解释发射谱宽时，可以追问哪些内部坐标对它贡献最大。[^1]\n:::\n\n::: wiki-infobox\n- 可分解的坐标：键长与键角等分子内坐标[^1]\n:::\n\n## 同一取代基的两个方向\n\n[[cai-2023-substitution-reorganization|B/O 掺杂分子计算]]中，2a、2b、2d 的主要贡献键包括 C1–C2 和 C4–C5。作者从接入苯基后轨道成键性质的差别，解释 2b 的谱带收窄和 2d 的展宽。参照分子的键编号应与原图一起使用。[^1]\n\n## 如何判断模型能否外推\n\n[[cai-2026-heteroatom-synergy-bandwidth|硼中心与氮中心系列]]的重组能和实验带宽回归给出 R² = 0.90，留一交叉验证误差 RMSE 为 52.6 meV。筛选新骨架时，若候选间的预计宽度只差几十 meV，单凭这项回归难以可靠排序。[^2]\n\n::: wiki-related\n- [[半峰全宽]]\n- [[vibronic-mode|振动模式与电子态耦合]]\n:::\n\n::: wiki-sources\n[^1]: B/O 发光体取代位置对键振动与重组能的影响，[原件电子页 9，§4 Conclusion，键长与重组能分析](../raw/imports/papers/cai-2023-substitution-reorganization.pdf#page=9)。\n[^2]: 氧硫替换为何在硼中心与氮中心 MR-TADF 中产生相反带宽趋势，[原文电子页 4，Figure 3，相关性和留一验证](../raw/imports/papers/cai-2026-heteroatom-synergy-bandwidth.pdf#page=4)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:01:52.427Z"
+}

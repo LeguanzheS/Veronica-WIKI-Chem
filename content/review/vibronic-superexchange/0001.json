@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "49faf9c94b013a5c81b495852a57b2d2539af0f798160a7bc6fbbfadedd4b7f6",
+  "patch_id": "0001",
+  "page_id": "vibronic-superexchange.md",
+  "time": "2026-12-15T21:04:49.071Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: vibronic-superexchange.md\ntitle: 振动共振与超交换\naliases:\n  - 自旋振动超交换\nkeywords:\n  - 高位三重态\n  - DABNA-1 的 RISC 路径\n---\n\n# 振动共振与超交换\n\n## 简介\n\n::: wiki-intro\n超交换模型允许初态与末态通过中间态间接耦合。中间态参与耦合的程度与它在动力学中实际积累的布居量是两个不同的量。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：高位三重态[^1]\n:::\n\n## DABNA 的中介态\n\nKim 等在模型中以 T₃ 介导超交换。把能隙设为 0.148 eV 时，计算总速率为 1.95 × 10⁴ s⁻¹，主要贡献来自 1,279 cm⁻¹ 的 ν106。频率扫描可检验共振敏感性。[^1][^2]\n\n## 中介与布居的区分\n\n显式引入 T₂、S₂ 的动力学研究指出，若自旋转换比荧光和内转换慢，高位态的布居可能很小。判断路径时要分清计算的是有效耦合还是中间态的实际占据。[^3]\n\n::: wiki-related\n- [[dabna-risc|DABNA-1 的 RISC 路径]]\n- [[kim-2021-vibronic-resonance|DABNA 的三态振动共振与 RISC]]\n- [[kinluv-2026-higher-excited-states|高位激发态何时影响 TADF 衰减的动力学模型]]\n:::\n\n::: wiki-sources\n[^1]: DABNA 的三态振动共振与 RISC，[电子页 4，振动分解和指定能隙的速率](../raw/imports/papers/kim-2021-vibronic-resonance.pdf#page=4)。\n[^2]: DABNA 的三态振动共振与 RISC，[电子页 6，PBME-nH 和 Fig. 5](../raw/imports/papers/kim-2021-vibronic-resonance.pdf#page=6)。\n[^3]: 高位激发态何时影响 TADF 衰减的动力学模型，[原件电子页 13，Conclusion，态网络与反应条件](../raw/imports/papers/kinluv-2026-higher-excited-states.pdf#page=13)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:49.187Z"
+}

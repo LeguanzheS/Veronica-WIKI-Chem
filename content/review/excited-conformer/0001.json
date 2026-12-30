@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "437988c51cc33a179b5c3e706dcbfd7b20e5ff4b21affb81a17582dade1bf2ec",
+  "patch_id": "0001",
+  "page_id": "excited-conformer.md",
+  "time": "2026-12-15T21:04:43.810Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: excited-conformer.md\ntitle: 激发态构象转换\naliases:\n  - 激发态构象弛豫\nkeywords:\n  - 双发射\n  - 溶剂致变色\n---\n\n# 激发态构象转换\n\n## 简介\n\n::: wiki-intro\n光激发后，分子可以沿扭转或环形变坐标到达不同的激发态势阱。发光强度取决于各构象的形成、互变和去活化速率。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：双发射[^1]\n:::\n\n## 吸收相近而发射分离\n\n2tCPD 在甲苯和二氯甲烷中的最低能吸收近似，发射主峰却约为 560 和 533 nm。研究者用时间分辨信号与势能面分析讨论船式与椅式构象。[^1][^2][^3]\n\n## 两条谱带怎样归属\n\nHMAT-BNCz 的双发射也可从不同电荷转移态解释。若要归因于构象互变，需要考察一个组分的衰减是否伴随另一组分的建立。[^4][^5]\n\n::: wiki-related\n- [[solvent-shift|溶剂致变色]]\n- [[jiang-2026-2tcpd-conformation|2tCPD 的溶剂依赖船式和椅式发光及低频振动波包]]\n- [[demchuk-2026-planar-twisted-bncz|BNCz 平面与扭曲给体的激发态对照]]\n:::\n\n::: wiki-sources\n[^1]: 2tCPD 的溶剂依赖船式和椅式发光及低频振动波包，[主文电子页 2，稳态发射、无长时 DF](../raw/imports/papers/jiang-2026-2tcpd-conformation.pdf#page=2)。\n[^2]: 2tCPD 的溶剂依赖船式和椅式发光及低频振动波包，[电子页 3，拟合与时域分量](../raw/imports/papers/jiang-2026-2tcpd-conformation.pdf#page=3)。\n[^3]: 2tCPD 的溶剂依赖船式和椅式发光及低频振动波包，[电子页 5，Fig. 3 及势能面和配合物](../raw/imports/papers/jiang-2026-2tcpd-conformation.pdf#page=5)。\n[^4]: BNCz 平面与扭曲给体的激发态对照，[原文电子页 3–4，溶液光谱与溶剂响应](../raw/imports/papers/demchuk-2026-planar-twisted-bncz.pdf#page=3)。\n[^5]: BNCz 平面与扭曲给体的激发态对照，[原文电子页 6–7，计算和解释边界](../raw/imports/papers/demchuk-2026-planar-twisted-bncz.pdf#page=6)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:43.946Z"
+}

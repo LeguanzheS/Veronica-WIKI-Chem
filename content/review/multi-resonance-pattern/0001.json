@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "0753a10b33938ce32a67e7900251107bf3e2b767ee3a8bdc2df7d0cf40cde23a",
+  "patch_id": "0001",
+  "page_id": "multi-resonance-pattern.md",
+  "time": "2026-12-15T21:04:46.093Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: multi-resonance-pattern.md\ntitle: 多重共振效应\naliases:\n  - MR 效应\nkeywords:\n  - 交替轨道分布\n  - 取代位置、骨架融合与电荷转移\n---\n\n# 多重共振效应\n\n## 简介\n\n::: wiki-intro\n在部分含硼、氮或氧的共轭骨架中，杂原子对相邻位点的电子分布产生交替影响。前线轨道可在同一刚性骨架内分别集中于相邻的不同原子。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：交替轨道分布[^1]\n:::\n\n## 交替分布的设计动机\n\nHatakeyama 把这种排列与较小的单三重态能隙及减弱的伸缩振动耦合联系起来。比较不同骨架时应检查具体轨道图，元素组成相同也可能有不同分布。[^1]\n\n## 电荷重分布的尺度\n\nPershin 等从 DABNA-1 的短程电荷重分布出发讨论振子强度与结构重组。轨道图展示空间排列，定量比较跃迁仍要回到具体激发态和计算层级。[^2][^3]\n\n::: wiki-related\n- [[charge-transfer-design|取代位置、骨架融合与电荷转移]]\n- [[hatakeyama-piers-mr|硼系多重共振发光材料从轨道排列到谱宽的设计思路]]\n- [[pershin-2019-exchange|短程电荷转移与交换能的计算解释]]\n:::\n\n::: wiki-sources\n[^1]: 硼系多重共振发光材料从轨道排列到谱宽的设计思路，[电子页 1，PIERS 2025 设计概述](../raw/imports/papers/hatakeyama-piers-mr.pdf#page=1)。\n[^2]: 短程电荷转移与交换能的计算解释，[电子页 1，摘要](../raw/imports/papers/pershin-2019-exchange.pdf#page=1)。\n[^3]: 短程电荷转移与交换能的计算解释，[电子页 3，Table 1 和电荷重分布图](../raw/imports/papers/pershin-2019-exchange.pdf#page=3)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:46.231Z"
+}

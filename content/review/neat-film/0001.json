@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "95f4ff08dd4ad7a6bb5b2e492aed56f95bfd82c84e5e2ebeed739007738c7735",
+  "patch_id": "0001",
+  "page_id": "neat-film.md",
+  "time": "2026-12-15T21:04:38.310Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: neat-film.md\ntitle: 发光材料纯膜\naliases:\n  - 非掺杂膜\n  - Neat film\nkeywords:\n  - 掺杂膜\n  - 浓度序列\n  - 聚集效应\n---\n\n# 发光材料纯膜\n\n## 简介\n\n::: wiki-intro\n纯膜由待测发光材料自身成膜。由掺杂膜改成纯膜时，主体提供的稀释作用和局部环境一起改变，因此应单独标记样品类型。[^1]\n:::\n\n::: wiki-infobox\n- 组成特征：不添加独立稀释主体[^1]\n:::\n\n## 量子产率怎样随配方变化\n\n[[wang-tpe-dikta-film|TPE-tBu-DiKTa 薄膜研究]]在氮气下比较 mCP 中的 1、10、50 wt% 掺杂膜与纯膜。PLQY 分别为 31.0%、23.1%、18.3% 与 14.7%。这组数值描述特定成膜条件下的变化。[^1][^2]\n\n## 如何判断光谱也变了\n\n[[knoller-2024-bon-lc-excimer|BON-LC 纯膜]]的发射峰在 544 nm，较 1 wt% 聚苯乙烯膜的 467 nm 明显红移。因而记录纯膜数据时，还应保留光谱形状与峰位，以便识别发光物种的改变。[^3]\n\n::: wiki-related\n- [[concentration-quenching|掺杂浓度、光谱展宽与效率猝灭]]\n- [[excimer-emission|激基缔合物发射]]\n:::\n\n::: wiki-sources\n[^1]: Wang 等研究稿｜TPE-tBu-DiKTa 的溶液聚集增强能否迁移到薄膜，[电子页 3，样品名与薄膜光谱](../raw/imports/papers/wang-tpe-dikta-film.pdf#page=3)。\n[^2]: Wang 等研究稿｜TPE-tBu-DiKTa 的溶液聚集增强能否迁移到薄膜，[电子页 4，薄膜浓度系列](../raw/imports/papers/wang-tpe-dikta-film.pdf#page=4)。\n[^3]: BON-LC 的柱状液晶相及激基缔合物发光，[原文电子页 3，Figure 2 与光谱讨论](../raw/imports/papers/knoller-2024-bon-lc-excimer.pdf#page=3)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:38.442Z"
+}

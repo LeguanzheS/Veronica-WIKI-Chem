@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "92705e3510318046c089d4de951669a4778873b281512831c5d8edf36fec8962",
+  "patch_id": "0001",
+  "page_id": "helicene-2pe-gpl.md",
+  "time": "2026-12-15T21:11:39.215Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: helicene-2pe-gpl.md\ntitle: 双光子吸收更强的杂螺烯，圆偏振不对称因子也更大吗？\naliases:\n  - 单光子与双光子激发的偏振对照\nkeywords:\n  - DDCzBPh\n  - DDCzBPy\n  - 双光子激发\n  - 圆偏振\n---\n\n# 双光子吸收更强的杂螺烯，圆偏振不对称因子也更大吗？\n\n## 简介\n\n::: wiki-intro\nDDCzBPy 在 780 nm 的双光子截面较大，但 P 和 M 两个构型的发光不对称因子绝对值都小于 DDCzBPh。\n:::\n\n::: wiki-infobox\n- 研究对象：DDCzBPh\n- 对照内容：单光子与双光子激发的偏振对照\n:::\n\n## 把吸收和发射分成两项\n\n比较甲苯溶液中的光致发光，双光子激发波长为 780 nm。末两列是 g_PL 乘以 1,000 后的数值，保留符号。 数据取自[[wu-2026-ddczb-2pe|DDCzBPh 与 DDCzBPy 的双光子激发圆偏振发光]]。[^1][^2][^3]\n\n| 分子 | 截面（GM） | 单光子激发 | 双光子激发 |\n|---|---:|---:|---:|\n| P-DDCzBPh | 118 | −5.2 | −4.6 |\n| M-DDCzBPh | 118 | +5.2 | +3.3 |\n| P-DDCzBPy | 142 | −2.9 | −2.3 |\n| M-DDCzBPy | 142 | +2.7 | +2.0 |\n\n## 为何不能按截面排序\n\n截面按照分子骨架给出，表内 P 与 M 两行共用同一报告值，并非两次独立测量。改用双光子激发后，四个构型的符号均保持，绝对值均减小。[^1][^2][^3]\n\n## 结论的适用范围\n\n若目标是提高可检测的圆偏振光子数，还需在相同激发功率、浓度和收光条件下比较总发光强度。仅有截面和不对称因子无法确定实际光子数。\n\n::: wiki-related\n- [[two-photon-absorption|双光子吸收截面]]\n- [[el-dissymmetry|电致发光不对称因子]]\n:::\n\n::: wiki-sources\n[^1]: DDCzBPh 与 DDCzBPy 的双光子激发圆偏振发光，[主文电子页 5](../raw/imports/papers/wu-2026-ddczb-2pe.pdf#page=5)。\n[^2]: DDCzBPh 与 DDCzBPy 的双光子激发圆偏振发光，[主文电子页 6](../raw/imports/papers/wu-2026-ddczb-2pe.pdf#page=6)。\n[^3]: DDCzBPh 与 DDCzBPy 的双光子激发圆偏振发光，[主文电子页 8](../raw/imports/papers/wu-2026-ddczb-2pe.pdf#page=8)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:11:39.276Z"
+}

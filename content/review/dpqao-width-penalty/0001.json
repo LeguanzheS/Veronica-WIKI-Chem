@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "e79a665c012ff54bb3d75f7adcd5e85144b5730ed881023cf02b156b7ccb3214",
+  "patch_id": "0001",
+  "page_id": "dpqao-width-penalty.md",
+  "time": "2026-12-15T21:11:38.498Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: dpqao-width-penalty.md\ntitle: DPQAO 薄膜超过最佳量子产率掺量后，谱宽代价有多大？\naliases:\n  - DPQAO 薄膜的带宽代价\nkeywords:\n  - DPQAO-M\n  - DPQAO-F\n  - mCP\n  - 掺量\n---\n\n# DPQAO 薄膜超过最佳量子产率掺量后，谱宽代价有多大？\n\n## 简介\n\n::: wiki-intro\n两种材料均在 2 wt% 达到所测最高 PLQY。继续提高到 8 wt% 时，DPQAO-F 的产率损失和展宽都更小。\n:::\n\n::: wiki-infobox\n- 研究对象：DPQAO-M\n- 对照内容：DPQAO 薄膜的带宽代价\n:::\n\n## 从同一个局部高点出发\n\n选 mCP 掺杂光物理膜，按掺量对齐补充表中的 PLQY 与发射半峰宽。表内每格依次列量子产率（%）和半峰宽（nm）。 数据取自[[yu-2024-dpqao-lock-shield|DPQAO-M/F 的羰基氮核锁定、PF 屏蔽与深蓝 OLED]]。[^1]\n\n| 掺量 | DPQAO-M | DPQAO-F |\n|---|---:|---:|\n| 1 wt% | 44.9、31 | 67.7、23 |\n| 2 wt% | 77.7、32 | 84.2、24 |\n| 4 wt% | 65.6、34 | 80.5、25 |\n| 8 wt% | 56.9、37 | 77.9、26 |\n\n## 用两个限值筛选\n\n相对 2 wt%，8 wt% 时 M 组下降 20.8 个百分点，展宽 5 nm。F 组下降 6.3 个百分点，展宽 2 nm。若要求 PLQY 至少 75% 且宽度不超过 26 nm，F 组有三个采样点同时满足。[^1]\n\n## 结论的适用范围\n\n这里的两个限值用于演示筛选。若研究目标是器件加工容差，应在 2 到 8 wt% 间补测并报告实际掺量误差，薄膜光谱不能直接替代电致发光。\n\n::: wiki-related\n- [[半峰全宽]]\n- [[concentration-quenching|掺杂浓度、光谱展宽与效率猝灭]]\n:::\n\n::: wiki-sources\n[^1]: DPQAO-M/F 的羰基氮核锁定、PF 屏蔽与深蓝 OLED，[补充材料电子页 18](../raw/imports/papers/yu-2024-dpqao-lock-shield-si.pdf#page=18)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:11:38.576Z"
+}

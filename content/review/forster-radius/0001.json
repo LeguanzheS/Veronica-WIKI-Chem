@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "06b8fdbc0e428d02c14060482636818bed0ba6d066b49674602f6796d8a5c93a",
+  "patch_id": "0001",
+  "page_id": "forster-radius.md",
+  "time": "2026-12-15T21:01:51.795Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: forster-radius.md\ntitle: Förster 半径\naliases:\n  - Förster radius\n  - 福斯特半径\nkeywords:\n  - 光谱重叠\n  - 敏化剂\n  - 受体吸收\n---\n\n# Förster 半径\n\n## 简介\n\n::: wiki-intro\nFörster 半径 R₀ 是供受体偶极传能模型中，单对供受体的传能效率达到一半时的间距。它随供受体组合和取向假设而变。[^1]\n:::\n\n::: wiki-infobox\n- 常用单位：nm[^1]\n:::\n\n## 换受体会发生什么\n\n在[[kim-2022-tbe-phosphor-sensitized|PtON-TBBI 磷光敏化体系]]中，作者比较 t-DABNA、TBE01 和 TBE02。引入外围咔唑后，消光系数与计算的 Förster 半径增大。这里用的是随机取向假设，不能把这个半径当作薄膜中测得的分子间距。[^1]\n\n## 同一个半径的两处读数\n\nt-DABNA 的半径在结果段写作 3.7 nm，在讨论段写作 3.6 nm。复用时可注明所取段落，保留另一处异文。这两个数字对应同一组供受体，不能按两次独立测量取均值。[^1][^2]\n\n::: wiki-related\n- [[energy-transfer|能量转移、分子内级联与超荧光]]\n- [[dexter-transfer|Dexter 能量转移]]\n:::\n\n::: wiki-sources\n[^1]: TBE01/02、PtON-TBBI 磷光敏化与深蓝 OLED 寿命，[电子页 3，Table 1 和低温光谱](../raw/imports/papers/kim-2022-tbe-phosphor-sensitized.pdf#page=3)。\n[^2]: TBE01/02、PtON-TBBI 磷光敏化与深蓝 OLED 寿命，[电子页 6，Discussion，半径异文](../raw/imports/papers/kim-2022-tbe-phosphor-sensitized.pdf#page=6)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:01:51.876Z"
+}

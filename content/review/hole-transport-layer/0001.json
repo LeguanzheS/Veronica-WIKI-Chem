@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "bd263511cb942c3ad705b0c6d6dde0d92673dc308a731912096c5238f30bd5f5",
+  "patch_id": "0001",
+  "page_id": "hole-transport-layer.md",
+  "time": "2026-12-15T21:04:36.700Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: hole-transport-layer.md\ntitle: 空穴传输层\naliases:\n  - HTL\n  - Hole transport layer\nkeywords:\n  - 阳极\n  - 电离能\n  - 界面稳定性\n---\n\n# 空穴传输层\n\n## 简介\n\n::: wiki-intro\n空穴传输层将空穴由阳极一侧输送至发光区。其与相邻层的能级匹配和带电状态下的化学稳定性都可能影响器件寿命。[^1]\n:::\n\n::: wiki-infobox\n- 位置：阳极侧的输运通道[^1]\n:::\n\n## 效率相近时怎样选材料\n\n[[kori-2025-phpxz-htl-interface|PhPXZ-tCzBN 超荧光器件]]中，两种结构的峰值 EQE 均约 27–28%。按初始 1,000 cd/m² 折算，4DBFHPB 和 TDBFSBF1 对应的 LT95 分别为 627 与 5.6 h。峰值效率接近仍可伴随很大的寿命差异。[^1][^2]\n\n## 区分测量与计算\n\n三种空穴传输材料的电离能由光电子产率谱测量，阴离子 C–N 键解离能由计算获得。分析寿命差异时，可将这两项与迁移率、玻璃化转变温度分列，再检查哪个因素有独立的界面对照。[^3][^4]\n\n::: wiki-related\n- [[hole-mobility|空穴迁移率]]\n- [[oled-stability|OLED 运行寿命与降解证据]]\n:::\n\n::: wiki-sources\n[^1]: PhPXZ-tCzBN 超荧光 OLED 的空穴传输界面与寿命，[电子页 4，印刷 4408，§2.3 超荧光配方与 EL](../raw/imports/papers/kori-2025-phpxz-htl-interface.pdf#page=4)。\n[^2]: PhPXZ-tCzBN 超荧光 OLED 的空穴传输界面与寿命，[电子页 6，印刷 4410，Fig. 3 和 Table 3](../raw/imports/papers/kori-2025-phpxz-htl-interface.pdf#page=6)。\n[^3]: PhPXZ-tCzBN 超荧光 OLED 的空穴传输界面与寿命，[电子页 2，印刷 4406，Table 1 和磷光层序](../raw/imports/papers/kori-2025-phpxz-htl-interface.pdf#page=2)。\n[^4]: PhPXZ-tCzBN 超荧光 OLED 的空穴传输界面与寿命，[电子页 4，印刷 4408，Table 2 与复合区解释](../raw/imports/papers/kori-2025-phpxz-htl-interface.pdf#page=4)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:36.837Z"
+}

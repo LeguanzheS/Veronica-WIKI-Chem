@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "52188d419f2e974e6314e0e16dc8a843579a31d33867d660a35a186fc9102e42",
+  "patch_id": "0001",
+  "page_id": "white-emission-layer.md",
+  "time": "2026-12-15T21:01:54.116Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: white-emission-layer.md\ntitle: 白光 OLED 的发光层分区\naliases:\n  - 单发光层与双发光层\n  - 白光器件发光层\nkeywords:\n  - 互补色\n  - 白光 OLED\n  - 分层掺杂\n---\n\n# 白光 OLED 的发光层分区\n\n## 简介\n\n::: wiki-intro\n白光器件可把互补色发射体混入同一层，也可分置在不同发光层中。改变分层方式时，各发射体的局部主体环境也可能改变。[^1]\n:::\n\n::: wiki-infobox\n- 关键变量：不同颜色发射体的空间分布[^1]\n:::\n\n## 先看哪个组分保持不变\n\n[[hu-2023-dpmx-white|DPMX‑CzDABNA 白光器件]]固定 SF3‑TRZ 中 15 wt% 的蓝光组分，在单层中将橙光 BPPZ‑DPXZ 从 0.2 调至 0.6 wt%。双层结构保留蓝光配方，将橙光组分放进 CBP。[^1][^2][^3]\n\n## 峰值和工作效率属于哪一台器件\n\n单层 S4 取得 35.8% 的峰值正向 EQE，S5 在 1,000 cd/m² 时取得 27.9%。双层 D3 的两项数据为 26.5% 与 20.4%。用 S5 的工作效率除以 S4 的峰值无法得到单台器件的保持率。[^2][^3]\n\n::: wiki-related\n- [[oled-rolloff|OLED 外量子效率滚降]]\n- [[angular-eqe|外量子效率的角积分修正]]\n:::\n\n::: wiki-sources\n[^1]: DPMX-CzDABNA 的单层与双层全荧光白光器件，[电子页 4，Fig. 2、蓝光器件与单层发光层配方](../raw/imports/papers/hu-2023-dpmx-white.pdf#page=4)。\n[^2]: DPMX-CzDABNA 的单层与双层全荧光白光器件，[电子页 5，Table 2，单层、双层白光及色坐标](../raw/imports/papers/hu-2023-dpmx-white.pdf#page=5)。\n[^3]: DPMX-CzDABNA 的单层与双层全荧光白光器件，[电子页 6，Fig. 4、双层发光器件配方](../raw/imports/papers/hu-2023-dpmx-white.pdf#page=6)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:01:54.174Z"
+}

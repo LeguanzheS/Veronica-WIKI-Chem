@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "abe4f16caf600fc3448328e58f3c8ec8636d0be3783dd64f38ce80f2051e149c",
+  "patch_id": "0001",
+  "page_id": "el-dissymmetry.md",
+  "time": "2026-12-15T21:01:51.233Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: el-dissymmetry.md\ntitle: 电致发光不对称因子\naliases:\n  - g_EL\n  - Electroluminescence dissymmetry factor\nkeywords:\n  - 圆偏振电致发光\n  - 偏振手性\n  - 不对称因子\n---\n\n# 电致发光不对称因子\n\n## 简介\n\n::: wiki-intro\n电致发光不对称因子 g_EL 用来描述器件发出的左右圆偏振光强度差异。比较不同研究的正负号前要核对左右旋的约定。[^1]\n:::\n\n::: wiki-infobox\n- 量纲：无量纲[^1]\n:::\n\n## 相反符号怎样解释\n\n[[chen-2022-czobn-bn1|R/S-CzOBN 与 POT2T、BN1 的器件]]分别给出 +2.8 × 10⁻³ 和 −2.8 × 10⁻³。在同一套约定下，两者的偏振方向相反，绝对值相同。普通 EL 谱的峰位和宽度也相同。[^1]\n\n## 偏振和效率怎样一起看\n\nR/S 两组器件的峰值 EQE 分别为 33.2% 和 32.9%。Fig. 4 还报告 25 台器件的峰值 EQE 分布，均值为 27.9%。汇总时应把代表器件的 g_EL、代表器件的效率和批次平均效率分列，保留各自的样本范围。[^1]\n\n::: wiki-related\n- [[circular-polarized-oled|圆偏振 OLED 的发射体与敏化方案]]\n- [[excited-complex|激基复合物]]\n:::\n\n::: wiki-sources\n[^1]: CzOBN 共主体敏化的 BN1 圆偏振电致发光，[电子页 5，Fig. 4 和 Table 2](../raw/imports/papers/chen-2022-czobn-bn1.pdf#page=5)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:01:51.293Z"
+}

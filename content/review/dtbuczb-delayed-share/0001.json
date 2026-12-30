@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "a6ea1304402c9eb90f9a816753ab9551b003093da9c0116f31f6f78db1cf4a93",
+  "patch_id": "0001",
+  "page_id": "dtbuczb-delayed-share.md",
+  "time": "2026-12-15T21:11:38.656Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: dtbuczb-delayed-share.md\ntitle: DtBuCzB 旋涂膜的总 PLQY 都接近九成，延迟光子占比也接近吗？\naliases:\n  - 延迟光子占总产率的比例\nkeywords:\n  - DtBuCzB\n  - PS\n  - 延迟量子产率\n  - 旋涂\n---\n\n# DtBuCzB 旋涂膜的总 PLQY 都接近九成，延迟光子占比也接近吗？\n\n## 简介\n\n::: wiki-intro\n四种配方的总量子产率相差五个百分点，延迟荧光分量却从 5% 跨到 86%。最大的延迟贡献也没有对应最长的延迟寿命。\n:::\n\n::: wiki-infobox\n- 研究对象：DtBuCzB\n- 对照内容：延迟光子占总产率的比例\n:::\n\n| 查阅内容 | 分子与工具 |\n|---|---|\n| 分子与性质 | [DtBuCzB 的分子记录](/molecules/LIB-A291A632D42DD0F0) |\n\n## 把分量产率和时间分开\n\nPS、第二组分、DtBuCzB 的质量配比为 30∶69∶1，二氯乙烷旋涂，300 nm 激发。Φd 按分量量子产率记录。 数据取自[[wang-2025-dtbuczb-host-guest|DtBuCzB 的主客体激基复合物与 RISC 加速]]。[^1]\n\n| 第二组分 | PLQY（%） | Φd（%） | 延迟寿命（μs） |\n|---|---:|---:|---:|\n| IPXZ | 88 | 5 | 110 |\n| IPTZ | 90 | 31 | 4.9 |\n| IPSeZ | 92 | 86 | 7.1 |\n| mCBP | 93 | 7 | 130 |\n\n## 如何估计每百个发出光子中的延迟贡献\n\n用 Φd 除以总 PLQY，IPXZ 组约为 5.7%，IPSeZ 组约为 93.5%。两者的分母是发出的光子数，和原表以吸收光子计的 Φd 有区别。[^1]\n\n## 结论的适用范围\n\n若要比较延迟发光对器件的影响，应进一步区分积分发光和某一门宽内的信号。相同采集窗口会截取不同比例的长尾。\n\n::: wiki-related\n- [[延迟荧光寿命]]\n- [[host-assisted-delayed-emission|主体参与的延迟发光]]\n- DtBuCzB 的分子记录\n:::\n\n::: wiki-sources\n[^1]: DtBuCzB 的主客体激基复合物与 RISC 加速，[主文电子页 6](../raw/imports/papers/wang-2025-dtbuczb-host-guest.pdf#page=6)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:11:38.736Z"
+}

@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "25c1723cae839836fe8f7c10274c1b0f1665fbfe0068db5cebd6c259e349bd9d",
+  "patch_id": "0001",
+  "page_id": "line-shape-broadening.md",
+  "time": "2026-12-15T21:04:45.335Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: line-shape-broadening.md\ntitle: 模拟发射谱的展宽参数\naliases:\n  - 谱线展宽\nkeywords:\n  - 带宽计算\n  - 半峰全宽\n---\n\n# 模拟发射谱的展宽参数\n\n## 简介\n\n::: wiki-intro\n振动跃迁计算可给出一组离散跃迁能和强度。用指定形状和宽度的函数展开每条谱线，再相加得到连续谱，所得带宽同时依赖跃迁分布与展宽设置。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：带宽计算[^1]\n:::\n\n## 母体校准的限制\n\nDABNA 和 CzBN 两系列按各自母体实验带宽选择不同的展宽设置。跨系列比较氮位替换后的谱宽时，应先检查结论是否随参数改变。[^1]\n\n## 相同方法内的比较\n\n在另一套计算中，DABNA-1、M2 与 M5 的带宽依次为 196、148 和 102 meV。按同一能量单位记录这组结果，可保留模型内部排序，再与独立光谱检验。[^2]\n\n::: wiki-related\n- [[半峰全宽|半峰全宽]]\n- [[cui-2025-dabna-czbn-p-as|DABNA 与 CzBN 氮位 P／As 替换的理论计算]]\n- [[cai-2024-mr-ml|以 DABNA-1 为起点的机器学习筛选与速率预测]]\n:::\n\n::: wiki-sources\n[^1]: DABNA 与 CzBN 氮位 P／As 替换的理论计算，[电子页 7，模拟谱线展宽设置](../raw/imports/papers/cui-2025-dabna-czbn-p-as.pdf#page=7)。\n[^2]: 以 DABNA-1 为起点的机器学习筛选与速率预测，[电子页 7，Table 1，带宽及计算跃迁速率](../raw/imports/papers/cai-2024-mr-ml.pdf#page=7)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:45.456Z"
+}

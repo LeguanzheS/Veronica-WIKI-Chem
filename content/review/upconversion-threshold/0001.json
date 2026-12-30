@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "c05aebbdc6c92723bdf471c0174aa7c927aa7f86042cd8968467533b4fee9c10",
+  "patch_id": "0001",
+  "page_id": "upconversion-threshold.md",
+  "time": "2026-12-15T21:01:53.848Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: upconversion-threshold.md\ntitle: 上转换阈值激发功率密度\naliases:\n  - 上转换激发阈值\n  - Upconversion threshold intensity\nkeywords:\n  - 光泵浦\n  - 三重态融合\n  - 量子产率\n---\n\n# 上转换阈值激发功率密度\n\n## 简介\n\n::: wiki-intro\n上转换阈值激发功率密度用于描述上转换输出随激发强度变化的特征转折。阈值和量子产率描述不同性能，评价弱光响应时要同时记录。[^1]\n:::\n\n::: wiki-infobox\n- 常用单位：mW/cm²[^1]\n:::\n\n## 把配方和阈值一起读\n\n[[li-2023-bns-upconversion|氩饱和甲苯中的 BNS]]浓度固定为 10 μM，激发波长为 721 nm。搭配 210 μM perylene 时阈值为 125 mW/cm²，搭配 50 μM TIPS-BEA 时为 165 mW/cm²。[^1][^2]\n\n## 阈值较低的一组产率也更高吗\n\n上述两组的量子产率分别为 1.5% 和 2.9%。perylene 配方阈值较低，报告的产率也较低。若目标是在给定弱光下获得较强输出，还要回到功率响应曲线，在相同激发强度处读取。[^2]\n\n::: wiki-related\n- [[triplet-fusion|三重态融合上转换]]\n- [[ase-threshold|放大自发辐射阈值]]\n:::\n\n::: wiki-sources\n[^1]: BNS 敏化近红外激发的蓝光上转换，[电子页 3，Fig. 3，721 nm 激发和配比](../raw/imports/papers/li-2023-bns-upconversion.pdf#page=3)。\n[^2]: BNS 敏化近红外激发的蓝光上转换，[电子页 4，产率与能量转移数据](../raw/imports/papers/li-2023-bns-upconversion.pdf#page=4)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:01:53.905Z"
+}

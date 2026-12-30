@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "6d34dd372173b1c2847a5be51dbb4b99d6d36d89df5e4fc73231c15a712473c3",
+  "patch_id": "0001",
+  "page_id": "divergent-synthesis.md",
+  "time": "2026-12-15T21:04:43.036Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: divergent-synthesis.md\ntitle: 共用前体的分流合成\naliases:\n  - 发散式合成\nkeywords:\n  - 产物分布\n  - 合成路线与多共振骨架构建\n---\n\n# 共用前体的分流合成\n\n## 简介\n\n::: wiki-intro\n分流合成从同一个合成节点获得多个结构不同的产物。比较分支时，要区分形成的结构种类、各自分离产率和未回收的物料。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：产物分布[^1]\n:::\n\n## 温度改变分支比例\n\nIDCz-Br 得到的 BN-G、BN-Y 和 BN-R 在 165 °C 下分离产率为 15%、10% 和 6%，在 135 °C 下为 27%、8% 和 1%。升温时各分支变化方向不同，不能用一个产率概括整条路线。[^1]\n\n## 先定结构再追踪性质\n\nACCz 的两个分支由单晶确定内外硼化位置。器件表中的 466 nm 发射峰属于 2 wt% ex-B-ACCz 掺杂 mCBP 的器件，移到共用前体名下会丢失结构归属。[^2][^3]\n\n::: wiki-related\n- [[synthesis-strategies|合成路线与多共振骨架构建]]\n- [[lee-2026-bn-gyr-one-pot|IDCz-Br 一锅分流硼化获得 BN-G、BN-Y 和 BN-R]]\n- [[keshri-2025-accz|ACCz 的内外硼化与紫蓝光对照]]\n:::\n\n::: wiki-sources\n[^1]: IDCz-Br 一锅分流硼化获得 BN-G、BN-Y 和 BN-R，[电子页 2，合成、结构及分流解释](../raw/imports/papers/lee-2026-bn-gyr-one-pot.pdf#page=2)。\n[^2]: ACCz 的内外硼化与紫蓝光对照，[电子页 2，Fig. 1](../raw/imports/papers/keshri-2025-accz.pdf#page=2)。\n[^3]: ACCz 的内外硼化与紫蓝光对照，[电子页 4，Table 1](../raw/imports/papers/keshri-2025-accz.pdf#page=4)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:43.150Z"
+}

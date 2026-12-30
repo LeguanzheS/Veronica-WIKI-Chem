@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "def3d7d3bd254be229bd4c72c14fb4d0f1e629577b814e767d40e47a1e83810f",
+  "patch_id": "0001",
+  "page_id": "dt-bon-high-loading.md",
+  "time": "2026-12-15T21:07:22.978Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: dt-bon-high-loading.md\ntitle: 1 wt% 下只差 1 nm 的 DT-BON，为什么值得再做 20 wt% 浓膜？\naliases:\n  - DT-BON2 与 DT-BON1 的光物理对照\nkeywords:\n  - DT-BON2\n  - DT-BON1\n  - PL 半峰全宽\n  - PL 峰值\n  - PLQY\n---\n\n# 1 wt% 下只差 1 nm 的 DT-BON，为什么值得再做 20 wt% 浓膜？\n\n## 简介\n\n::: wiki-intro\n低掺量下两种连接异构体谱宽接近。到高掺量时，一种展宽 17 nm，另一种仅展宽 1 nm。\n:::\n\n::: wiki-infobox\n- 研究对象：DT-BON2 与 DT-BON1\n- 对照范围：甲苯、1%膜、5%膜、20%膜\n:::\n\n## DT-BON2 和 DT-BON1 的配对数据\n\n论文见[[tang-2026-helical-dt-bon|DT-BON2 与 DT-BON1]]，结构可分别查看[DT-BON2](/molecules/FIG-C3780829926E9B92)和[DT-BON1](/molecules/FIG-ED870D046AD4CDBC)。[^1]\n\n薄膜主体均为 PhCzBCz，百分比为发射体质量分数。另列稀甲苯发射光谱，便于分辨溶液和浓膜的差距。\n\n| 条件 | 指标 | DT-BON2 | DT-BON1 | 来源 |\n|---|---|---:|---:|---|\n| 甲苯 | PL 半峰全宽（nm） | 21 | 20 | [^2] |\n| 甲苯 | PL 峰值（nm） | 476 | 479 | [^2] |\n| 1%膜 | PL 半峰全宽（nm） | 24 | 23 | [^3] |\n| 5%膜 | PLQY（%） | 96 | 99 | [^3] |\n| 20%膜 | PL 半峰全宽（nm） | 41 | 24 | [^3] |\n| 20%膜 | PLQY（%） | 75 | >90 | [^3] |\n\n两种分子保留 DMIC 和 TRZ，改变闭环位置。PhCzBCz 中 1 wt% 时的 24／23 nm 在 20 wt% 时变为 41／24 nm。20 wt% 时后者的量子产率超过 90%，因此相对前者的优势超过 15 个百分点，不能把这个下限当成精确差值。\n\n## 从薄膜稳定性到器件验证\n\n另一组 2M-BN 在 1、5、10 wt% 器件中的 EL 半峰宽均为 22 nm。它提供了浓度稳定性的器件例子，但薄膜 PL 与器件 EL 要分列。对照数据见[[li-2026-methyl-bn|1M-BN 与 2M-BN（MePAB）]]。[^4]\n\n## 证据边界\n\n可先补测中间浓度的低能侧肩峰与时间分辨谱，检查展宽是连续位移还是出现新的辐射分量。现有端点不足以确定聚集起始浓度。\n\n::: wiki-sources\n[^1]: DT-BON2 与 DT-BON1，[正文电子页 4，Figure 1a, DT-BON2 versus DT-BON1 complete structures; e3 molecular architecture paragraph states 2,3 versus 3,4 fusion](../raw/imports/papers/tang-2026-helical-dt-bon.pdf#page=4)。\n[^2]: DT-BON2 与 DT-BON1，[正文电子页 7，Table 1，甲苯溶液谱和 PLQY 分数；脱氧条件见电子页 6](../raw/imports/papers/tang-2026-helical-dt-bon.pdf#page=7)。\n[^3]: DT-BON2 与 DT-BON1，[正文电子页 7，正文列 1 与 20 wt% 带宽、部分峰位、5 与 20 wt% PLQY](../raw/imports/papers/tang-2026-helical-dt-bon.pdf#page=7)。\n[^4]: 1M-BN 与 2M-BN（MePAB），[正文电子页 8，Table 2，四材料 20 种浓度器件；正文层厚](../raw/imports/papers/li-2026-methyl-bn.pdf#page=8)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:07:23.041Z"
+}

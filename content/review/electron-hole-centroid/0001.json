@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "7c639b0d71c22e1e967b50b0e97917e5de15fca580a549c5cae86e1b3ce636cd",
+  "patch_id": "0001",
+  "page_id": "electron-hole-centroid.md",
+  "time": "2026-12-15T21:01:51.395Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: electron-hole-centroid.md\ntitle: 电子与空穴质心距离\naliases:\n  - 电子空穴质心距\n  - Electron–hole centroid distance\nkeywords:\n  - 电荷转移\n  - 激发态\n  - 差分密度\n---\n\n# 电子与空穴质心距离\n\n## 简介\n\n::: wiki-intro\n电子与空穴的空间分布各有一个中心。激发后两中心的距离可以帮助判断电荷重新分布的范围，引用时需标明电子态及计算方法。[^1]\n:::\n\n::: wiki-infobox\n- 长度单位：Å[^1]\n:::\n\n## 固定电子态比较取代效应\n\n[[wu-2022-donor-dikta-excited-states|DiKTa 系列]]的气相 SCS-CC2 计算给出 Cz-DiKTa、Cz-Ph-DiKTa、3Cz-DiKTa 的 S₁ 质心距依次为 1.36、1.05、0.45 Å。对应的单三重态能隙为 0.26、0.26、0.24 eV，质心距离的变化没有等比例反映在能隙上。[^1][^2]\n\n## 同一个分子也有多个距离\n\nDMAC-DiKTa 在气相的 S₁ 仍接近母体，S₂ 的质心距则达 3.18 Å。若省略态编号，就会把较高激发态的电荷分离特征错误归到最低单重激发态。[^2][^3]\n\n::: wiki-related\n- [[charge-transfer-design|取代位置、骨架融合与电荷转移]]\n- [[solvent-shift|溶剂致变色]]\n:::\n\n::: wiki-sources\n[^1]: DiKTa 供体取代如何改变 SRCT、LRCT 和 OLED 光谱，[电子页 12，Tables S1–S2，理论模型](../raw/imports/papers/wu-2022-donor-dikta-excited-states-si.pdf#page=12)。\n[^2]: DiKTa 供体取代如何改变 SRCT、LRCT 和 OLED 光谱，[电子页 4，气相态分配与介质效应](../raw/imports/papers/wu-2022-donor-dikta-excited-states.pdf#page=4)。\n[^3]: DiKTa 供体取代如何改变 SRCT、LRCT 和 OLED 光谱，[电子页 3，计算与合成](../raw/imports/papers/wu-2022-donor-dikta-excited-states.pdf#page=3)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:01:51.455Z"
+}

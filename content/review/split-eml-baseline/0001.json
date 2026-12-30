@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "fa18430b88e46c48e30946453c0833d4ffc10c4e66aa4277d1db4a4db595150d",
+  "patch_id": "0001",
+  "page_id": "split-eml-baseline.md",
+  "time": "2026-12-15T21:11:40.166Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: split-eml-baseline.md\ntitle: 把共掺层拆开，蓝光效率增益取决于参照主体吗？\naliases:\n  - BNCz-pTPA 层间敏化\nkeywords:\n  - mCBP\n  - PPF\n  - 共掺\n  - 双主体\n---\n\n# 把共掺层拆开，蓝光效率增益取决于参照主体吗？\n\n## 简介\n\n::: wiki-intro\n三种敏化剂下，双主体分层器件的峰值效率都较高。改用 PPF 共掺作参照后，DMAC-DPS 组的增益缩小得最明显。\n:::\n\n::: wiki-infobox\n- 研究对象：mCBP\n- 对照内容：BNCz-pTPA 层间敏化\n:::\n\n## 同一终端的三种配方\n\n固定 1 wt% BNCz-pTPA。共掺发光层厚 20 nm，跨层组由 10 nm 的 mCBP 终端层和 2 nm 的 PPF 敏化层组成。表内均为峰值 EQE（%）。 数据取自[[wang-2024-blue-interlayer-hf|mCBP／PPF 层间敏化的蓝光 OLED]]。[^1]\n\n| 敏化剂与掺量 | mCBP 共掺 | PPF 共掺 | 双主体分层 |\n|---|---:|---:|---:|\n| TBCz-XT 20 wt% | 29.3 | 29.5 | 35.0 |\n| DMAC-DPS 20 wt% | 29.7 | 31.8 | 35.7 |\n| PPCzTrz 10 wt% | 32.9 | 33.2 | 38.8 |\n\n## 参照配方改变了多少\n\nDMAC-DPS 组按 mCBP 共掺比较得到 6.0 个百分点，按 PPF 共掺比较只有 3.9 个百分点。TBCz-XT 组两种算法只差 0.2 个百分点。[^1]\n\n## 结论的适用范围\n\n分层同时改变了局部主体和发光层总厚度。若要把增益归给两种材料的空间分离，需要加入总厚度和各组分面密度匹配的共掺对照。\n\n::: wiki-related\n- [[functional-spacer|发光层功能间隔层]]\n- [[energy-transfer|能量转移、分子内级联与超荧光]]\n:::\n\n::: wiki-sources\n[^1]: mCBP／PPF 层间敏化的蓝光 OLED，[主文电子页 5](../raw/imports/papers/wang-2024-blue-interlayer-hf.pdf#page=5)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:11:40.242Z"
+}

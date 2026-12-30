@@ -1,0 +1,16 @@
+{
+  "block_id": "mr-measures",
+  "title": "MR-TADF 的光物理与器件指标",
+  "title_page_id": "MR-TADF 的光物理与器件指标.md",
+  "groups": [
+    {
+      "members": [
+        "外量子效率.md",
+        "光致发光量子产率.md",
+        "半峰全宽.md",
+        "反向系间窜越速率.md",
+        "延迟荧光寿命.md"
+      ]
+    }
+  ]
+}

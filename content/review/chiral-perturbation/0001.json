@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "2f5bdda5ed7dd77a146005015c99886c5fcb9fa3db7d3cc8bee256721d21d077",
+  "patch_id": "0001",
+  "page_id": "chiral-perturbation.md",
+  "time": "2026-12-15T21:04:42.770Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: chiral-perturbation.md\ntitle: 手性扰动与发光核心\naliases:\n  - 手性单元耦合\nkeywords:\n  - 跃迁偶极矩\n  - 电致发光不对称因子\n---\n\n# 手性扰动与发光核心\n\n## 简介\n\n::: wiki-intro\n手性扰动描述手性单元如何影响发光核心的电子跃迁。比较手性单元的连接方式时，可结合电、磁跃迁偶极矩的大小与夹角解释发光不对称变化。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：跃迁偶极矩[^1]\n:::\n\n## 改变外围连接位置\n\nBAM 系列的 p-BN-BAM、m-BN-BAM 和 BN-BAM 计算 gPL 分别为 2.27 × 10⁻⁴、1.53 × 10⁻³ 与 2.69 × 10⁻³。表中另列质心距离和偶极矩夹角，可检验简单距离解释。[^1][^2]\n\n## 对映体提供的检验\n\nAd-tph-endo 可分离得到 P 和 M 对映体。比较这类实测样品时应在相同介质下核对两者的符号和幅度，避免把单个构型的理论信号直接外推到混合物。[^3][^4]\n\n::: wiki-related\n- [[el-dissymmetry|电致发光不对称因子]]\n- [[li-2023-chiral-perturbation|OBN／BAM 参与式手性扰动的计算对照]]\n- [[fan-2026-23cic-borylation|23cIC 多位点硼化得到 exo 绿光和 endo 圆偏振黄光]]\n:::\n\n::: wiki-sources\n[^1]: OBN／BAM 参与式手性扰动的计算对照，[电子页 2，泛函及基准](../raw/imports/papers/li-2023-chiral-perturbation.pdf#page=2)。\n[^2]: OBN／BAM 参与式手性扰动的计算对照，[电子页 6，Fig. 4 与 Table 2 的计算参数](../raw/imports/papers/li-2023-chiral-perturbation.pdf#page=6)。\n[^3]: 23cIC 多位点硼化得到 exo 绿光和 endo 圆偏振黄光，[电子页 2，吲哚咔唑构型与多位点硼化设计](../raw/imports/papers/fan-2026-23cic-borylation.pdf#page=2)。\n[^4]: 23cIC 多位点硼化得到 exo 绿光和 endo 圆偏振黄光，[电子页 5，溶液瞬态正文与对映体 CPL](../raw/imports/papers/fan-2026-23cic-borylation.pdf#page=5)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:42.905Z"
+}

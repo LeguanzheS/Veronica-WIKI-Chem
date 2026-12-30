@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "34e0a80a74d878db58af4021dcb0a9efcf7064080e4f884d4c1a2b7822ceee02",
+  "patch_id": "0001",
+  "page_id": "spin-vibronic-symmetry.md",
+  "time": "2026-12-15T21:04:48.335Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: spin-vibronic-symmetry.md\ntitle: 分子对称性与振动诱导耦合\naliases:\n  - 动态对称性破缺\nkeywords:\n  - 振动诱导自旋轨道耦合\n  - 自旋轨道耦合\n---\n\n# 分子对称性与振动诱导耦合\n\n## 简介\n\n::: wiki-intro\n平衡构型的对称性可能限制某些电子态间的耦合。沿振动坐标偏离这个构型时，瞬时对称性和耦合都可能发生变化。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：振动诱导自旋轨道耦合[^1]\n:::\n\n## 静态与有效耦合的排序\n\n降低对称性的 A、B 在固定构型上有约 0.20 和 0.18 cm⁻¹ 的 S₁–T₁ 耦合。纳入振动贡献后，母体 2S-BN 的有效耦合反而更大。[^1]\n\n## 怎样辨别坐标依赖\n\nDABNA 模拟比较了随构型变化和人为固定的耦合。这样可以在同一模型中检验振动调制，减少不同衍生物间能隙也发生变化带来的干扰。[^2]\n\n::: wiki-related\n- [[spin-orbit-coupling|自旋轨道耦合]]\n- [[ht-2026-soc-symmetry-distortion|对称性降低时的静态与振动诱导自旋轨道耦合]]\n- [[kim-2021-vibronic-resonance|DABNA 的三态振动共振与 RISC]]\n:::\n\n::: wiki-sources\n[^1]: 对称性降低时的静态与振动诱导自旋轨道耦合，[原件电子页 9，§IV Conclusions，静态与振动耦合](../raw/imports/papers/ht-2026-soc-symmetry-distortion.pdf#page=9)。\n[^2]: DABNA 的三态振动共振与 RISC，[电子页 6，PBME-nH 和 Fig. 5](../raw/imports/papers/kim-2021-vibronic-resonance.pdf#page=6)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:48.467Z"
+}

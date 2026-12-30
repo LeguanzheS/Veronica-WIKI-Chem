@@ -1,0 +1,34 @@
+{
+  "release": "chem-v1.0.0",
+  "files": {
+    "data/molecules.sqlite3": {
+      "bytes": 1959100416,
+      "sha256": "683d1800453672f7956c05ed3dcf253ee43360fe955221960218c71028dd1782"
+    },
+    "data/research-lab/desk8.sqlite3": {
+      "bytes": 191594496,
+      "sha256": "02294d53b3f6d673613df431496cee57860a1acc295699bf63baf8e25264e430"
+    },
+    "data/research-lab/structure.bin": {
+      "bytes": 190541848,
+      "sha256": "40754d14da18cad36cf664f482901378631baaf71d9dbfac2032ecfded5f9c58"
+    }
+  },
+  "parts": {
+    "chem-v1.zip.001": "1638b74ee46ef6df927381bd359bbb53c62e3b2089b1b0775d6a2f631a565e69",
+    "chem-v1.zip.002": "40eaa5b03fab1b9245cc9fb879bf5a6373bc7778fc00a0283af16a05d0d249cd",
+    "chem-v1.zip.003": "ce901015b58a6716de71f64d995bccafdb057e9e82480954db218031ab4498aa",
+    "chem-v1.zip.004": "8725035abb36979b33a3bc583a6ecc9adf8365ac9ea2ebfcfce70fc4a650f7ea",
+    "chem-v1.zip.005": "8a5b1a34a777cf5284e283b5b693b685ddcc4638d531e4fd07beed09a1b51839",
+    "chem-v1.zip.006": "628ef46cbacb96ca8d24443c2156b66cee81fe0c4221383f77f5f16d99844591",
+    "chem-v1.zip.007": "8c37c617442c93255161334374ea6d4767487fbd5a723ed42d2ec551d5845468",
+    "chem-v1.zip.008": "e4812a689d277d9132cf5954d1ec9365e6986e6be3c811734036b762b2a24cf5",
+    "chem-v1.zip.009": "93d6f9ccdef663687c0959ea64e12463b021d0f1dbdfa7f05121a6cc91d5deeb",
+    "chem-v1.zip.010": "d69ae79bea0b767fbfcfa5ab1625b2eec47bece1de591d29617ccf871072a44f",
+    "chem-v1.zip.011": "0348d9f668d3ac2d1f7df788d91b04645ab96350c1628a53466c8a5ae086ff0c",
+    "chem-v1.zip.012": "ddec2fca037b33bc60f1bf6e9e004f4a08cd99a2f3ea27022b095a7edd2dd6e2",
+    "chem-v1.zip.013": "b23b51ed13f78fffb03d06c9abc70dc820206fc912d367b66ea774af4064d30d",
+    "chem-v1.zip.014": "d2261b3ee0adeb4d8e124f87801bd765752388909ad24bbf7226f63a38c79572",
+    "chem-v1.zip.015": "09005081d93997f29a985435e5b0e822b479d0050791239bb9ba8f12da1c0336"
+  }
+}

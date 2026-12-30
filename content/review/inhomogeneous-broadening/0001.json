@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "8c51cd80cedd631971832cacfb22bb44a9769773ebe8c3adde5452c31114bcf3",
+  "patch_id": "0001",
+  "page_id": "inhomogeneous-broadening.md",
+  "time": "2026-12-15T21:04:37.230Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: inhomogeneous-broadening.md\ntitle: 薄膜发射的非均匀展宽\naliases:\n  - 位点展宽\n  - Inhomogeneous broadening\nkeywords:\n  - 局域环境\n  - 振动带\n  - 发射能量\n---\n\n# 薄膜发射的非均匀展宽\n\n## 简介\n\n::: wiki-intro\n同一种发光分子在薄膜中可能占据不同的局部环境，各位点的发射能量略有差别。将这些位点的发光叠加后，整体谱带可以比单个位点的谱带宽。[^1]\n:::\n\n::: wiki-infobox\n- 来源：不同发光位点的能量分布[^1]\n:::\n\n## 如何看主体的作用\n\n[[bz2cbz-2024-amorphous-host|不对称主体 Bz2cbz 的研究]]把较难有序堆积的主体与较弱的位点展宽联系起来。Fig. 8 比较 ν-DABNA-O-Me 在不同配方中的振动带面积，并列出甲苯 PL 参照。[^1][^2]\n\n## 哪些情况还要检查新物种\n\n[[stavrou-2021-excimer|ν-DABNA 浓度序列]]中出现了随浓度增长的第二条发射带，作者归于激基缔合物。若只保存整条谱线的半峰宽，新增发光组分和原有位点分布的变化可能混在一起。[^3]\n\n::: wiki-related\n- [[excimer-emission|激基缔合物发射]]\n- [[半峰全宽]]\n:::\n\n::: wiki-sources\n[^1]: 不对称 Bz2cbz 主体与深蓝光谱的形貌对照，[原件电子页 9，Conclusion，主体形貌](../raw/imports/papers/bz2cbz-2024-amorphous-host.pdf#page=9)。\n[^2]: 不对称 Bz2cbz 主体与深蓝光谱的形貌对照，[原件电子页 10，Fig. 8，不同主体的振动带](../raw/imports/papers/bz2cbz-2024-amorphous-host.pdf#page=10)。\n[^3]: ν-DABNA 的热振动能级与激基缔合物淬灭，[电子页 1／印刷页 8643，摘要](../raw/imports/papers/stavrou-2021-excimer.pdf#page=1)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:37.377Z"
+}

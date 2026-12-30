@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "580ea85acd4d876a6530427c0e688138f16aac02d7d9d0d3d2eaaac1cce1296d",
+  "patch_id": "0001",
+  "page_id": "current-efficacy.md",
+  "time": "2026-12-15T21:04:35.402Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: current-efficacy.md\ntitle: OLED 电流效率\naliases:\n  - 电流发光效率\n  - Current efficiency\nkeywords:\n  - 亮度\n  - 电流密度\n  - 视见函数\n---\n\n# OLED 电流效率\n\n## 简介\n\n::: wiki-intro\n电流效率用指定方向的亮度除以电流密度。若亮度以 cd/m² 给出、电流密度以 A/m² 给出，两者相除得到 cd/A。[^1]\n:::\n\n::: wiki-infobox\n- 单位：cd/A[^1]\n:::\n\n## 与峰值 EQE 放在一起读\n\n[[zhou-dv-qao-polymer|DV-oQAO 和 DV-pQAO 器件]]的最大电流效率分别为 14.41 与 13.92 cd/A，峰值 EQE 分别为 13.3% 与 12.7%。原文同时讨论了空穴注入和发光动力学。两项最大值的工作点需要各自查表。[^1]\n\n## 换算功率效率还缺什么\n\n若要从电流效率估计 lm/W，还要引入工作电压与发光角分布。[[yin-2025-ptsf-dptic|DPT-IC 器件的高亮度对照]]在同一亮度下分别需要 5.15 和 4.25 V，直接套用统一电压会丢失两组的实际电耗差。[^2][^3]\n\n::: wiki-related\n- [[power-efficacy|OLED 功率效率]]\n- [[angular-eqe|外量子效率的角积分修正]]\n:::\n\n::: wiki-sources\n[^1]: DV-oQAO 与 DV-pQAO 的位阻和交联器件，[电子页 8，两种聚合物器件的能级与效率](../raw/imports/papers/zhou-dv-qao-polymer.pdf#page=8)。\n[^2]: DPT-IC 的磷光辅助 TSF 与高亮度功率效率，[电子页 8，pTSF−1 配方、高亮度功率效率及寿命](../raw/imports/papers/yin-2025-ptsf-dptic.pdf#page=8)。\n[^3]: DPT-IC 的磷光辅助 TSF 与高亮度功率效率，[电子页 9，Table 1，各器件的效率、电压和寿命](../raw/imports/papers/yin-2025-ptsf-dptic.pdf#page=9)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:35.523Z"
+}

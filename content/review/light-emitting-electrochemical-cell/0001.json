@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "4682ba309bf24dadeb25d65ba1b2a065913fa0b19fe66692e443859dbfa7462f",
+  "patch_id": "0001",
+  "page_id": "light-emitting-electrochemical-cell.md",
+  "time": "2026-12-15T21:01:52.211Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: light-emitting-electrochemical-cell.md\ntitle: 发光电化学池\naliases:\n  - LEC\n  - Light-emitting electrochemical cell\nkeywords:\n  - 离子迁移\n  - 电化学掺杂\n  - 发光层\n---\n\n# 发光电化学池\n\n## 简介\n\n::: wiki-intro\n发光电化学池利用可移动离子参与电化学掺杂，影响电荷注入与发光区的形成。读器件数据时需同时看发光材料、离子体系和施加的驱动条件。[^1]\n:::\n\n::: wiki-infobox\n- 驱动条件示例：恒压或恒流[^1]\n:::\n\n## 同一研究中的不同工作点\n\n[[ionic-2024-mr-lec|离子型 DtBuCzB 衍生物]]在离子激基复合主体和小分子主体中分别报告 6.0 V 下最高 10.0% 与 4.0 V 下最高 13.0% 的 EQE。约 630 h 的半衰寿命来自另一项 10 A/m²、136 cd/m² 的恒流测试。[^1]\n\n## 降低客体浓度的两项后果\n\n[[edman-2023-dtbuczb-lec-preprint|DtBuCzB 的研究预印本]]中，优化配方的带宽为 31 nm，EQE 为 3.8%。较低客体浓度下带宽降到 28 nm，EQE 也降至 2.6%。选择配方时需要分别权衡颜色和效率。[^2]\n\n::: wiki-related\n- [[excited-complex|激基复合物]]\n- [[外量子效率]]\n:::\n\n::: wiki-sources\n[^1]: 离子型 MR-TADF 客体的窄带发光电化学电池，[原件电子页 11，Conclusion，主体系列和驱动条件](../raw/imports/papers/ionic-2024-mr-lec.pdf#page=11)。\n[^2]: DtBuCzB 发光电化学池的分散与器件对照，[原文电子页 5，Figure 3 与 Table 1 器件讨论](../raw/imports/papers/edman-2023-dtbuczb-lec-preprint.pdf#page=5)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:01:52.269Z"
+}

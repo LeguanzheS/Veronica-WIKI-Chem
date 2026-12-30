@@ -1,0 +1,32 @@
+---
+page_id: wu-2026-bo-dpab.md
+title: BO-DPAB3 与 BO-DPAB4 的扭曲拓扑和深蓝器件
+kind: entry
+description: 将三硼和四硼发射体的甲苯 PL、薄膜 RISC 与浓度依赖的 EL 对照。
+aliases:
+- BO-DPAB3
+- BO-DPAB4
+- Jian-Rong Wu 2026
+keywords:
+- 多硼
+- 螺旋骨架
+- 硼氧杂环
+- DOBNA-OAr
+- 深蓝光
+legacy_kind: paper
+---
+
+# BO-DPAB3 与 BO-DPAB4 的扭曲拓扑和深蓝器件
+
+
+Wu 等比较扭曲骨架的 BO-DPAB3 和 BO-DPAB4。在 298 K、10⁻⁵ mol/L 甲苯中，PL 峰分别为 453 和 449 nm，半峰全宽为 24 和 20 nm。在 5 wt% DOBNA-OAr 薄膜中，估算 RISC 速率分别为 3.23 × 10⁵ 和 2.95 × 10⁵ s⁻¹。[^film]
+
+器件比较 1、5 和 10 wt% 掺杂。两种发射体都在 5 wt% 时获得本系列的最高 EQE，BO-DPAB3 为 25.3%（EL 峰 460 nm），BO-DPAB4 为 30.1%（452 nm）。论文报告整组器件的 EL 半峰全宽范围为 30–36 nm。[^device]
+
+这项研究与 [[cao-2026-qb-topology|QB-U、QB-J、QB-I 的四硼异构体研究]] 都用 DOBNA-OAr 作器件主体。前者改变发射体浓度，后者固定浓度比较同分异构体，适合对照两种实验如何考察骨架构象。[^ref]
+
+## 来源信息
+
+[^film]: Jian-Rong Wu 等，*Angewandte Chemie International Edition* 65（2026），e7131096。[DOI](https://doi.org/10.1002/anie.7131096) · [电子页 4，Table 1 及表注](/moegirl-demo/raw-assets/papers/wu-2026-bo-dpab.pdf#page=4)。
+[^device]: 同文，[电子页 7，发光层与浓度对照](/moegirl-demo/raw-assets/papers/wu-2026-bo-dpab.pdf#page=7) · [电子页 8，Fig. 6](/moegirl-demo/raw-assets/papers/wu-2026-bo-dpab.pdf#page=8)。
+[^ref]: 同文，[电子页 10，参考文献 53](/moegirl-demo/raw-assets/papers/wu-2026-bo-dpab.pdf#page=10)。

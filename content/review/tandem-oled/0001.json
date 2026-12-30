@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "1d51f7558ccf35bbd811204682f6acbb000410c2314f9224c765d97964fa9109",
+  "patch_id": "0001",
+  "page_id": "tandem-oled.md",
+  "time": "2026-12-15T21:04:40.685Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: tandem-oled.md\ntitle: 串联 OLED\naliases:\n  - 叠层 OLED\n  - Tandem OLED\nkeywords:\n  - 发光单元\n  - 工作电压\n  - 高亮度\n---\n\n# 串联 OLED\n\n## 简介\n\n::: wiki-intro\n串联 OLED 在同一电流路径上叠置多个发光单元。每个单元都可以贡献光子，整机的电压开销也会随层结构改变。[^1]\n:::\n\n::: wiki-infobox\n- 计数对象：同一电流路径上的发光单元[^1]\n:::\n\n## 相同亮度下比较单元数\n\n[[zeng-mfldicz-tandem|mFLDICz 的单单元与双单元器件]]在 10,000 cd/m² 下的 EQE 分别为 8.7% 和 17.0%，双单元约为单单元的 1.95 倍。此时功率效率从 3.8 降到 2.8 lm/W。[^1]\n\n## 光谱和开启电压要分别读\n\n双单元在 1,000 cd/m² 下发射峰仍为 457 nm，半峰宽为 14 nm。单单元和双单元的 2.7 与 5.2 V 对应 1 cd/m² 的开启点。把三个亮度下的结果拼成一行会产生一个不存在的工作状态。[^1]\n\n::: wiki-related\n- [[power-efficacy|OLED 功率效率]]\n- [[外量子效率]]\n:::\n\n::: wiki-sources\n[^1]: mFLDICz 串联器件的外量子效率与功率效率分歧，[原文电子页 4，表 2，单单元和双单元串联器件](../raw/imports/papers/zeng-mfldicz-tandem.pdf#page=4)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:40.835Z"
+}

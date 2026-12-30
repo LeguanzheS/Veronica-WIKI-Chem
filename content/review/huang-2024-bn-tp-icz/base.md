@@ -1,0 +1,30 @@
+---
+page_id: huang-2024-bn-tp-icz.md
+title: BN-TP-ICz 杂八螺烯的绿光与浓度对照
+kind: entry
+description: 在统一的 PhCzBCz 主体中比较 P/M、三种浓度和高亮度效率。
+aliases:
+- BN-TP-ICz
+- P-BN-TP-ICz
+- M-BN-TP-ICz
+- Tingting Huang 2024
+keywords:
+- 杂螺烯
+- PhCzBCz
+- 浓度系列
+- 绿光
+- g_EL
+legacy_kind: paper
+---
+
+# BN-TP-ICz 杂八螺烯的绿光与浓度对照
+
+
+Huang、Yuan 等并合两个多重共振发色单元，得到 B,N 嵌入杂[8]螺烯 BN-TP-ICz。两种对映体均在 PhCzBCz 中按 3、5 和 8 wt% 制备直接器件。5 wt% 时，P/M 器件均在 540 nm 发光，半峰全宽为 38 nm，峰值 EQE 均为 32.0%。两者在 1,000 cd/m² 时分别为 6.1% 和 5.3%。直接器件的浓度明细可从 [[oled-evidence|器件数据]] 筛选。[^design][^table]
+
+5 wt% P/M 的 g_EL 分别为 +6.49 和 −7.74 × 10⁻⁴。原文把进一步的敏化实验放在补充图 S34–S37 和表 S5。另可和 [[zhao-2026-bn8h|含氮七元环 BN8H]] 对照两种杂[8]螺烯及各自的高亮度器件。[^table]
+
+## 来源信息
+
+[^design]: Tingting Huang、Li Yuan 等，*Chemical Science* 15（2024），15170–15177 · [DOI](https://doi.org/10.1039/d4sc03854a) · [电子页 5，器件配方和 Fig. 4](/moegirl-demo/raw-assets/papers/huang-2024-bn-tp-icz.pdf#page=5)。
+[^table]: 同文 · [电子页 6，Table 2、圆偏振正文及补充材料位置](/moegirl-demo/raw-assets/papers/huang-2024-bn-tp-icz.pdf#page=6)。

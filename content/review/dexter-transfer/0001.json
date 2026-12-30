@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "8c34351d498404fb18983fbbdadf373d3717cde7ccc71b0cd3a7e8c0b9278edc",
+  "patch_id": "0001",
+  "page_id": "dexter-transfer.md",
+  "time": "2026-12-15T21:01:50.984Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: dexter-transfer.md\ntitle: Dexter 能量转移\naliases:\n  - Dexter 转移\n  - Dexter energy transfer\nkeywords:\n  - 短程交换\n  - 三重态转移\n  - 空间屏蔽\n---\n\n# Dexter 能量转移\n\n## 简介\n\n::: wiki-intro\nDexter 能量转移通过电子交换传递激发能，对分子近距离接触十分敏感。敏化器件需要区分终端接收的三重态与承担发光的单重态。[^1]\n:::\n\n::: wiki-infobox\n- 关键条件：供受体间的轨道重叠[^1]\n:::\n\n## 给发光核加屏蔽层\n\n[[kim-2022-tbe-phosphor-sensitized|TBE01 和 TBE02 的设计]]用外围咔唑增加其他分子接近发光核的距离。作者同时讨论了空穴陷阱变化，未给出直接测量的 Dexter 速率。仅从器件寿命变化无法确定交换转移降低了多少。[^1][^2]\n\n## 如何选对照\n\n[[cho-2024-dexter|共价封装研究]]中两套无主体器件的峰值 EQE 分别为 16.4% 和 21.5%。这两套配方同时改变了敏化剂与终端。若要单独检验封装作用，应在相同敏化剂下比较带屏蔽和不带屏蔽的终端，并核对时间分辨信号。[^3]\n\n::: wiki-related\n- [[forster-radius|Förster 半径]]\n- [[energy-transfer|能量转移、分子内级联与超荧光]]\n:::\n\n::: wiki-sources\n[^1]: TBE01/02、PtON-TBBI 磷光敏化与深蓝 OLED 寿命，[电子页 2，Figure 1 与分子设计](../raw/imports/papers/kim-2022-tbe-phosphor-sensitized.pdf#page=2)。\n[^2]: TBE01/02、PtON-TBBI 磷光敏化与深蓝 OLED 寿命，[电子页 4，Figure 3–4，空穴器件及能级](../raw/imports/papers/kim-2022-tbe-phosphor-sensitized.pdf#page=4)。\n[^3]: 共价封装与无主体超荧光 OLED，[电子页 4／印刷页 522，Table 1 和 Fig. 2](../raw/imports/papers/cho-2024-dexter.pdf#page=4)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:01:51.043Z"
+}

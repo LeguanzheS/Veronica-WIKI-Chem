@@ -1,0 +1,15 @@
+{
+  "source": "chemistry snapshot",
+  "target": "data",
+  "sha256": {
+    "molecules.sqlite3": "683d1800453672f7956c05ed3dcf253ee43360fe955221960218c71028dd1782",
+    "paper-molecules.json": "6f90a1913a47b704a88ef7694d2937d552cf96e080df42544c55f11c5b02a336",
+    "molecular-identity-overrides.json": "6eece85c9a685437cb9ce27b0ac9285e3b1bcc0ccb5d422efe3ded3d2f08ad3c"
+  },
+  "workbook_sha256": "556abcd93f2dfc230ac0f8aa2d58fcffa6fca3622e431e7b7325fbf2b1908a81",
+  "published_utc": "20261215T043257899775Z",
+  "molecules": 338035,
+  "records": 1548768,
+  "structure_sources": {},
+  "structure_source_base_url": "/assets/molecular-sources/"
+}

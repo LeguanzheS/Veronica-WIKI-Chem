@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "53d5b5da792c8daf0d0c9521925fdaef80791058bab55885441649bcc8052358",
+  "patch_id": "0001",
+  "page_id": "top-emitting-oled.md",
+  "time": "2026-12-15T21:04:41.236Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: top-emitting-oled.md\ntitle: 顶发射 OLED\naliases:\n  - 顶部发射器件\n  - Top-emitting OLED\nkeywords:\n  - 微腔效应\n  - 发光方向\n  - 光谱带宽\n---\n\n# 顶发射 OLED\n\n## 简介\n\n::: wiki-intro\n顶发射 OLED 的光从顶部电极一侧离开器件。反射界面与半透明电极形成的光学环境可改变不同波长和出射方向的相对强度。[^1]\n:::\n\n::: wiki-infobox\n- 出光方向：相对基底从顶部电极一侧出光[^1]\n:::\n\n## 带宽缩小是否都来自微腔\n\n[[hu-2026-apt-bn|APT-Ph-BN 的两种架构]]中，3 wt% 激基复合物主体器件的带宽是 36 nm，2 wt% GH-P／GH-N 顶发射器件的带宽为 17.8 nm。发射体虽相同，主体和掺量也改变了，因此无法把全部差值归给光腔。[^1][^2]\n\n## 工作条件怎样对应\n\n同文顶发射器件在 1,000 cd/m² 下报告 52.3% 的 EQE。表格还单列了 10 mA/cm² 下的结果。固定亮度与固定电流密度的比较回答不同问题，引用时应写明所取列。[^2]\n\n::: wiki-related\n- [[angular-eqe|外量子效率的角积分修正]]\n- [[optical-outcoupling|OLED 光取出效率]]\n:::\n\n::: wiki-sources\n[^1]: AZP-BN／APT-BN 系列的顶发射与寿命，[电子页 7，混合主体、浓度、底发射与顶发射结构](../raw/imports/papers/hu-2026-apt-bn.pdf#page=7)。\n[^2]: AZP-BN／APT-BN 系列的顶发射与寿命，[电子页 8，Table 2，顶发射效率和 LT95](../raw/imports/papers/hu-2026-apt-bn.pdf#page=8)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:41.366Z"
+}

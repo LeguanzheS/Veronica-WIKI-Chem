@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "ea366985c0b366faa139265946550dc603b473e0602985ea50f841f4cd372281",
+  "patch_id": "0001",
+  "page_id": "multiobjective-screening.md",
+  "time": "2026-12-15T21:04:46.361Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: multiobjective-screening.md\ntitle: 多目标分子筛选\naliases:\n  - 多指标筛选\nkeywords:\n  - 候选排序\n  - 平均绝对误差与参照数据\n---\n\n# 多目标分子筛选\n\n## 简介\n\n::: wiki-intro\n多目标筛选同时考虑几个需要优化的性质。硬阈值可排除未达要求的候选，保留下来的结构仍可能在不同指标上各有优势。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：候选排序[^1]\n:::\n\n## 联合阈值的作用\n\n一项预印本在 747 个 TADF 分子中要求预测能隙小于 0.1 eV 且振子强度大于 0.1，得到 127 个候选，约占 17%。这一比例取决于起始集合。[^1]\n\n## 带宽与速率之间怎样取舍\n\nM2 的计算带宽为 148 meV，预测 T₁→S₁ 速率为 8.97 × 10⁵ s⁻¹。M5 更窄，带宽为 102 meV，但速率仅 3.30 × 10² s⁻¹。两者各有一项占优，选择前需明确哪一项有最低要求。[^2]\n\n::: wiki-related\n- [[prediction-error|平均绝对误差与参照数据]]\n- [[njafa-747-tadf-arxiv|747 种 TADF 分子的计算筛选与双指标阈值]]\n- [[cai-2024-mr-ml|以 DABNA-1 为起点的机器学习筛选与速率预测]]\n:::\n\n::: wiki-sources\n[^1]: 747 种 TADF 分子的计算筛选与双指标阈值，[电子页 1，摘要、样本规模、筛选规则与版本](../raw/imports/papers/njafa-747-tadf-arxiv.pdf#page=1)。\n[^2]: 以 DABNA-1 为起点的机器学习筛选与速率预测，[电子页 7，Table 1，带宽及计算跃迁速率](../raw/imports/papers/cai-2024-mr-ml.pdf#page=7)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:46.511Z"
+}

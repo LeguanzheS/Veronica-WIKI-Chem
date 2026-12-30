@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "6b400d82eb6ea4e7737dd4747fcaa4561fb7cc0e16c13911704f730001378e55",
+  "patch_id": "0001",
+  "page_id": "heavy-atom-environment.md",
+  "time": "2026-12-15T21:04:44.321Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: heavy-atom-environment.md\ntitle: 分子内重原子效应\naliases:\n  - 重原子取代\nkeywords:\n  - 硫硒替换\n  - 自旋轨道耦合\n---\n\n# 分子内重原子效应\n\n## 简介\n\n::: wiki-intro\n引入较重元素可改变轨道组成和自旋轨道耦合。取代位点、氧化状态和介质同时影响有关电子态，因此需在相同环境下比较同类跃迁。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：硫硒替换[^1]\n:::\n\n## 氧化状态的影响\n\n在 48 个候选的计算中，部分结构由硫改硒后耦合增强，氧化后部分耦合下降。比较时应记录孤对电子是否参与跃迁。[^1][^2]\n\n## 相态改变速率差\n\nBNSSe 与 BNSeSe 在固相模型中的 kRISC 约为 1.07 × 10⁷ 与 1.06 × 10⁷ s⁻¹，在甲苯中则为 3.04 × 10⁵ 与 4.79 × 10⁶ s⁻¹。同一对结构的优势随环境改变。[^3]\n\n::: wiki-related\n- [[spin-orbit-coupling|自旋轨道耦合]]\n- [[nathiya-2025-heavy-atom-oxidation|硫硒替换及氧化对 MR-TADF 的理论比较]]\n- [[li-heavy-atom-phase|重原子取代对计算 kRISC 的影响是否依赖介质]]\n:::\n\n::: wiki-sources\n[^1]: 硫硒替换及氧化对 MR-TADF 的理论比较，[原件电子页 1，摘要与方法概述](../raw/imports/papers/nathiya-2025-heavy-atom-oxidation.pdf#page=1)。\n[^2]: 硫硒替换及氧化对 MR-TADF 的理论比较，[原件电子页 12，§4 Conclusions](../raw/imports/papers/nathiya-2025-heavy-atom-oxidation.pdf#page=12)。\n[^3]: 重原子取代对计算 kRISC 的影响是否依赖介质，[电子页 10，表 II 两种相态的速率与波长](../raw/imports/papers/li-heavy-atom-phase.pdf#page=10)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:44.448Z"
+}

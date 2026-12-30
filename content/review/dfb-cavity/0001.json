@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "28e6341b78e6124f41099e96c39891e702555d163af2b04817673e5235c80c45",
+  "patch_id": "0001",
+  "page_id": "dfb-cavity.md",
+  "time": "2026-12-15T21:01:51.112Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: dfb-cavity.md\ntitle: 分布反馈光腔\naliases:\n  - DFB 光腔\n  - Distributed feedback cavity\nkeywords:\n  - 受激发射\n  - 光学反馈\n  - 有机激光\n---\n\n# 分布反馈光腔\n\n## 简介\n\n::: wiki-intro\n分布反馈光腔利用周期结构对传播中的光提供反馈。讨论这类器件的输出谱宽时，要区分光腔选择的模式与材料自身的发射带。[^1]\n:::\n\n::: wiki-infobox\n- 测量对象：带周期反馈结构的发光体系[^1]\n:::\n\n## 光谱和时间怎样相互印证\n\n[[tang-2024-czbnph-lasing|CzBNPh 的光泵实验]]在 DFB 腔内测得 0.24 nm 的输出带宽。阈值以下的衰减约为 6.0 ns，过阈值后出现约 0.03 ns 的快通道。作者将快通道归于受激发射，并说明了时间分辨率的限制。[^1][^2]\n\n## 能否把窄峰当成分子本征带宽\n\n同文还在无反馈腔的掺杂膜上测量边缘发光。两项实验的光路和反馈条件不同。检索窄带发光分子时，应将腔内输出、无腔放大自发辐射和低激发强度下的普通光致发光分别记录。[^3][^1]\n\n::: wiki-related\n- [[ase-threshold|放大自发辐射阈值]]\n- [[半峰全宽]]\n:::\n\n::: wiki-sources\n[^1]: 刚性 CzBNPh 的光泵激光与 OLED 稳定性，[电子页 5，Fig. 3、ASE稳定性、DFB阈值与瞬态通道](../raw/imports/papers/tang-2024-czbnph-lasing.pdf#page=5)。\n[^2]: 刚性 CzBNPh 的光泵激光与 OLED 稳定性，[电子页 6，Fig. 4、DFB谱及TA寿命正文](../raw/imports/papers/tang-2024-czbnph-lasing.pdf#page=6)。\n[^3]: 刚性 CzBNPh 的光泵激光与 OLED 稳定性，[电子页 4，Table 1、Fig. 2 和 ASE 阈值](../raw/imports/papers/tang-2024-czbnph-lasing.pdf#page=4)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:01:51.172Z"
+}

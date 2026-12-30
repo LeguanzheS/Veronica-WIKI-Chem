@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "9799f63b90f2e52c3f5fa7bae31f2480ae54ab2e321138c436c5915b009b8e94",
+  "patch_id": "0001",
+  "page_id": "helicene-red-narrow.md",
+  "time": "2026-12-15T21:07:23.103Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: helicene-red-narrow.md\ntitle: 螺烯从五环扩展至七环，红移一定要付出展宽代价吗？\naliases:\n  - BN-5H 与 BN-7H 的光物理对照\nkeywords:\n  - BN-5H\n  - BN-7H\n  - PLQY\n  - PL 峰值\n  - PL 半峰全宽\n---\n\n# 螺烯从五环扩展至七环，红移一定要付出展宽代价吗？\n\n## 简介\n\n::: wiki-intro\n在这对含氮螺烯中，较长波的发射体同时具有更小的波长半峰宽和更高的无氧溶液量子产率。\n:::\n\n::: wiki-infobox\n- 研究对象：BN-5H 与 BN-7H\n- 对照范围：无氧溶液、光谱\n:::\n\n## BN-5H 和 BN-7H 的配对数据\n\n论文见[[du-2026-bn5h-bn7h|BN-5H 与 BN-7H]]，结构可分别查看[BN-5H](/molecules/FIG-8294EC42A3CCC564)和[BN-7H](/molecules/FIG-B16C7AB876E70F9C)。[^1]\n\n甲苯浓度为 10⁻⁵ M。PLQY 取无氧样品，峰位和半峰宽取 298 K 的光谱。\n\n| 条件 | 指标 | BN-5H | BN-7H | 来源 |\n|---|---|---:|---:|---|\n| 无氧溶液 | PLQY（%） | 86 | 95 | [^2] |\n| 光谱 | PL 峰值（nm） | 506 | 524 | [^2] |\n| 光谱 | PL 半峰全宽（nm） | 27 | 23 | [^2] |\n\nBN-7H 相对 BN-5H 的峰位向长波移动 18 nm，半峰宽减少 4 nm。无氧溶液 PLQY 高出 9 个百分点。结构变化包括左侧含氮螺烯的扩展及两侧稠环的变化，不能将所有收益单独分配给螺旋圈数。\n\n## 红移近似但展宽方向相反\n\n正己烷中 SFX-3BN 比 SFX-2BN 红移 21 nm，半峰宽却从 18 增至 20 nm。红移方向相同，带宽响应相反。对照数据见[[li-2025-sfx-bn|SFX-2BN 与 SFX-3BN]]。[^3]\n\n## 证据边界\n\n要比较两个设计的结构效应，可在相同溶剂和浓度下测量两组的归一化发射谱及振动肩峰。溶液结论仍需用相同主体的浓度序列检验。\n\n::: wiki-sources\n[^1]: BN-5H 与 BN-7H，[正文电子页 2，Scheme 1 and Figure 1, full BN-5H versus BN-7H experimental structures](../raw/imports/papers/du-2026-bn5h-bn7h.pdf#page=2)。\n[^2]: BN-5H 与 BN-7H，[正文电子页 4，Table 1，1 × 10⁻⁵ M 甲苯的光谱、无氧 PLQY、寿命及计算速率](../raw/imports/papers/du-2026-bn5h-bn7h.pdf#page=4)。\n[^3]: SFX-2BN 与 SFX-3BN，[补充资料电子页 15，SI Table S5–S6，七溶剂光谱与 3 wt% 膜动力学](../raw/imports/papers/li-2025-sfx-bn-si.pdf#page=15)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:07:23.177Z"
+}

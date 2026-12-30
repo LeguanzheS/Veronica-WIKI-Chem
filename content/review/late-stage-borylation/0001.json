@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "4d2a29cc6a55f28ddcef8ab10f7b5947e2162e528240c159d7a366c214bd39d9",
+  "patch_id": "0001",
+  "page_id": "late-stage-borylation.md",
+  "time": "2026-12-15T21:04:45.095Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: late-stage-borylation.md\ntitle: 后期硼化修饰\naliases:\n  - 后期双硼化\nkeywords:\n  - 母体衍生化\n  - 区域选择性硼化\n---\n\n# 后期硼化修饰\n\n## 简介\n\n::: wiki-intro\n后期硼化在已构建的主要骨架上继续引入硼位点。把新产物与直接前体配对，有助于追踪这一步对光谱和器件表现的影响。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：母体衍生化[^1]\n:::\n\n## 峰位与寿命的不同响应\n\nν-DABNA-M 与 ν-DABNA-M-B-Mes 在 1 wt% 直接发光器件中的峰位由 477 移到 467 nm，带宽同为 16 nm。初始亮度 100 cd/m² 时 LT80 从 67 降至 15 h。[^1]\n\n## 分流路线的对照\n\nIDCz-Br 的一锅反应能给出单硼和两种双硼产物。共用起点只能说明合成来源，若要判断某一种单硼产物是否确为后续中间体，还需要反应路径证据。[^2]\n\n::: wiki-related\n- [[regioselective-borylation|区域选择性硼化]]\n- [[hao-2025-late-borylation|ν-DABNA-M-B-Mes 的后期双硼化与磷光敏化]]\n- [[lee-2026-bn-gyr-one-pot|IDCz-Br 一锅分流硼化获得 BN-G、BN-Y 和 BN-R]]\n:::\n\n::: wiki-sources\n[^1]: ν-DABNA-M-B-Mes 的后期双硼化与磷光敏化，[电子页 6，Table 2、器件配方和表注](../raw/imports/papers/hao-2025-late-borylation.pdf#page=6)。\n[^2]: IDCz-Br 一锅分流硼化获得 BN-G、BN-Y 和 BN-R，[电子页 2，合成、结构及分流解释](../raw/imports/papers/lee-2026-bn-gyr-one-pot.pdf#page=2)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:45.212Z"
+}

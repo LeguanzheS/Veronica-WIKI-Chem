@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "70ef3f5c44d9f92d901de99b939eeaf3b79f5e51fc5a575c9fb62696b542da28",
+  "patch_id": "0001",
+  "page_id": "solvent-shift.md",
+  "time": "2026-12-15T21:01:53.021Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: solvent-shift.md\ntitle: 溶剂致变色\naliases:\n  - 溶致变色\n  - Solvatochromism\nkeywords:\n  - 溶剂极性\n  - 光谱位移\n  - 双发射\n---\n\n# 溶剂致变色\n\n## 简介\n\n::: wiki-intro\n溶剂致变色描述溶剂改变时吸收带或发射带位置的变化。在发射研究中，随溶剂极性上升而向长波移动称为正溶剂致变色。[^1]\n:::\n\n::: wiki-infobox\n- 观察对象：同一溶质在不同溶剂中的光谱[^1]\n:::\n\n## 供体强度与介质的相互作用\n\n[[wu-2022-donor-dikta-excited-states|七种 DiKTa 衍生物]]中，较强供体组从甲苯换到更高极性的环境时表现出明显的正溶剂致变色和双发射。作者据此讨论长程电荷转移成分，弱供体系列主要保留短程特征。[^1][^2]\n\n## 双发射时如何追踪峰位\n\n两条发射带共存时，最高峰从一条带切换到另一条带也会让峰位发生跳变。比较溶剂序列时，可分别记录两带中心和相对强度，再用计算的 S₁、S₂ 差分密度检查态归属。[^2][^3]\n\n::: wiki-related\n- [[electron-hole-centroid|电子与空穴质心距离]]\n- [[charge-transfer-design|取代位置、骨架融合与电荷转移]]\n:::\n\n::: wiki-sources\n[^1]: DiKTa 供体取代如何改变 SRCT、LRCT 和 OLED 光谱，[电子页 5，溶剂化讨论](../raw/imports/papers/wu-2022-donor-dikta-excited-states.pdf#page=5)。\n[^2]: DiKTa 供体取代如何改变 SRCT、LRCT 和 OLED 光谱，[电子页 15，Figure S10，溶剂序列](../raw/imports/papers/wu-2022-donor-dikta-excited-states-si.pdf#page=15)。\n[^3]: DiKTa 供体取代如何改变 SRCT、LRCT 和 OLED 光谱，[电子页 3，计算与合成](../raw/imports/papers/wu-2022-donor-dikta-excited-states.pdf#page=3)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:01:53.079Z"
+}

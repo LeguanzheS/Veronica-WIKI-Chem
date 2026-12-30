@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "06f563ecb49aaea3e8d0afde67e678d1d95dd85406445bb054b1533162334f14",
+  "patch_id": "0001",
+  "page_id": "property-descriptor.md",
+  "time": "2026-12-15T21:04:47.340Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: property-descriptor.md\ntitle: 分子性质描述符\naliases:\n  - 量化描述符\nkeywords:\n  - 特征选择\n  - 多目标分子筛选\n---\n\n# 分子性质描述符\n\n## 简介\n\n::: wiki-intro\n描述符把结构或计算结果转为可比较的数值特征。选取特征时要说明它对应哪个电子态、需要怎样的输入，以及它在新候选上能否提前获得。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：特征选择[^1]\n:::\n\n## 同一类量对应不同目标\n\nLi 与 Shuai 研究 30 个含硫或硒的发光体，以发射重组能描述谱宽。对实验 kRISC，所考察的则是单重态和三重态之间重组能的倒数，线性关系 R² 为 0.700。混用两种重组能会改变特征含义。[^1][^2]\n\n## 分层计算的代价\n\n一项 RISC 筛选把拓扑和量化描述符分层，并从 4,376 个候选中筛选。比较不同模型时，还应记录为每个新结构生成输入特征所需的计算量。[^3]\n\n::: wiki-related\n- [[multiobjective-screening|多目标分子筛选]]\n- [[li-2025-sse-plqy-protocol|含硫硒 MR 分子的谱宽和 PLQY 计算流程]]\n- [[risc-2026-temporal-ml-screening|分层机器学习预测 RISC 与时间盲测]]\n:::\n\n::: wiki-sources\n[^1]: 含硫硒 MR 分子的谱宽和 PLQY 计算流程，[原件电子页 10，§IV Conclusion](../raw/imports/papers/li-2025-sse-plqy-protocol.pdf#page=10)。\n[^2]: 含硫硒 MR 分子的谱宽和 PLQY 计算流程，[原件电子页 2，摘要和目标](../raw/imports/papers/li-2025-sse-plqy-protocol.pdf#page=2)。\n[^3]: 分层机器学习预测 RISC 与时间盲测，[原件电子页 13，§4 Conclusion，时间盲测与虚拟筛选](../raw/imports/papers/risc-2026-temporal-ml-screening.pdf#page=13)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:47.475Z"
+}

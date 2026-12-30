@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "2e735c5ca9af49c6d1bae31e354f4d27d1f2423ed07c4f35dc027fa34f9f4392",
+  "patch_id": "0001",
+  "page_id": "planar-topological-chirality.md",
+  "time": "2026-12-19T20:05:55.990Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: planar-topological-chirality.md\ntitle: 平面手性与机械互锁拓扑手性\naliases:\n  - 环蕃平面手性与索烃拓扑手性\n  - 非中心手性多共振骨架\nkeywords:\n  - 平面手性\n  - 拓扑手性\n  - 环蕃\n  - 索烃\n  - 圆偏振\n---\n\n# 平面手性与机械互锁拓扑手性\n\n## 简介\n\n::: wiki-intro\n除螺旋手性与联芳轴手性外，多重共振发光体还可通过受限大环的平面手性或机械互锁双环的拓扑手性打破镜面对称。这两类几何设计同时改变发色核外围的立体遮蔽与空间耦合。[^1][^2]\n:::\n\n::: wiki-infobox\n- 手性几何：大环／环蕃平面手性、机械互锁[2]索烃拓扑手性\n- 共性特征：兼具空间位阻保护与非共价手性环境传递\n:::\n\n| 查阅内容 | 分子与工具 |\n|---|---|\n| 分子与性质 | [索烃模型 M-2](/molecules/LIB-C54A5D46236D8484) |\n\n## 平面手性骨架中的连接位点效应\n\n[[qi-2026-10ad-cp|Qi 等的 [10]AD 平面手性系列]]在 DMIC-TRZ／0.8 wt% 溶液加工发光层中固定同一手性骨架，比较三种外围发光单元连接方式：间位咔唑取代的 TmCz-[10]AD 同时给出 506 nm／39 nm 的最窄光谱、20.5% 的峰值 EQE 与 +6.1／−6.3 × 10⁻³ 的最大 |g_EL|，而对位连接 TpCz-[10]AD 的 |g_EL| 仅约 0.45 × 10⁻³。[[fan-2025-bn-cp|Fan 等的环蕃 BN-CP]] 将硼氮发色核直接嵌入环蕃平面，在 PPF／1 wt% 蒸镀器件中获得 432 nm／32 nm、CIE y = 0.04 的深蓝发射（峰值 EQE 23.3%）。连接位点与环张力同时影响跃迁偶极夹角和振动弛豫，不能仅按是否存在平面手性预测带宽或偏振度。[^1][^3][^4]\n\n| 体系与手性类别 | 发光层配方 | EL 峰／FWHM（nm） | 峰值 EQE（%） | 成对 g_EL（× 10⁻³） | 来源 |\n|---|---|---|---|---|---|\n| TpCz-[10]AD（平面手性） | DMIC-TRZ，0.8 wt%，溶液 | 551／63（4 V） | 17.2 | +0.44／−0.45 | [^1] |\n| TmCz-[10]AD（平面手性） | DMIC-TRZ，0.8 wt%，溶液 | 506／39（4 V） | 20.5 | +6.1／−6.3 | [^1] |\n| (Rmt)-2／(Smt)-2（[2]索烃拓扑手性） | DMIC-TRZ，3 wt%，溶液 | 500／36（6 V） | 15.6／17.6 | −2.0／+2.1 | [^2] |\n| BN-CP（环蕃骨架） | PPF，1 wt%，蒸镀 | 432／32 | 23.3 | 未报器件 g_EL | [^4] |\n\n## 机械互锁索烃中的溶液开关与固态器件边界\n\n[[wang-2025-catenane-cp|Wang 等的 [2]索烃拓扑手性发射体]]同样使用 DMIC-TRZ 溶液加工发光层（3 wt%），分离后的 (Rmt)-2 与 (Smt)-2 在 6 V 下给出 500 nm／36 nm 绿光及 −2.0／+2.1 × 10⁻³ 的 g_EL。原文还在溶液中展示了钠离子配位驱动的共构象切换与圆偏振光致发光开关；阅读时须把溶液离子刺激实验与无离子掺杂的固态电致发光器件分开，不能将溶液构象开关幅度直接外推为固态 OLED 的可调偏振范围。另可对照[[liao-2023-czp-cp|Czp 平面手性取代器件]]。[^5][^2]\n\n::: wiki-related\n- [[qi-2026-10ad-cp|[10]AD 平面手性骨架与溶液加工圆偏振 OLED]]\n- [[wang-2025-catenane-cp|[2]索烃拓扑手性发射体的构象调控与圆偏振 OLED]]\n- [[fan-2025-bn-cp|BN-CP 的环蕃结构与深蓝器件]]\n- [[chiral-perturbation|手性扰动与发光核心]]\n:::\n\n::: wiki-sources\n[^1]: [10]AD 平面手性骨架与溶液加工圆偏振 OLED，[电子页 9，Table 2 三种平面手性发射体的成对器件读数](../raw/imports/papers/qi-2026-10ad-cp.pdf#page=9)。\n[^2]: [2]索烃拓扑手性发射体的构象调控与圆偏振 OLED，[电子页 7，Fig. 5 与 Table 2 索烃圆偏振器件](../raw/imports/papers/wang-2025-catenane-cp.pdf#page=7)。\n[^3]: BN-CP 的环蕃结构与深蓝器件，[电子页 5，Table 1 稀甲苯光物理与 PPF 发光层](../raw/imports/papers/fan-2025-bn-cp.pdf#page=5)。\n[^4]: BN-CP 的环蕃结构与深蓝器件，[电子页 6，Fig. 6 深蓝 EL 光谱与峰值效率](../raw/imports/papers/fan-2025-bn-cp.pdf#page=6)。\n[^5]: [2]索烃拓扑手性发射体的构象调控与圆偏振 OLED，[电子页 6，钠离子共构象调控与器件浓度筛选](../raw/imports/papers/wang-2025-catenane-cp.pdf#page=6)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-19T20:05:57.034Z"
+}

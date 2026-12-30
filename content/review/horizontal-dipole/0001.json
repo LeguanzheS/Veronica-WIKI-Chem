@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "48bccffc1f45c237a9ba913db935f71fabd66c224c5178dd1be56ab16fe67c72",
+  "patch_id": "0001",
+  "page_id": "horizontal-dipole.md",
+  "time": "2026-12-15T21:01:51.941Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: horizontal-dipole.md\ntitle: 发光跃迁偶极取向\naliases:\n  - 发光偶极取向\n  - Transition dipole orientation\nkeywords:\n  - 水平分量\n  - 光取出\n  - 薄膜各向异性\n---\n\n# 发光跃迁偶极取向\n\n## 简介\n\n::: wiki-intro\n发光跃迁偶极取向描述发光跃迁相对于薄膜平面的方向分布。解释水平分量时，需要知道各向异性因子采用的定义。[^1]\n:::\n\n::: wiki-infobox\n- 参照平面：薄膜所在平面[^1]\n:::\n\n## 从垂直分量读出水平分量\n\n[[chen-2023-dikta-lc-orientation|DiKTa-LC 旋涂纯膜]]报告的各向异性因子为 0.28。按该文的定义，水平分量为 1 − 0.28，即约 72%。这个数值属于旋涂纯膜，不能直接填入另一种主体中的掺杂膜记录。[^1]\n\n## 能否从分子外形预测取向\n\n[[dikta-2025-sbf-position-orientation|螺二芴修饰的 DiKTa 系列]]中，DiKTaSBF 的计算线性和平面性指标最低，薄膜中测到的偶极却最偏水平。比较分子形状和取向时，应分别注明几何数据的来源与薄膜制备条件。[^2]\n\n::: wiki-related\n- [[dikta-materials|DiKTa 及其羰基型衍生物]]\n- [[angular-eqe|外量子效率的角积分修正]]\n:::\n\n::: wiki-sources\n[^1]: DiKTa-LC 薄膜的发光偶极取向，[原文电子页 7](../raw/imports/papers/chen-2023-dikta-lc-orientation.pdf#page=7)。\n[^2]: 螺二芴取代位置与 DiKTa 发光偶极取向，[原件电子页 13，Conclusion，取向与几何对照](../raw/imports/papers/dikta-2025-sbf-position-orientation.pdf#page=13)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:01:51.999Z"
+}

@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "5adde101195671077c2341d469529a6b12e98ce889f50d224d5d4956e55e37af",
+  "patch_id": "0001",
+  "page_id": "exciton-diffusion.md",
+  "time": "2026-12-15T21:04:35.929Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: exciton-diffusion.md\ntitle: 激子扩散\naliases:\n  - 激发能扩散\n  - Exciton diffusion\nkeywords:\n  - 单重态迁移\n  - 光谱重叠\n  - 空间分布\n---\n\n# 激子扩散\n\n## 简介\n\n::: wiki-intro\n激子扩散描述激发能在材料中经过多次迁移产生的空间扩展。分析薄膜的高亮度损失时，迁移会影响激子相遇的机会。[^1]\n:::\n\n::: wiki-infobox\n- 迁移对象：电子激发能[^1]\n:::\n\n## 窄带分子为什么也会迁移\n\n[[king-preprint-exciton-diffusion-rolloff|King 等的预印本]]把小 Stokes 位移、吸收与发射重叠、单重态扩散和滚降联系起来。窄带只说明谱带宽度较小，若吸收和发射靠得很近，两条带仍可能明显重叠。[^1]\n\n## 距离和取向怎样进入模型\n\n[[cy-tmcpbn-morphology-ret|Cy-tmCPBN 的模拟]]中，加入 Cy-tmCP 后二联体间距增大，供体布居衰减变慢。比较纯膜与掺杂膜时，可检查分子间距和局部取向分布，避免把全部变化都归给光谱重叠。[^2]\n\n::: wiki-related\n- [[forster-radius|Förster 半径]]\n- [[local-packing|薄膜局部堆积]]\n:::\n\n::: wiki-sources\n[^1]: 发光吸收重叠、单重态扩散与效率滚降，[原件电子页 3，Abstract，重叠和扩散解释](../raw/imports/papers/king-preprint-exciton-diffusion-rolloff.pdf#page=3)。\n[^2]: Cy-tmCPBN 二联体 · 形貌如何影响转移路径，[电子页 10，结论与动力学模拟](../raw/imports/papers/cy-tmcpbn-morphology-ret.pdf#page=10)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:36.063Z"
+}

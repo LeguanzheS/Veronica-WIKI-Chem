@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "88607373b9f4bd8bcfc6ff252c79d7c37045a8228ab8ce8bb189c5dd7703716d",
+  "patch_id": "0001",
+  "page_id": "minimum-energy-crossing.md",
+  "time": "2026-12-15T21:04:45.567Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: minimum-energy-crossing.md\ntitle: 最低能量交叉点\naliases:\n  - MECP\nkeywords:\n  - 势能面\n  - 自旋轨道耦合\n---\n\n# 最低能量交叉点\n\n## 简介\n\n::: wiki-intro\n两张电子态势能面能量相等的一系列核构型构成交叉缝。沿交叉缝寻找最低能量构型，可以估计接近交叉区域需要的结构变化。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：势能面[^1]\n:::\n\n## 到达交叉位置的代价\n\n给体修饰 MR 分子的研究同时比较交叉点的自旋轨道耦合和从极小值抵达该点的难易，1CZ3 与 1TD3 在两项上较均衡。[^1][^2]\n\n## 只知道能隙还缺什么\n\nCzBN 与 CzBN_2S 的表列能隙同为 0.12 eV，预测 kRISC 却相差约 242 倍。这组数据可以提出交叉构型是否可达的问题，单凭速率比仍无法求得交叉点势垒。[^3]\n\n::: wiki-related\n- [[spin-orbit-coupling|自旋轨道耦合]]\n- [[lrct-2026-crossing-risc|给体修饰 MR 发光体的交叉点与 RISC 计算]]\n- [[bai-czbn-thesis|白晋朴硕士论文｜相同能隙下 CzBN 与 CzBN_2S 的速率差]]\n:::\n\n::: wiki-sources\n[^1]: 给体修饰 MR 发光体的交叉点与 RISC 计算，[原件电子页 6，Conclusion，交叉点及耦合](../raw/imports/papers/lrct-2026-crossing-risc.pdf#page=6)。\n[^2]: 给体修饰 MR 发光体的交叉点与 RISC 计算，[原件电子页 4，Table 1，单三重态能隙与误差](../raw/imports/papers/lrct-2026-crossing-risc.pdf#page=4)。\n[^3]: 白晋朴硕士论文｜相同能隙下 CzBN 与 CzBN_2S 的速率差，[电子页 56，表 3.15 速率与能级](../raw/imports/papers/bai-czbn-thesis.pdf#page=56)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:45.708Z"
+}

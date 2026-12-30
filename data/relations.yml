@@ -1,0 +1,238 @@
+- from: "0043"
+  relationship: 正式发表版 DOI
+  to_doi: 10.1016/j.cej.2021.131169
+  evidence: 本地图文稿电子页 1 的题名与作者、电子页 14 的 2PTZBN 器件结果与 ChemRxiv v1 一致。ChemRxiv 条目链接到期刊发表版。
+  evidence_page: 1
+  from_doi: 10.26434/chemrxiv.14046296.v1
+- from: "1307"
+  relationship: 正式发表版 DOI
+  to_doi: 10.1038/s41563-024-02004-w
+  evidence: Research Square v1 与 Nature Materials 发表版的题名、研究团队、PhCN 辅助受体路线及蓝光 221 h LT95 一致。本地表格保留预印本的页码。
+  evidence_page: 2
+  from_doi: 10.21203/rs.3.rs-4025018/v1
+- from: "0771"
+  relationship: 正式发表版 DOI
+  to_doi: 10.1016/j.saa.2026.127983
+  evidence: 本地 SSRN 预印本电子页 1 的题名、作者与 SSRN 6156535 一致。期刊页面的题名、作者和 NBNPO／NBOPO 基准与本地稿一致。
+  evidence_page: 1
+  from_doi: 10.2139/ssrn.6156535
+- from: "0134"
+  relationship: 正式发表版 DOI
+  to_doi: 10.1002/anie.202300492
+  evidence: 本地电子页 1 的题名与作者、电子页 10 的 Table 3 与 ChemRxiv v1 一致。ChemRxiv 版本页的 Now Published 栏指向期刊 DOI。
+  evidence_page: 1
+  from_doi: 10.26434/chemrxiv-2022-s8nnj
+- from: "0496"
+  to: "0661"
+  relationship: 同项研究的正式发表版
+  inverse: 对应 ChemRxiv 预印本
+  to_doi: 10.1038/s41467-026-77554-5
+  evidence: 0496 电子页 1 与 0661 电子页 1 的题名和作者相同。0496 电子页 15 与 0661 电子页 5 均报告 DDCzBPh／DDCzBPy 在 780 nm 的 118／142 GM。
+  evidence_page: 15
+  from_doi: 10.26434/chemrxiv-2025-j07wl
+- from: "0083"
+  to: "0082"
+  relationship: 封面介绍所引用的研究正文
+  inverse: 对应期刊封面介绍
+  evidence: 0083 电子页 1 明确指向正文 DOI 10.1002/chem.202201605
+  evidence_page: 1
+  from_doi: 10.1002/chem.202202289
+- from: "0300"
+  to: "0427"
+  relationship: 同项研究的正式发表版
+  inverse: 对应预印本
+  evidence: Research Square 预印本电子页 2 的 Version of Record 明确指向 10.1038/s41467-024-55620-0
+  evidence_page: 2
+  from_doi: 10.21203/rs.3.rs-4184912/v1
+- from: "0108"
+  to: "0094"
+  relationship: 同项研究的正式发表版
+  inverse: 对应预印本
+  evidence: Research Square 预印本电子页 1 的 Version of Record 明确指向 10.1038/s42004-022-00668-6
+  evidence_page: 1
+  from_doi: 10.21203/rs.3.rs-1360800/v1
+- from: "0107"
+  relationship: 正式发表版 DOI
+  to_doi: 10.1038/s41566-022-01083-y
+  evidence: Research Square 预印本电子页 1 的 Version of Record 明确指向 10.1038/s41566-022-01083-y
+  evidence_page: 1
+  from_doi: 10.21203/rs.3.rs-1145606/v1
+- from: "0182"
+  relationship: 正式发表版 DOI
+  to_doi: 10.1002/adfm.202306170
+  evidence: Research Square 预印本电子页 1 的 Version of Record 明确指向 10.1002/adfm.202306170
+  evidence_page: 1
+  from_doi: 10.21203/rs.3.rs-2772282/v1
+- from: "0184"
+  to: "0260"
+  relationship: 同项研究的正式发表版
+  inverse: 对应预印本
+  to_doi: 10.1038/s41467-024-49069-4
+  evidence: Research Square 预印本电子页 1 的 Version of Record 明确指向 10.1038/s41467-024-49069-4
+  evidence_page: 1
+  from_doi: 10.21203/rs.3.rs-3387334/v1
+- from: "0185"
+  relationship: 正式发表版 DOI
+  to_doi: 10.1038/s41566-024-01508-w
+  evidence: Research Square 预印本电子页 1 的 Version of Record 明确指向 10.1038/s41566-024-01508-w
+  evidence_page: 1
+  from_doi: 10.21203/rs.3.rs-3489134/v1
+- from: "0477"
+  to: "0660"
+  relationship: 同项研究的正式发表版
+  inverse: 对应预印本
+  to_doi: 10.1038/s41467-026-76914-5
+  evidence: Research Square 预印本电子页 1 的 Version of Record 明确指向 10.1038/s41467-026-76914-5
+  evidence_page: 1
+  from_doi: 10.21203/rs.3.rs-6308443/v1
+- from: "1305"
+  relationship: 正式发表版 DOI
+  to_doi: 10.1038/s41563-026-02529-2
+  evidence: Research Square 预印本电子页 1 的 Version of Record 明确指向 10.1038/s41563-026-02529-2
+  evidence_page: 1
+  from_doi: 10.21203/rs.3.rs-7669597/v1
+- from: "1309"
+  relationship: 正式发表版 DOI
+  to_doi: 10.1038/s41566-024-01379-1
+  evidence: Research Square 预印本电子页 1 的 Version of Record 明确指向 10.1038/s41566-024-01379-1
+  evidence_page: 1
+  from_doi: 10.21203/rs.3.rs-3354760/v1
+- from: "1391"
+  to: "1181"
+  relationship: 同项研究的正式发表版
+  inverse: 对应预印本
+  to_doi: 10.1038/s41467-024-50370-5
+  evidence: Research Square 预印本电子页 2 的 Version of Record 明确指向 10.1038/s41467-024-50370-5
+  evidence_page: 2
+  from_doi: 10.21203/rs.3.rs-3917853/v1
+- from: "1460"
+  relationship: 正式发表版 DOI
+  to_doi: 10.1002/adfm.202110356
+  evidence: Research Square 预印本电子页 1 的 Version of Record 明确指向 10.1002/adfm.202110356
+  evidence_page: 1
+  from_doi: 10.21203/rs.3.rs-537019/v1
+- from: "1413"
+  to: "0361"
+  relationship: 同项研究的正式发表版
+  inverse: 对应预印本
+  to_doi: 10.1002/anie.202506999
+  evidence: ChemRxiv 预印本与 Angewandte Chemie 论文作者和研究分子一致，预印本电子页 19 与发表版电子页 8 的 Table 2 四个器件行一致
+  evidence_page: 19
+  from_doi: 10.26434/chemrxiv-2025-5bg6g
+- from: "0127"
+  to: "0140"
+  relationship: 同项研究的国际版
+  inverse: 对应德文期刊版
+  evidence: 两份本地期刊 PDF 的作者、研究内容、电子页 5–6 的原表一致。0127 的电子页 1 列出国际版 DOI 10.1002/anie.202305182。
+  evidence_page: 1
+  from_doi: 10.1002/ange.202305182
+- from: "0189"
+  to: "0140"
+  relationship: 同项研究的国际版
+  inverse: 对应本地预印本稿
+  evidence: 本地稿电子页 1 的作者及电子页 11 的四种发光层和 EQE 与国际版电子页 6 相符。国际版电子页 1 另标出期刊论文的预印本 DOI。
+  evidence_page: 11
+- from: "0454"
+  relationship: 正式发表版 DOI
+  to_doi: 10.1039/d5mh01353d
+  evidence: 本地稿的模板 DOI 是占位符。RSC 正式版题名、作者及 24.3% 峰值和 1,000 cd/m² 时 23.9% 的 EQE 与本地稿吻合。
+  evidence_page: 2
+- from: "0312"
+  relationship: 正式发表版 DOI
+  to_doi: 10.1039/d4tc00429a
+  evidence: 预印本与 RSC 正式版的题名、第一作者及 BN-Ad 峰值 EQE 32.3%、50 wt% 的 11.2% 吻合。两版作者名单有差异。
+  evidence_page: 8
+  from_doi: 10.22541/au.171006785.59036837/v1
+
+- from: 0481
+  relationship: 正式发表版 DOI
+  to_doi: 10.1016/j.optmat.2025.117163
+  from_doi: 10.2139/ssrn.5200988
+  evidence: 本地稿电子页 1 的题名、作者、SSRN 标识和电子页 9–10 的 2CzphQAO 峰值 EQE 12.1%／CIE (0.13, 0.14)，与
+    SSRN 书目和期刊正文预览的题名、作者、发射体与器件数据一致。
+  evidence_url: https://www.sciencedirect.com/science/article/pii/S0925346725005233
+- from: '0611'
+  relationship: 正式发表版 DOI
+  from_doi: 10.2139/ssrn.7042386
+  to_doi: 10.1016/j.cej.2026.181147
+  evidence: SSRN 页与 Elsevier 期刊页的题名、五位作者、BNPXZ-PO／PS 与 BNPTZ-PO／PS 四种发射体一致；Elsevier
+    摘要也给出直接峰值 EQE 24.8%–30.8%、敏化峰值 35.2% 和最大 k_RISC 1.98 × 10⁵ s⁻¹。
+  evidence_url: https://www.sciencedirect.com/science/article/pii/S1385894726086092
+- from: '1090'
+  relationship: 正式发表版 DOI
+  to_doi: 10.1016/j.orgel.2026.107444
+  from_doi: 10.2139/ssrn.6546317
+  evidence: 本地稿电子页 1 的题名、作者、SSRN 标识和电子页 17 的 BNOCz-NPS 峰值 EQE 32.9%／CIE y 0.067，与
+    SSRN 书目和期刊摘要的题名、作者、发射体与器件数据一致。
+  evidence_url: https://www.sciencedirect.com/science/article/pii/S156611992600073X
+
+- from: '0401'
+  relationship: 正式发表版 DOI
+  to_doi: 10.1016/j.cej.2025.168939
+  from_doi: 10.2139/ssrn.5375719
+  evidence: 本地预印本电子页 1 的题名、七位作者及 SSRN 5375719 与 SSRN 登记匹配，期刊页面显示相同题名、作者及 509/513/520/531
+    nm 的四个 EL 峰位，正式发表于 Chemical Engineering Journal 524 (2025), 168939。
+  evidence_url: https://www.sciencedirect.com/science/article/pii/S1385894725097815
+- from: 0618
+  relationship: 正式发表版 DOI
+  from_doi: 10.2139/ssrn.5391156
+  to_doi: 10.1016/j.dyepig.2025.113313
+  evidence: 本地 PDF 封面给出 SSRN 5391156 与六名作者。Crossref 和 Dyes and Pigments 出版记录一致列出相同题名、作者与内容，并确认卷
+    246、文章号 113313；Fan 等预印本电子页 18 参考文献 [58] 另证期刊题录。
+  evidence_url: https://www.sciencedirect.com/science/article/pii/S0143720825006837
+
+- from: '1249'
+  to: '1036'
+  relationship: 同项研究的正式发表版
+  inverse: 对应 ChemRxiv v1
+  from_doi: 10.26434/chemrxiv-2025-xlnbw
+  to_doi: 10.1002/adom.71254
+  evidence: ChemRxiv PDF 电子页 1 同题、同五位作者和三个 SpAc-DBN 终端，页脚标注预印本 DOI。两版超荧光器件 Table 3
+    的主要 EQE 相符，常规器件表有版次修订。
+  evidence_page: 1
+  evidence_url: https://www.cambridge.org/engage/chemrxiv/article-details/68d639333e708a764957c8c3
+
+- from: 0628
+  relationship: 正式发表版 DOI
+  from_doi: 10.2139/ssrn.6150846
+  to_doi: 10.1016/j.orgel.2026.107407
+  evidence: SSRN 封面与 Organic Electronics 出版记录的六名作者、完整题名及 Me-t-DABNA-SF 对应。期刊摘要列出相同的
+    27.9% 和 35.6% 两种器件结果。
+  evidence_url: https://www.sciencedirect.com/science/article/pii/S1566119926000364
+
+- from: '0722'
+  to: '0715'
+  relationship: 更正所对应的原始论文
+  inverse: 对应的正式图1更正
+  from_doi: 10.1039/d6sc90086k
+  to_doi: 10.1039/d6sc00582a
+  evidence: 更正稿电子页1明确给出原研究题名、作者与DOI，并说明替换Figure 1的RISC指数及BNSeSe溶液FWHM。
+  evidence_page: 1
+
+- from: 0799
+  relationship: 正式发表版 DOI
+  from_doi: 10.26434/chemrxiv.13285847.v1
+  to_doi: 10.1002/adom.202100825
+  evidence: Cambridge Open Engage 的 ChemRxiv Version 1 页在 Now Published 区明确链接正式版 DOI，主文两材料、作者群与章节对应，正式版增加作者和共主体器件。
+  evidence_url: https://www.cambridge.org/engage/chemrxiv/article-details/60c75251469df422ddf44b52
+
+- from: '1207'
+  to: 0866
+  relationship: 同项研究的正式发表版
+  inverse: 对应 ChemRxiv 预印本
+  to_doi: 10.1039/d3tc00641g
+  from_doi: 10.26434/chemrxiv-2023-rjrgg
+  evidence_page: 14
+  evidence_url: https://www.zysman-colman.com/publications_en.php
+  evidence: 课题组出版目录225号明确将两 DOI 对应在同一条目；1207电子页1与0866电子页2题录一致，1207电子页14与0866电子页9 OLED
+    Table 2三行逐项相同。1207电子页4、12、16有不同延迟寿命文字，电子页14–15与正式正文的LEC主体标签不同。
+
+- from: '1264'
+  to: 0583
+  from_doi: 10.26434/chemrxiv-2025-49rr0
+  to_doi: 10.1002/anie.9957319
+  relationship: 同项研究的正式发表版
+  inverse: 对应 ChemRxiv 预印本
+  evidence_page: 13
+  evidence: 1264电子1与0583电子1题名、作者一致；1264电子10 Table 2与0583电子7 Table 1三组主光物理数值一致（甲苯、1.5
+    wt% mCP:PPT、5 wt% 26DCzPPy）；1264电子13 Table 3与0583电子9 Table 2四行OLED数据全部相同。正式版电子6增列Arrhenius分析。

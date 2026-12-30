@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "037e4db214fef7632600f62d966758810c135adc2b98ae6fac79627c2c5747b7",
+  "patch_id": "0001",
+  "page_id": "internal-conversion.md",
+  "time": "2026-12-15T21:04:44.571Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: internal-conversion.md\ntitle: 内转换\naliases:\n  - 内转换速率\nkeywords:\n  - 非辐射衰减\n  - 振动模式与电子态耦合\n---\n\n# 内转换\n\n## 简介\n\n::: wiki-intro\n内转换是相同自旋多重度的电子态间发生的非辐射跃迁。讨论它对发光的影响时，应标明初末态以及跃迁后布居流向何处。[^1]\n:::\n\n::: wiki-infobox\n- 研究对象：非辐射衰减[^1]\n:::\n\n## 哪些振动参与衰减\n\n在四种发光体的逐模式计算中，较低频的离域振动更多参与内转换，较高频的局域振动更多贡献自旋转换。这个频率分工只适用于所比较的样品。[^1][^2]\n\n## 忽略内转换的代价\n\n2tCPD 的补充材料在估计速率时忽略单重态内转换。如果该通道实际存在，把所有未发光布居都归入系间窜越会高估后者的贡献。[^3]\n\n::: wiki-related\n- [[vibronic-mode|振动模式与电子态耦合]]\n- [[sanyam-2026-mode-resolved-vibronic|四种 MR 发光体的逐振动模式动力学计算]]\n- [[jiang-2026-2tcpd-conformation|2tCPD 的溶剂依赖船式和椅式发光及低频振动波包]]\n:::\n\n::: wiki-sources\n[^1]: 四种 MR 发光体的逐振动模式动力学计算，[原件电子页 1，摘要与四种材料](../raw/imports/papers/sanyam-2026-mode-resolved-vibronic.pdf#page=1)。\n[^2]: 四种 MR 发光体的逐振动模式动力学计算，[原件电子页 11，Conclusion，模式与速率分析](../raw/imports/papers/sanyam-2026-mode-resolved-vibronic.pdf#page=11)。\n[^3]: 2tCPD 的溶剂依赖船式和椅式发光及低频振动波包，[SI S2，同一合成批次与 PL 量值](../raw/imports/papers/jiang-2026-2tcpd-conformation-si.pdf#page=2)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:44.699Z"
+}

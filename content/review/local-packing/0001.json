@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "abc85d68af5e9ef6bc4b2ecfa31266024118be1c276691de1a21b67dc296fd70",
+  "patch_id": "0001",
+  "page_id": "local-packing.md",
+  "time": "2026-12-15T21:04:38.066Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: local-packing.md\ntitle: 薄膜局部堆积\naliases:\n  - 局部取向分布\n  - Local molecular packing\nkeywords:\n  - 分子动力学\n  - 近邻距离\n  - 共振传能\n---\n\n# 薄膜局部堆积\n\n## 简介\n\n::: wiki-intro\n薄膜局部堆积描述相邻分子的相对位置、距离和朝向。宏观上近似各向同性的薄膜，仍可含有取向各异的局部分子对。[^1]\n:::\n\n::: wiki-infobox\n- 观察尺度：近邻分子对[^1]\n:::\n\n## 从构型到能量转移\n\n[[cy-tmcpbn-morphology-ret|Cy-tmCPBN 研究]]结合分子动力学、量子化学和动力学蒙特卡洛。模拟中纯膜紧密堆积有利于分子间传能，稀释后分子间距增大，分子内和分子间通道都影响供体布居衰减。[^1][^2]\n\n## 怎样与取向实验相接\n\n[[bz2cbz-2024-amorphous-host|Bz2cbz 主体研究]]比较不同配方下的振动带面积。此类光谱能检验局部环境改变的后果，但不能唯一还原近邻分子的朝向。判断某一堆积模式时宜另列结构证据。[^3]\n\n::: wiki-related\n- [[exciton-diffusion|激子扩散]]\n- [[horizontal-dipole|发光跃迁偶极取向]]\n:::\n\n::: wiki-sources\n[^1]: Cy-tmCPBN 二联体 · 形貌如何影响转移路径，[电子页 1，二联体与掺杂主体](../raw/imports/papers/cy-tmcpbn-morphology-ret.pdf#page=1)。\n[^2]: Cy-tmCPBN 二联体 · 形貌如何影响转移路径，[电子页 10，结论与动力学模拟](../raw/imports/papers/cy-tmcpbn-morphology-ret.pdf#page=10)。\n[^3]: 不对称 Bz2cbz 主体与深蓝光谱的形貌对照，[原件电子页 10，Fig. 8，不同主体的振动带](../raw/imports/papers/bz2cbz-2024-amorphous-host.pdf#page=10)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:04:38.191Z"
+}

@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "4bbad3cc18951c9d5907194fe321eb1ff890512ca99f298d9b7e818ff606fc86",
+  "patch_id": "0001",
+  "page_id": "tbe-whitepoint.md",
+  "time": "2026-12-15T21:11:40.328Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: tbe-whitepoint.md\ntitle: 为同一白点选择蓝光驱动时，TBE02 能同时延长 LT95 和 LT50 吗？\naliases:\n  - 白点驱动与 TBE 寿命\nkeywords:\n  - PtON-TBBI\n  - TBE02\n  - 白点\n  - 顶发射\n---\n\n# 为同一白点选择蓝光驱动时，TBE02 能同时延长 LT95 和 LT50 吗？\n\n## 简介\n\n::: wiki-intro\n相对无终端器件，TBE02 的 LT95 稍短，LT50 却更长。不同蓝色色度对应的起始亮度也不同。\n:::\n\n::: wiki-infobox\n- 研究对象：PtON-TBBI\n- 对照内容：白点驱动与 TBE 寿命\n:::\n\n## 先保留亮度差异\n\n顶发射器件固定 13 wt% PtON-TBBI，D3 和 D4 各有 1 wt% 终端，按目标白点及蓝光色度选择驱动。寿命采用 Table 3 的三样品平均。 数据取自[[kim-2022-tbe-phosphor-sensitized|TBE01/02、PtON-TBBI 磷光敏化与深蓝 OLED 寿命]]。[^1]\n\n| 器件 | 起始亮度（cd/m²） | LT95（h） | LT50（h） |\n|---|---:|---:|---:|\n| D1 无终端 | 1527 | 35.8 | 547 |\n| D3 TBE01 | 1399 | 16.3 | 290.6 |\n| D4 TBE02 | 1260 | 33.3 | 681.5 |\n\n## 早期衰减和后续衰减分开算\n\nD4 比 D1 早 2.5 h 到达 95% 亮度，却晚 134.5 h 到达半亮度。D1 的正文另写 547.8 h，改用该值也不改变两种终点的排序。[^1]\n\n## 结论的适用范围\n\n这项比较适用于给定白点目标下的驱动方案。若要检验终端对老化速率的影响，还应补充同初始亮度及同电流密度的两套曲线。\n\n::: wiki-related\n- [[blue-lifetime-segments|同在 420 cd/m² 起测，M-tDABNA 的 LT95 优势能维持到 LT50 吗？]]\n- [[color-coordinates|CIE 色度坐标]]\n:::\n\n::: wiki-sources\n[^1]: TBE01/02、PtON-TBBI 磷光敏化与深蓝 OLED 寿命，[主文电子页 6](../raw/imports/papers/kim-2022-tbe-phosphor-sensitized.pdf#page=6)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:11:40.390Z"
+}

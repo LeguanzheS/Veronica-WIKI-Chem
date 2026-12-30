@@ -1,0 +1,15 @@
+{
+  "reason": "整理 MR-TADF 研究条目，保留逐条证据与相关论文入口。",
+  "operation": "create_page",
+  "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "after_sha256": "1b07e02092cf1b3c57a25a1d77e92c6a7166eac1cef57e0d1f6e9d1353d4774f",
+  "patch_id": "0001",
+  "page_id": "ase-threshold.md",
+  "time": "2026-12-15T21:01:50.291Z",
+  "target_position": "full_page",
+  "before_text": "",
+  "after_text": "---\npage_id: ase-threshold.md\ntitle: 放大自发辐射阈值\naliases:\n  - ASE 阈值\n  - Amplified spontaneous emission threshold\nkeywords:\n  - 光泵浦\n  - 边缘发光\n  - 增益\n---\n\n# 放大自发辐射阈值\n\n## 简介\n\n::: wiki-intro\n自发辐射在增益介质中传播时可被受激发射放大。测量放大自发辐射阈值时，常追踪泵浦增强过程中输出强度与光谱宽度的变化。[^1]\n:::\n\n::: wiki-infobox\n- 脉冲泵浦量示例：单位面积泵浦能量 μJ/cm²[^1]\n:::\n\n## 相同膜厚与激发条件的对照\n\n[[tang-2024-czbnph-lasing|Tang 等]]在石英上制备 200 nm 的 mCBP 薄膜，使用 337 nm 条形光泵。1 wt% DABNA-2 的阈值为 6.6 μJ/cm²，峰位 486 nm。同浓度 CzBNPh 的阈值为 7.2 μJ/cm²，峰位 508 nm。两组都采集边缘发光。[^1][^2]\n\n## 为什么主体也要写入记录\n\n[[chen-pyrazine-ase|吡嗪系列的光泵实验]]中，图 8 采用 4 wt% 的 mCBP 掺杂膜，图 9 则换用聚苯乙烯考察浓度。合并两幅图会把主体变化混入浓度效应。光泵阈值也不能直接换算成器件的电流密度阈值。[^3][^4]\n\n::: wiki-related\n- [[dfb-cavity|分布反馈光腔]]\n- [[半峰全宽]]\n:::\n\n::: wiki-sources\n[^1]: 刚性 CzBNPh 的光泵激光与 OLED 稳定性，[电子页 4，Table 1、Fig. 2 和 ASE 阈值](../raw/imports/papers/tang-2024-czbnph-lasing.pdf#page=4)。\n[^2]: 刚性 CzBNPh 的光泵激光与 OLED 稳定性，[电子页 5，Fig. 3、ASE稳定性、DFB阈值与瞬态通道](../raw/imports/papers/tang-2024-czbnph-lasing.pdf#page=5)。\n[^3]: 四给体吡嗪的电致发光和放大自发辐射，[电子页 10，图 8，mCBP 薄膜](../raw/imports/papers/chen-pyrazine-ase.pdf#page=10)。\n[^4]: 四给体吡嗪的电致发光和放大自发辐射，[电子页 11，图 9，聚苯乙烯和结论段](../raw/imports/papers/chen-pyrazine-ase.pdf#page=11)。\n:::\n",
+  "applied": true,
+  "status": "applied",
+  "applied_at": "2026-12-15T21:01:50.354Z"
+}
