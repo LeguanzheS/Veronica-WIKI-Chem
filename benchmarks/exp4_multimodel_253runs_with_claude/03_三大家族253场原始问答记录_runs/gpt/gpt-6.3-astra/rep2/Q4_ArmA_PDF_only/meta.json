@@ -1,0 +1,38 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.3-astra",
+  "repeat": "rep2",
+  "qid": "Q4",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 350.95,
+  "tool_calls": 12,
+  "input_tokens": 535789,
+  "cached_tokens": 487764,
+  "output_tokens": 15046,
+  "violations": [],
+  "answer_chars": 30120,
+  "score": {
+    "d1_hit": 3,
+    "d1_tot": 6,
+    "d2_hit": 1,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 9,
+    "tot_all": 16,
+    "missed_d1": [
+      "zheng-2026-co-vdabna",
+      "jin-2023-odbn",
+      "he-2026-bridged-bocz"
+    ],
+    "missed_d2": [
+      "Mono-boron blue-shift (-20/-15 nm) vs multi-boron red-shift (+35/+40/+52 nm)",
+      "CO-v-DABNA LUMO stabilization (-2.44 → -2.97/-3.03 eV) & S1-T3 SOC",
+      "CO-BCzBN slow kRISC & severe direct roll-off (35.1% → 7.0%) vs sensitized",
+      "Two <30 nm deep-blue topology strategies with quantitative device metrics"
+    ],
+    "missed_d3": []
+  }
+}

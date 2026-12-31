@@ -1,0 +1,17 @@
+{
+  "reason": "Round 3 incremental append: hu-2022-bnsese-preprint B/N/Se heavy-atom SOC",
+  "before_sha256": "cd1a9a2b79a4f6eb6d818939cee560b5cf4dc710e17ff0e287d333633236ef4c",
+  "after_sha256": "bca70ba309ba38325383d58f9969e83a5576da233a8302a43e852c521622a17f",
+  "changes": [
+    {
+      "before_line": 11,
+      "after_line": 11,
+      "before": [],
+      "after": [
+        "\r\n",
+        "## 重原子硒取代加速自旋翻转（Round 3 · Hu 2022）\r\n",
+        "[[hu-2022-bnsese-preprint]] 在硼氮骨架外围引入双硒桥（BNSeSe），利用重原子自旋轨道耦合将 k_RISC 从 DABNA-1 的 10⁴ s⁻¹ 量级提升至 2.0 × 10⁶ s⁻¹（[电子页 4](../../sources/hu-2022-bnsese-preprint.pdf#page=4)）。\r\n"
+      ]
+    }
+  ]
+}

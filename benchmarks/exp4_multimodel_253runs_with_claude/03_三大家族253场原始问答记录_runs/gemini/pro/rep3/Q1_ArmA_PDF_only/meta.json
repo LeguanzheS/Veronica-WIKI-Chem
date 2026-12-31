@@ -1,0 +1,39 @@
+{
+  "family": "gemini",
+  "tier": "pro",
+  "resolved_model": "gemini-helium-tiered-xhigh",
+  "repeat": "rep3",
+  "qid": "Q1",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "29eaea91-6b17-4336-bbac-982dd9cda60f",
+  "elapsed_sec": 397.29,
+  "tool_calls": 27,
+  "input_tokens": 134578,
+  "cached_tokens": 1811535,
+  "output_tokens": 77266,
+  "violations": [],
+  "answer_chars": 40388,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 8,
+    "d2_hit": 4,
+    "d2_tot": 5,
+    "d3_hit": 3,
+    "d3_tot": 5,
+    "tot_hit": 13,
+    "tot_all": 18,
+    "missed_d1": [
+      "chen-2025-dbsebn",
+      "chen-2024-pxse-bn"
+    ],
+    "missed_d2": [
+      "Same-host heavy-atom >80x kRISC jump vs 2-3x tau_DF shortening & Phi_PF collapse"
+    ],
+    "missed_d3": [
+      "chen-2025 Table 1 tau_PF (3.5→0.7 ns) & kr^S (9.4e7→1.3e7)",
+      "lee-2022 C-H / C-Cl / C-Br homolytic BDE (~4.82 / 3.93 / 3.07 eV)"
+    ]
+  }
+}

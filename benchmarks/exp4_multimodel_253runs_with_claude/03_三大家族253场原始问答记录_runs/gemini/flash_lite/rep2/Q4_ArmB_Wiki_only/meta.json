@@ -1,0 +1,45 @@
+{
+  "family": "gemini",
+  "tier": "flash_lite",
+  "resolved_model": "gemini-3.5-flash-lite",
+  "repeat": "rep2",
+  "qid": "Q4",
+  "arm": "ArmB_Wiki_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "c15ccd37-79b2-46cf-b5d2-922baac86e13",
+  "elapsed_sec": 60.85,
+  "tool_calls": 18,
+  "input_tokens": 57713,
+  "cached_tokens": 238300,
+  "output_tokens": 6733,
+  "violations": [],
+  "answer_chars": 8008,
+  "score": {
+    "d1_hit": 3,
+    "d1_tot": 6,
+    "d2_hit": 2,
+    "d2_tot": 5,
+    "d3_hit": 0,
+    "d3_tot": 5,
+    "tot_hit": 5,
+    "tot_all": 16,
+    "missed_d1": [
+      "yang-bo-bn-sac",
+      "jin-2023-odbn",
+      "he-2026-bridged-bocz"
+    ],
+    "missed_d2": [
+      "CO-BCzBN slow kRISC & severe direct roll-off (35.1% → 7.0%) vs sensitized",
+      "BO-SAC vs BN-SAC iso-wavelength (478 nm) FWHM bifurcation (53 vs 20 nm)",
+      "Two <30 nm deep-blue topology strategies with quantitative device metrics"
+    ],
+    "missed_d3": [
+      "zheng-2025 corrupted header Delta E_ST INCREASE (0.16→0.22 & 0.18→0.22 eV)",
+      "zheng-2025 radiative rate kr jump (10.2→23.5 & 6.0→24.6 x10^7 or 1.02→2.35 & 0.60→2.46 x10^8)",
+      "chen-2026 methylene AcB2 Delta E_ST 0.19 eV vs COB2 0.10 eV",
+      "chen-2026 energy-scale FWHM narrowing (0.18 → 0.16 eV in toluene; 0.23 → 0.19 eV EL)",
+      "chen-2026 hexane-to-DMF 89 nm positive solvatochromism (481 → 570 nm)"
+    ]
+  }
+}

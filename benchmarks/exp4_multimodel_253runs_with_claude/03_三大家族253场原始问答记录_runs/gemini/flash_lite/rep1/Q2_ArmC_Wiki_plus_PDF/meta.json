@@ -1,0 +1,44 @@
+{
+  "family": "gemini",
+  "tier": "flash_lite",
+  "resolved_model": "gemini-3.5-flash-lite",
+  "repeat": "rep1",
+  "qid": "Q2",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "ad601bae-cc1b-410b-99c8-90eb64909e47",
+  "elapsed_sec": 33.96,
+  "tool_calls": 7,
+  "input_tokens": 27386,
+  "cached_tokens": 65744,
+  "output_tokens": 3725,
+  "violations": [],
+  "answer_chars": 6588,
+  "score": {
+    "d1_hit": 1,
+    "d1_tot": 6,
+    "d2_hit": 3,
+    "d2_tot": 5,
+    "d3_hit": 2,
+    "d3_tot": 5,
+    "tot_hit": 6,
+    "tot_all": 16,
+    "missed_d1": [
+      "polaron-2024-aging",
+      "wang-2024-deuterated-dbf",
+      "quan-2025-odabna",
+      "quan-pab-deuteration",
+      "huang-2023-perdeuteration"
+    ],
+    "missed_d2": [
+      "Quan 2025 measured 188→321 / 236→394 h separated from extrapolated 6,078 h",
+      "Multi-endpoint LT95 / LT80 / LT50 & initial luminance L0 separation"
+    ],
+    "missed_d3": [
+      "jhun-2025 1.04 V vs SCE anodic electrolysis Faraday degradation yield (37/46/59/79%)",
+      "jhun-2025 dehydrogenated byproduct [4-2H]/[M-2H] (m/z 810.51) deep hole trap (Eox 0.80 V)",
+      "jhun-2025 deuterated 1→1D Faraday yield 37% → 30%"
+    ]
+  }
+}

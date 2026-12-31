@@ -1,0 +1,36 @@
+{
+  "family": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "resolved_model": "claude-sonnet-5-5-high",
+  "repeat": "rep1",
+  "qid": "Q3",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "21dfb5ff-4a9d-49eb-97c6-ab47509156d8",
+  "run_state": "RUN_STATE_IDLE",
+  "elapsed_sec": 168.66,
+  "tool_calls": 15,
+  "input_tokens": 135722,
+  "cached_tokens": 657732,
+  "output_tokens": 18686,
+  "violations": [],
+  "answer_chars": 12043,
+  "score": {
+    "d1_hit": 5,
+    "d1_tot": 5,
+    "d2_hit": 4,
+    "d2_tot": 5,
+    "d3_hit": 4,
+    "d3_tot": 5,
+    "tot_hit": 13,
+    "tot_all": 15,
+    "missed_d1": [],
+    "missed_d2": [
+      "Matsumuro 2026 carbonyl SOC 9.43x & OBN/OBO electronic mechanism / SOC-vs-Fukui boundary"
+    ],
+    "missed_d3": [
+      "matsumuro-2026 1-oxygen 200 °C 12% vs 2-oxygen (DOBNA) 0% reactivity table"
+    ]
+  }
+}

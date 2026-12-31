@@ -1,0 +1,31 @@
+{
+  "family": "gemini",
+  "tier": "flash",
+  "resolved_model": "gemini-4-hydrogen-tiered-high",
+  "repeat": "rep3",
+  "qid": "Q2",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "a127ea81-cd65-41c8-a35b-bdcc9d63eafd",
+  "elapsed_sec": 208.6,
+  "tool_calls": 23,
+  "input_tokens": 87800,
+  "cached_tokens": 1060946,
+  "output_tokens": 32137,
+  "violations": [],
+  "answer_chars": 25399,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 6,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 16,
+    "tot_all": 16,
+    "missed_d1": [],
+    "missed_d2": [],
+    "missed_d3": []
+  }
+}

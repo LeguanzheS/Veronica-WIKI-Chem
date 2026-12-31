@@ -1,0 +1,39 @@
+{
+  "family": "gemini",
+  "tier": "flash",
+  "resolved_model": "gemini-4-hydrogen-tiered-high",
+  "repeat": "rep1",
+  "qid": "Q4",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "66ccad39-3b6e-42ba-908f-82f197d032ce",
+  "elapsed_sec": 363.13,
+  "tool_calls": 32,
+  "input_tokens": 170154,
+  "cached_tokens": 2279467,
+  "output_tokens": 60153,
+  "violations": [],
+  "answer_chars": 31396,
+  "score": {
+    "d1_hit": 5,
+    "d1_tot": 6,
+    "d2_hit": 3,
+    "d2_tot": 5,
+    "d3_hit": 3,
+    "d3_tot": 5,
+    "tot_hit": 11,
+    "tot_all": 16,
+    "missed_d1": [
+      "he-2026-bridged-bocz"
+    ],
+    "missed_d2": [
+      "BO-SAC vs BN-SAC iso-wavelength (478 nm) FWHM bifurcation (53 vs 20 nm)",
+      "Two <30 nm deep-blue topology strategies with quantitative device metrics"
+    ],
+    "missed_d3": [
+      "zheng-2025 corrupted header Delta E_ST INCREASE (0.16→0.22 & 0.18→0.22 eV)",
+      "zheng-2025 radiative rate kr jump (10.2→23.5 & 6.0→24.6 x10^7 or 1.02→2.35 & 0.60→2.46 x10^8)"
+    ]
+  }
+}

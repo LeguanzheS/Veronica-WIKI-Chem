@@ -1,0 +1,37 @@
+{
+  "family": "gemini",
+  "tier": "flash",
+  "resolved_model": "gemini-4-hydrogen-tiered-high",
+  "repeat": "rep3",
+  "qid": "Q4",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "e1443649-4245-4eb0-bcee-b58df5f41488",
+  "elapsed_sec": 408.09,
+  "tool_calls": 29,
+  "input_tokens": 224935,
+  "cached_tokens": 2136228,
+  "output_tokens": 76972,
+  "violations": [],
+  "answer_chars": 29181,
+  "score": {
+    "d1_hit": 4,
+    "d1_tot": 6,
+    "d2_hit": 3,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 12,
+    "tot_all": 16,
+    "missed_d1": [
+      "jin-2023-odbn",
+      "he-2026-bridged-bocz"
+    ],
+    "missed_d2": [
+      "CO-v-DABNA LUMO stabilization (-2.44 → -2.97/-3.03 eV) & S1-T3 SOC",
+      "Two <30 nm deep-blue topology strategies with quantitative device metrics"
+    ],
+    "missed_d3": []
+  }
+}

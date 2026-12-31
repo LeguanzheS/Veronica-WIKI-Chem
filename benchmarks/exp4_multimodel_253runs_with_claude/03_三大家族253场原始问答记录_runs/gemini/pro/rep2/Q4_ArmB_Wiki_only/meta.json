@@ -1,0 +1,36 @@
+{
+  "family": "gemini",
+  "tier": "pro",
+  "resolved_model": "gemini-helium-tiered-xhigh",
+  "repeat": "rep2",
+  "qid": "Q4",
+  "arm": "ArmB_Wiki_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "b1e27f4e-50b2-4f92-91bb-5df1b5ccb3ee",
+  "elapsed_sec": 314.04,
+  "tool_calls": 23,
+  "input_tokens": 138533,
+  "cached_tokens": 1525566,
+  "output_tokens": 66569,
+  "violations": [],
+  "answer_chars": 36732,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 6,
+    "d2_hit": 3,
+    "d2_tot": 5,
+    "d3_hit": 4,
+    "d3_tot": 5,
+    "tot_hit": 13,
+    "tot_all": 16,
+    "missed_d1": [],
+    "missed_d2": [
+      "CO-BCzBN slow kRISC & severe direct roll-off (35.1% → 7.0%) vs sensitized",
+      "Two <30 nm deep-blue topology strategies with quantitative device metrics"
+    ],
+    "missed_d3": [
+      "chen-2026 hexane-to-DMF 89 nm positive solvatochromism (481 → 570 nm)"
+    ]
+  }
+}

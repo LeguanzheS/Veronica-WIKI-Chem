@@ -1,0 +1,42 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.2-sol",
+  "repeat": "rep2",
+  "qid": "Q4",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 160.76,
+  "tool_calls": 4,
+  "input_tokens": 196855,
+  "cached_tokens": 148860,
+  "output_tokens": 7040,
+  "violations": [],
+  "answer_chars": 14794,
+  "score": {
+    "d1_hit": 3,
+    "d1_tot": 6,
+    "d2_hit": 0,
+    "d2_tot": 5,
+    "d3_hit": 3,
+    "d3_tot": 5,
+    "tot_hit": 6,
+    "tot_all": 16,
+    "missed_d1": [
+      "zheng-2025-co-bczbn",
+      "yang-bo-bn-sac",
+      "he-2026-bridged-bocz"
+    ],
+    "missed_d2": [
+      "Mono-boron blue-shift (-20/-15 nm) vs multi-boron red-shift (+35/+40/+52 nm)",
+      "CO-v-DABNA LUMO stabilization (-2.44 → -2.97/-3.03 eV) & S1-T3 SOC",
+      "CO-BCzBN slow kRISC & severe direct roll-off (35.1% → 7.0%) vs sensitized",
+      "BO-SAC vs BN-SAC iso-wavelength (478 nm) FWHM bifurcation (53 vs 20 nm)",
+      "Two <30 nm deep-blue topology strategies with quantitative device metrics"
+    ],
+    "missed_d3": [
+      "zheng-2025 corrupted header Delta E_ST INCREASE (0.16→0.22 & 0.18→0.22 eV)",
+      "zheng-2025 radiative rate kr jump (10.2→23.5 & 6.0→24.6 x10^7 or 1.02→2.35 & 0.60→2.46 x10^8)"
+    ]
+  }
+}

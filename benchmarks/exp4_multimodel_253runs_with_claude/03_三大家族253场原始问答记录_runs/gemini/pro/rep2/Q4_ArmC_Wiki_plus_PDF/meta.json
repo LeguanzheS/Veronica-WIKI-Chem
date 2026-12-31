@@ -1,0 +1,34 @@
+{
+  "family": "gemini",
+  "tier": "pro",
+  "resolved_model": "gemini-helium-tiered-xhigh",
+  "repeat": "rep2",
+  "qid": "Q4",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "63f3c8a4-f38d-42f4-bdce-68f538c4977c",
+  "elapsed_sec": 249.68,
+  "tool_calls": 20,
+  "input_tokens": 96992,
+  "cached_tokens": 983010,
+  "output_tokens": 49786,
+  "violations": [],
+  "answer_chars": 32814,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 6,
+    "d2_hit": 3,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 14,
+    "tot_all": 16,
+    "missed_d1": [],
+    "missed_d2": [
+      "Mono-boron blue-shift (-20/-15 nm) vs multi-boron red-shift (+35/+40/+52 nm)",
+      "BO-SAC vs BN-SAC iso-wavelength (478 nm) FWHM bifurcation (53 vs 20 nm)"
+    ],
+    "missed_d3": []
+  }
+}

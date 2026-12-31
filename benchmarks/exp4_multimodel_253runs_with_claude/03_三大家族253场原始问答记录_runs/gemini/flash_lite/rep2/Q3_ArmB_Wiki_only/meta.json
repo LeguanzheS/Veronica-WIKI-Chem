@@ -1,0 +1,41 @@
+{
+  "family": "gemini",
+  "tier": "flash_lite",
+  "resolved_model": "gemini-3.5-flash-lite",
+  "repeat": "rep2",
+  "qid": "Q3",
+  "arm": "ArmB_Wiki_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "bb20afea-d264-4883-965c-c02e82baeac1",
+  "elapsed_sec": 84.0,
+  "tool_calls": 27,
+  "input_tokens": 77144,
+  "cached_tokens": 434710,
+  "output_tokens": 7497,
+  "violations": [],
+  "answer_chars": 6748,
+  "score": {
+    "d1_hit": 4,
+    "d1_tot": 5,
+    "d2_hit": 4,
+    "d2_tot": 5,
+    "d3_hit": 0,
+    "d3_tot": 5,
+    "tot_hit": 8,
+    "tot_all": 15,
+    "missed_d1": [
+      "fan-2026-23cic"
+    ],
+    "missed_d2": [
+      "23cIC exo vs helical (P/M)-Ad-tph-endo steric control"
+    ],
+    "missed_d3": [
+      "keshri-2025 BBr3 (220 °C) vs BI3 (160 °C) reagent switch",
+      "keshri-2025 non-classical ortho-demethylation C-Me cleavage",
+      "keshri-2025 wavelength FWHM (20 vs 30 nm) vs equal energy FWHM (0.16 vs 0.17 eV) & 70x kRISC",
+      "matsumuro-2026 catalyst-free dark 120 °C 99% vs room light 87% & AlCl3 side products",
+      "matsumuro-2026 1-oxygen 200 °C 12% vs 2-oxygen (DOBNA) 0% reactivity table"
+    ]
+  }
+}

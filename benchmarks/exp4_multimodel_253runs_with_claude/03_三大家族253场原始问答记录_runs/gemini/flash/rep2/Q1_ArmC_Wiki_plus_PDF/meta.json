@@ -1,0 +1,35 @@
+{
+  "family": "gemini",
+  "tier": "flash",
+  "resolved_model": "gemini-4-hydrogen-tiered-high",
+  "repeat": "rep2",
+  "qid": "Q1",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "1509df05-cbb0-415e-b14b-4dd2b90fbf20",
+  "elapsed_sec": 254.02,
+  "tool_calls": 19,
+  "input_tokens": 160294,
+  "cached_tokens": 871763,
+  "output_tokens": 48745,
+  "violations": [],
+  "answer_chars": 23851,
+  "score": {
+    "d1_hit": 8,
+    "d1_tot": 8,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 2,
+    "d3_tot": 5,
+    "tot_hit": 15,
+    "tot_all": 18,
+    "missed_d1": [],
+    "missed_d2": [],
+    "missed_d3": [
+      "chen-2025 Table 1 tau_PF (3.5→0.7 ns) & kr^S (9.4e7→1.3e7)",
+      "lee-2022 single-step branching (70/51/13% & 7/40/83%)",
+      "hu-2023 quantitative TBDE gradient (2.272/1.584 or 0.631/0.619 eV)"
+    ]
+  }
+}

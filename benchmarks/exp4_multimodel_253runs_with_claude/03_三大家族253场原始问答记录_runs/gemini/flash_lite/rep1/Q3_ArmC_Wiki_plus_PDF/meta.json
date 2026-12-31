@@ -1,0 +1,44 @@
+{
+  "family": "gemini",
+  "tier": "flash_lite",
+  "resolved_model": "gemini-3.5-flash-lite",
+  "repeat": "rep1",
+  "qid": "Q3",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "fd63e69a-4533-4311-b038-741f3b85806d",
+  "elapsed_sec": 49.71,
+  "tool_calls": 12,
+  "input_tokens": 46241,
+  "cached_tokens": 171690,
+  "output_tokens": 4980,
+  "violations": [],
+  "answer_chars": 6092,
+  "score": {
+    "d1_hit": 3,
+    "d1_tot": 5,
+    "d2_hit": 1,
+    "d2_tot": 5,
+    "d3_hit": 1,
+    "d3_tot": 5,
+    "tot_hit": 5,
+    "tot_all": 15,
+    "missed_d1": [
+      "lee-2026-bn-gyr",
+      "hao-2025-late-borylation"
+    ],
+    "missed_d2": [
+      "IDCz-Br temperature branching 165 °C vs 135 °C",
+      "Hao 2025 direct 100 cd/m2 LT80 drop (67→15 h)",
+      "Hao 2025 PtON-TBBI sensitized 1,000 cd/m2 16 h vs n=1.8 extrapolated 1,010 h",
+      "Matsumuro 2026 carbonyl SOC 9.43x & OBN/OBO electronic mechanism / SOC-vs-Fukui boundary"
+    ],
+    "missed_d3": [
+      "keshri-2025 non-classical ortho-demethylation C-Me cleavage",
+      "keshri-2025 wavelength FWHM (20 vs 30 nm) vs equal energy FWHM (0.16 vs 0.17 eV) & 70x kRISC",
+      "matsumuro-2026 catalyst-free dark 120 °C 99% vs room light 87% & AlCl3 side products",
+      "matsumuro-2026 1-oxygen 200 °C 12% vs 2-oxygen (DOBNA) 0% reactivity table"
+    ]
+  }
+}

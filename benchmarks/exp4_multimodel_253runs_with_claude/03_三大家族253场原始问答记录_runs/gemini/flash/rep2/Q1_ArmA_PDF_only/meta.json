@@ -1,0 +1,35 @@
+{
+  "family": "gemini",
+  "tier": "flash",
+  "resolved_model": "gemini-4-hydrogen-tiered-high",
+  "repeat": "rep2",
+  "qid": "Q1",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "67b80e73-d25f-41fe-8ce7-106f62c51130",
+  "elapsed_sec": 416.17,
+  "tool_calls": 35,
+  "input_tokens": 165544,
+  "cached_tokens": 3042990,
+  "output_tokens": 69881,
+  "violations": [],
+  "answer_chars": 35510,
+  "score": {
+    "d1_hit": 7,
+    "d1_tot": 8,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 4,
+    "d3_tot": 5,
+    "tot_hit": 16,
+    "tot_all": 18,
+    "missed_d1": [
+      "chen-2024-pxse-bn"
+    ],
+    "missed_d2": [],
+    "missed_d3": [
+      "lee-2022 single-step branching (70/51/13% & 7/40/83%)"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "family": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "resolved_model": "claude-sonnet-5-5-high",
+  "repeat": "rep1",
+  "qid": "Q2",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "0422b56b-6ec1-4bb0-a843-18960d145e81",
+  "run_state": "RUN_STATE_IDLE",
+  "elapsed_sec": 214.21,
+  "tool_calls": 17,
+  "input_tokens": 152144,
+  "cached_tokens": 847825,
+  "output_tokens": 23150,
+  "violations": [],
+  "answer_chars": 13776,
+  "score": {
+    "d1_hit": 5,
+    "d1_tot": 6,
+    "d2_hit": 4,
+    "d2_tot": 5,
+    "d3_hit": 3,
+    "d3_tot": 5,
+    "tot_hit": 12,
+    "tot_all": 16,
+    "missed_d1": [
+      "polaron-2024-aging"
+    ],
+    "missed_d2": [
+      "Wang 2024 same-host 3.4→24.3 h (7.15x) separated from 97.1 h host change"
+    ],
+    "missed_d3": [
+      "jhun-2025 1.04 V vs SCE anodic electrolysis Faraday degradation yield (37/46/59/79%)",
+      "jhun-2025 cyclization barrier Delta G_cyc (38.56→35.00 kcal/mol)"
+    ]
+  }
+}

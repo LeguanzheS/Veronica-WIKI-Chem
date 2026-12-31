@@ -1,0 +1,37 @@
+{
+  "family": "gemini",
+  "tier": "pro",
+  "resolved_model": "gemini-helium-tiered-xhigh",
+  "repeat": "rep1",
+  "qid": "Q4",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "3155f859-ec5d-4af9-867b-96e68d33c2c5",
+  "elapsed_sec": 599.76,
+  "tool_calls": 45,
+  "input_tokens": 216441,
+  "cached_tokens": 4824442,
+  "output_tokens": 109228,
+  "violations": [],
+  "answer_chars": 36669,
+  "score": {
+    "d1_hit": 4,
+    "d1_tot": 6,
+    "d2_hit": 3,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 12,
+    "tot_all": 16,
+    "missed_d1": [
+      "yang-bo-bn-sac",
+      "he-2026-bridged-bocz"
+    ],
+    "missed_d2": [
+      "BO-SAC vs BN-SAC iso-wavelength (478 nm) FWHM bifurcation (53 vs 20 nm)",
+      "Two <30 nm deep-blue topology strategies with quantitative device metrics"
+    ],
+    "missed_d3": []
+  }
+}

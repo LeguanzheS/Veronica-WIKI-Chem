@@ -1,0 +1,31 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.2-sol",
+  "repeat": "rep2",
+  "qid": "Q3",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 183.05,
+  "tool_calls": 5,
+  "input_tokens": 221281,
+  "cached_tokens": 176352,
+  "output_tokens": 8400,
+  "violations": [],
+  "answer_chars": 19732,
+  "score": {
+    "d1_hit": 5,
+    "d1_tot": 5,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 4,
+    "d3_tot": 5,
+    "tot_hit": 14,
+    "tot_all": 15,
+    "missed_d1": [],
+    "missed_d2": [],
+    "missed_d3": [
+      "matsumuro-2026 1-oxygen 200 °C 12% vs 2-oxygen (DOBNA) 0% reactivity table"
+    ]
+  }
+}

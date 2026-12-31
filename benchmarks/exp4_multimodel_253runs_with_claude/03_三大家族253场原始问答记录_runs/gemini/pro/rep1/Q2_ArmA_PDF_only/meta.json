@@ -1,0 +1,33 @@
+{
+  "family": "gemini",
+  "tier": "pro",
+  "resolved_model": "gemini-helium-tiered-xhigh",
+  "repeat": "rep1",
+  "qid": "Q2",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "ddc5ef82-accd-4c44-a403-363ec3a02d42",
+  "elapsed_sec": 300.98,
+  "tool_calls": 22,
+  "input_tokens": 121997,
+  "cached_tokens": 592784,
+  "output_tokens": 67685,
+  "violations": [],
+  "answer_chars": 31189,
+  "score": {
+    "d1_hit": 5,
+    "d1_tot": 6,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 15,
+    "tot_all": 16,
+    "missed_d1": [
+      "polaron-2024-aging"
+    ],
+    "missed_d2": [],
+    "missed_d3": []
+  }
+}

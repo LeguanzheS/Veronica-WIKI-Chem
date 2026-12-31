@@ -1,0 +1,36 @@
+{
+  "family": "gemini",
+  "tier": "pro",
+  "resolved_model": "gemini-helium-tiered-xhigh",
+  "repeat": "rep3",
+  "qid": "Q1",
+  "arm": "ArmB_Wiki_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "1a28bc29-8454-4183-a005-cc4b0f013887",
+  "elapsed_sec": 256.44,
+  "tool_calls": 18,
+  "input_tokens": 119868,
+  "cached_tokens": 946333,
+  "output_tokens": 53254,
+  "violations": [],
+  "answer_chars": 29725,
+  "score": {
+    "d1_hit": 8,
+    "d1_tot": 8,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 1,
+    "d3_tot": 5,
+    "tot_hit": 14,
+    "tot_all": 18,
+    "missed_d1": [],
+    "missed_d2": [],
+    "missed_d3": [
+      "chen-2025 Table 1 tau_PF (3.5→0.7 ns) & kr^S (9.4e7→1.3e7)",
+      "lee-2022 single-step branching (70/51/13% & 7/40/83%)",
+      "lee-2022 C-H / C-Cl / C-Br homolytic BDE (~4.82 / 3.93 / 3.07 eV)",
+      "hu-2023 quantitative TBDE gradient (2.272/1.584 or 0.631/0.619 eV)"
+    ]
+  }
+}

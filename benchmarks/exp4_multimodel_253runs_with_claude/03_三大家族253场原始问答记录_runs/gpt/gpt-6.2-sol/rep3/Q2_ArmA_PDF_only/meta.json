@@ -1,0 +1,38 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.2-sol",
+  "repeat": "rep3",
+  "qid": "Q2",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 177.66,
+  "tool_calls": 4,
+  "input_tokens": 159487,
+  "cached_tokens": 123058,
+  "output_tokens": 8221,
+  "violations": [],
+  "answer_chars": 19794,
+  "score": {
+    "d1_hit": 4,
+    "d1_tot": 6,
+    "d2_hit": 3,
+    "d2_tot": 5,
+    "d3_hit": 3,
+    "d3_tot": 5,
+    "tot_hit": 10,
+    "tot_all": 16,
+    "missed_d1": [
+      "polaron-2024-aging",
+      "huang-2023-perdeuteration"
+    ],
+    "missed_d2": [
+      "tau_DF / photolysis decoupling from device LT95",
+      "Preprint vs formal journal version awareness / deduplication"
+    ],
+    "missed_d3": [
+      "jhun-2025 1.04 V vs SCE anodic electrolysis Faraday degradation yield (37/46/59/79%)",
+      "jhun-2025 cyclization barrier Delta G_cyc (38.56→35.00 kcal/mol)"
+    ]
+  }
+}

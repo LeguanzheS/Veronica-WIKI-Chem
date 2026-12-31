@@ -1,0 +1,31 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.3-astra",
+  "repeat": "rep2",
+  "qid": "Q4",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 307.86,
+  "tool_calls": 11,
+  "input_tokens": 340130,
+  "cached_tokens": 312135,
+  "output_tokens": 13574,
+  "violations": [],
+  "answer_chars": 28540,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 6,
+    "d2_hit": 4,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 15,
+    "tot_all": 16,
+    "missed_d1": [],
+    "missed_d2": [
+      "CO-BCzBN slow kRISC & severe direct roll-off (35.1% → 7.0%) vs sensitized"
+    ],
+    "missed_d3": []
+  }
+}

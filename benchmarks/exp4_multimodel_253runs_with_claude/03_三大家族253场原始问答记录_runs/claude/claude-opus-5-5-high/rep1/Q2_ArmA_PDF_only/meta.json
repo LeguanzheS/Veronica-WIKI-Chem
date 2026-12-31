@@ -1,0 +1,36 @@
+{
+  "family": "claude",
+  "model": "claude-opus-5-5-high",
+  "resolved_model": "claude-opus-5-5-high",
+  "repeat": "rep1",
+  "qid": "Q2",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "76288a3b-1fbc-49fb-b9d0-bf1ba932345b",
+  "run_state": "RUN_STATE_IDLE",
+  "elapsed_sec": 209.11,
+  "tool_calls": 11,
+  "input_tokens": 152863,
+  "cached_tokens": 543578,
+  "output_tokens": 18814,
+  "violations": [],
+  "answer_chars": 14992,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 6,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 2,
+    "d3_tot": 5,
+    "tot_hit": 13,
+    "tot_all": 16,
+    "missed_d1": [],
+    "missed_d2": [],
+    "missed_d3": [
+      "jhun-2025 1.04 V vs SCE anodic electrolysis Faraday degradation yield (37/46/59/79%)",
+      "jhun-2025 cyclization barrier Delta G_cyc (38.56→35.00 kcal/mol)",
+      "jhun-2025 rate-determining C-C cyclization (not C-H cleavage) -> secondary KIE"
+    ]
+  }
+}

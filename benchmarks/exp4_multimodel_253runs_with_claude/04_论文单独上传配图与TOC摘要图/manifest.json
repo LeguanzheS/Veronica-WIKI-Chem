@@ -1,0 +1,183 @@
+{
+  "schema_version": "3.1-jcim",
+  "manuscript_standard": "ACS Journal of Chemical Information and Modeling (JCIM)",
+  "corpus": "Unified 1,071-Paper MR-TADF Literature Corpus",
+  "figure_language": "en",
+  "figure_count": 9,
+  "toc_graphic": {
+    "id": "toc_graphic",
+    "png_filename": "toc_graphic.png",
+    "tiff_filename": "toc_graphic.tiff",
+    "width_px": 1950,
+    "height_px": 1050,
+    "width_in": 3.25,
+    "height_in": 1.75,
+    "width_cm": 8.26,
+    "height_cm": 4.45,
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "color_mode": "RGB",
+    "png_bytes": 271130,
+    "png_sha256": "4d95f45dce28fe5efd34e5f5f232726f824fc43a1d411fb6b2c06bbd4149293c",
+    "tiff_bytes": 548216,
+    "tiff_sha256": "02fe3c6f526aeb41818856d0b9c1b7163bd5f787cdfa3cd6efe5acbc3cb5c106",
+    "description": "ACS JCIM Table of Contents (TOC) abstract graphic (3.25 in x 1.75 in @ 600 DPI): 1,071 MR-TADF PDFs (2D B/N structure verification vs rejected 3D orbital FPs & 300 DPI tables) -> PDF2Mol + VeronicaWIKI two-layer store (27.7x Wiki compression & #page=N anchor) -> 216-run Gemini & GPT blind QA (96.9% accuracy & <30% flagship token cost)"
+  },
+  "figures": [
+    {
+      "fig_num": 1,
+      "id": "fig01",
+      "filename": "fig01.png",
+      "width_px": 3480,
+      "height_px": 1785,
+      "aspect_ratio": 1.9496,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "bytes": 733237,
+      "sha256": "68c84dfa34945a9b883e0e263ad36532a63f2d1a728a15632cf20755c30d98f4",
+      "origin": "redrawn_300dpi_en_mrtadf",
+      "recommended_width_cm": 14.4,
+      "description": "Full-lifecycle two-layer architecture on the 1,071-paper MR-TADF corpus coupling PDF2Mol parsing, VeronicaWIKI storage, and #page=N original-page lookup"
+    },
+    {
+      "fig_num": 2,
+      "id": "fig02",
+      "filename": "fig02.png",
+      "width_px": 3390,
+      "height_px": 1905,
+      "aspect_ratio": 1.7795,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "bytes": 636999,
+      "sha256": "938a4dde949b6687497f6cf27277328bba46784964bbeab589adbfab65a06f1d",
+      "origin": "redrawn_300dpi_en_mrtadf",
+      "recommended_width_cm": 13.0,
+      "description": "Compact 10-stage PDF2Mol single-paper multimodal parsing and four-directional surrounding text local OCR workflow"
+    },
+    {
+      "fig_num": 3,
+      "id": "fig03",
+      "filename": "fig03.png",
+      "width_px": 3450,
+      "height_px": 1770,
+      "aspect_ratio": 1.9492,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "bytes": 560953,
+      "sha256": "528115e000e322c0f0aa6ec6f61700881bd9fe018e8b238c5457cb65baf5ef57",
+      "origin": "redrawn_300dpi_en_mrtadf",
+      "recommended_width_cm": 14.6,
+      "description": "Planar zero-crossing VeronicaWIKI ingestion, SHA-256 and verbatim quote verification, and multi-condition incremental diff-patch workflow"
+    },
+    {
+      "fig_num": 4,
+      "id": "fig04",
+      "filename": "fig04.png",
+      "width_px": 3900,
+      "height_px": 1545,
+      "aspect_ratio": 2.5243,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "bytes": 506488,
+      "sha256": "3e6cf637dd0e92e9eab841f6792c6239e797b9ed411b7029fd2f194ed621f4d3",
+      "origin": "redrawn_300dpi_en_mrtadf",
+      "recommended_width_cm": 14.8,
+      "description": "30-paper MR-TADF sample 10-item package integrity check (a) and 1,071-paper MR-TADF molecular structure filtering and verification funnel (b)"
+    },
+    {
+      "fig_num": 5,
+      "id": "fig05",
+      "filename": "fig05.png",
+      "width_px": 4740,
+      "height_px": 1635,
+      "aspect_ratio": 2.8991,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "bytes": 597487,
+      "sha256": "373b2e7ceb82b2df56a31a05f9d814e3f9f02da8d2487937faf5470bd1c91944",
+      "origin": "redrawn_300dpi_en_mrtadf",
+      "recommended_width_cm": 15.2,
+      "description": "10-paper MR-TADF structure crop visual audit (a), 40-record plain-text vs. multimodal quantitative extraction comparison (b), and 5-paper B/N MR-TADF incremental import (c)"
+    },
+    {
+      "fig_num": 6,
+      "id": "fig06",
+      "filename": "fig06.png",
+      "width_px": 3660,
+      "height_px": 2295,
+      "aspect_ratio": 1.5948,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "bytes": 1383079,
+      "sha256": "9ee09a901d5027dfb9a3ccee01d7a9f3cc1e0be9d257c7eb0115921e7462e168",
+      "origin": "redrawn_300dpi_en_mrtadf",
+      "recommended_width_cm": 14.8,
+      "description": "Authentic B/N MR-TADF 2D structure crops vs. rejected 3D orbital and ORTEP false positives (a), live English MR-TADF Wiki entry and condition-tagged DABNA table view (b), and reversible SHA-256 diff-patch history (c)"
+    },
+    {
+      "fig_num": 7,
+      "id": "fig07",
+      "filename": "fig07.png",
+      "width_px": 4080,
+      "height_px": 1575,
+      "aspect_ratio": 2.5905,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "bytes": 415349,
+      "sha256": "a02355810b87ae83abc634083f776bf0fe9be2b7101114254cf8ca6b9369b9a5",
+      "origin": "redrawn_300dpi_en_mrtadf",
+      "recommended_width_cm": 14.8,
+      "description": "Experimental spectral singlet-triplet gaps vs. single-reference TD-DFT and correlated double-excitation methods across 7 B/N MR-TADF emitters (a) and signed method error (b)"
+    },
+    {
+      "fig_num": 8,
+      "id": "fig08",
+      "filename": "fig08.png",
+      "width_px": 3660,
+      "height_px": 1125,
+      "aspect_ratio": 3.2533,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "bytes": 257794,
+      "sha256": "da044817f770aaaa163a37b475d4fb9c4932684c4b5d4b30d937cf37ebdace39",
+      "origin": "redrawn_300dpi_en_mrtadf",
+      "recommended_width_cm": 14.8,
+      "description": "Five-node MR-TADF cross-paper and cross-method provenance chain linking Hatakeyama (2016) footnotes, structure verification, data-reuse edges, and reversible diff patches"
+    },
+    {
+      "fig_num": 9,
+      "id": "fig09",
+      "filename": "fig09.png",
+      "width_px": 4500,
+      "height_px": 3150,
+      "aspect_ratio": 1.4286,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "bytes": 1248145,
+      "sha256": "2e8b22ce8461c8b879fbeaed584c96d1f4bc5c889c3accfdaa7e6a0b49aca4f4",
+      "origin": "redrawn_300dpi_en_216runs",
+      "recommended_width_cm": 15.2,
+      "description": "Unified 1,071-paper MR-TADF 216-run Gemini and GPT benchmark: (a) overall accuracy across 6 models x 3 channels; (b) D1/D2/D3 sub-dimension crossover; (c) accuracy vs. input token Pareto frontier"
+    }
+  ]
+}

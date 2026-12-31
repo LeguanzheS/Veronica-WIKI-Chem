@@ -1,0 +1,31 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.3-astra",
+  "repeat": "rep2",
+  "qid": "Q4",
+  "arm": "ArmB_Wiki_only",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 277.37,
+  "tool_calls": 10,
+  "input_tokens": 292623,
+  "cached_tokens": 262749,
+  "output_tokens": 12402,
+  "violations": [],
+  "answer_chars": 26453,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 6,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 4,
+    "d3_tot": 5,
+    "tot_hit": 15,
+    "tot_all": 16,
+    "missed_d1": [],
+    "missed_d2": [],
+    "missed_d3": [
+      "chen-2026 hexane-to-DMF 89 nm positive solvatochromism (481 → 570 nm)"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.2-sol",
+  "repeat": "rep1",
+  "qid": "Q2",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 182.43,
+  "tool_calls": 4,
+  "input_tokens": 157308,
+  "cached_tokens": 124167,
+  "output_tokens": 8572,
+  "violations": [],
+  "answer_chars": 20898,
+  "score": {
+    "d1_hit": 4,
+    "d1_tot": 6,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 3,
+    "d3_tot": 5,
+    "tot_hit": 12,
+    "tot_all": 16,
+    "missed_d1": [
+      "polaron-2024-aging",
+      "huang-2023-perdeuteration"
+    ],
+    "missed_d2": [],
+    "missed_d3": [
+      "jhun-2025 1.04 V vs SCE anodic electrolysis Faraday degradation yield (37/46/59/79%)",
+      "jhun-2025 deuterated 1→1D Faraday yield 37% → 30%"
+    ]
+  }
+}

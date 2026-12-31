@@ -1,0 +1,34 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.2-sol",
+  "repeat": "rep3",
+  "qid": "Q4",
+  "arm": "ArmB_Wiki_only",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 187.56,
+  "tool_calls": 6,
+  "input_tokens": 223472,
+  "cached_tokens": 176258,
+  "output_tokens": 8694,
+  "violations": [],
+  "answer_chars": 19451,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 6,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 1,
+    "d3_tot": 5,
+    "tot_hit": 12,
+    "tot_all": 16,
+    "missed_d1": [],
+    "missed_d2": [],
+    "missed_d3": [
+      "zheng-2025 corrupted header Delta E_ST INCREASE (0.16→0.22 & 0.18→0.22 eV)",
+      "zheng-2025 radiative rate kr jump (10.2→23.5 & 6.0→24.6 x10^7 or 1.02→2.35 & 0.60→2.46 x10^8)",
+      "chen-2026 methylene AcB2 Delta E_ST 0.19 eV vs COB2 0.10 eV",
+      "chen-2026 hexane-to-DMF 89 nm positive solvatochromism (481 → 570 nm)"
+    ]
+  }
+}

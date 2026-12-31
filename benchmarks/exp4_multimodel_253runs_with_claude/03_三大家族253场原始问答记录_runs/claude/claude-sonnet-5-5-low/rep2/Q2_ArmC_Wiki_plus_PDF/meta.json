@@ -1,0 +1,38 @@
+{
+  "family": "claude",
+  "model": "claude-sonnet-5-5-low",
+  "resolved_model": "claude-sonnet-5-5-low",
+  "repeat": "rep2",
+  "qid": "Q2",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "9d9ee1a0-beef-47b3-857e-ea14dfad4abc",
+  "run_state": "RUN_STATE_IDLE",
+  "elapsed_sec": 52.52,
+  "tool_calls": 4,
+  "input_tokens": 44591,
+  "cached_tokens": 92549,
+  "output_tokens": 5519,
+  "violations": [],
+  "answer_chars": 7676,
+  "score": {
+    "d1_hit": 4,
+    "d1_tot": 6,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 3,
+    "d3_tot": 5,
+    "tot_hit": 12,
+    "tot_all": 16,
+    "missed_d1": [
+      "polaron-2024-aging",
+      "quan-pab-deuteration"
+    ],
+    "missed_d2": [],
+    "missed_d3": [
+      "jhun-2025 cyclization barrier Delta G_cyc (38.56→35.00 kcal/mol)",
+      "jhun-2025 dehydrogenated byproduct [4-2H]/[M-2H] (m/z 810.51) deep hole trap (Eox 0.80 V)"
+    ]
+  }
+}

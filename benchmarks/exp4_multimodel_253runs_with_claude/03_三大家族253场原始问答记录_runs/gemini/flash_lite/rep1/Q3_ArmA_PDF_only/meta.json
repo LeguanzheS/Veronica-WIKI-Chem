@@ -1,0 +1,43 @@
+{
+  "family": "gemini",
+  "tier": "flash_lite",
+  "resolved_model": "gemini-3.5-flash-lite",
+  "repeat": "rep1",
+  "qid": "Q3",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "13b608bb-9b21-4ef1-8696-8b51bb556246",
+  "elapsed_sec": 44.55,
+  "tool_calls": 9,
+  "input_tokens": 33122,
+  "cached_tokens": 95581,
+  "output_tokens": 4725,
+  "violations": [],
+  "answer_chars": 7186,
+  "score": {
+    "d1_hit": 2,
+    "d1_tot": 5,
+    "d2_hit": 1,
+    "d2_tot": 5,
+    "d3_hit": 3,
+    "d3_tot": 5,
+    "tot_hit": 6,
+    "tot_all": 15,
+    "missed_d1": [
+      "lee-2026-bn-gyr",
+      "fan-2026-23cic",
+      "hao-2025-late-borylation"
+    ],
+    "missed_d2": [
+      "IDCz-Br temperature branching 165 °C vs 135 °C",
+      "23cIC exo vs helical (P/M)-Ad-tph-endo steric control",
+      "Hao 2025 direct 100 cd/m2 LT80 drop (67→15 h)",
+      "Hao 2025 PtON-TBBI sensitized 1,000 cd/m2 16 h vs n=1.8 extrapolated 1,010 h"
+    ],
+    "missed_d3": [
+      "keshri-2025 BBr3 (220 °C) vs BI3 (160 °C) reagent switch",
+      "keshri-2025 non-classical ortho-demethylation C-Me cleavage"
+    ]
+  }
+}

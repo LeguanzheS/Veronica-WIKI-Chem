@@ -1,0 +1,33 @@
+{
+  "family": "gemini",
+  "tier": "pro",
+  "resolved_model": "gemini-helium-tiered-xhigh",
+  "repeat": "rep1",
+  "qid": "Q3",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "2c861ee9-166a-4a65-afe1-ccbdbc54c69a",
+  "elapsed_sec": 255.34,
+  "tool_calls": 21,
+  "input_tokens": 100637,
+  "cached_tokens": 1075573,
+  "output_tokens": 48522,
+  "violations": [],
+  "answer_chars": 31538,
+  "score": {
+    "d1_hit": 5,
+    "d1_tot": 5,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 4,
+    "d3_tot": 5,
+    "tot_hit": 14,
+    "tot_all": 15,
+    "missed_d1": [],
+    "missed_d2": [],
+    "missed_d3": [
+      "matsumuro-2026 1-oxygen 200 °C 12% vs 2-oxygen (DOBNA) 0% reactivity table"
+    ]
+  }
+}

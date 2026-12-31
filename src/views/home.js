@@ -123,7 +123,7 @@ export function renderHomePage({ stats = {}, hotScaffolds = [], reviewQueue = {}
     <section class="hero-panel">
       <h1>MR-TADF 化学科研 Wiki 与结构化证据平台</h1>
       <p class="hero-subtitle">
-        覆盖 1,071 篇 MR-TADF 文献、33.8 万分子与语境条目、4.99 万条研究台光物理/器件证据记录及 609 条数字化曲线。支持 DOI 归一化直达、希腊/ASCII 变体检索、形式电荷冲突隔离、配方级器件对照。此版本保留原文页码和文献出处，PDF 分屏核验及全文检索需另配本地资料。
+        覆盖 1,071 篇 MR-TADF 文献、33.8 万分子与语境条目、4.99 万条研究台光物理/器件证据记录及 609 条数字化曲线。支持 DOI 归一化直达、希腊/ASCII 变体检索、形式电荷冲突隔离、配方级器件对照与原文 <code>#page=N</code> 分屏核验。
       </p>
       <form class="hero-search-form" action="/search" method="get" role="search">
         <label for="hero-search-input" class="sr-only">搜索文献、DOI、分子、指标或研究台记录</label>
@@ -138,6 +138,22 @@ export function renderHomePage({ stats = {}, hotScaffolds = [], reviewQueue = {}
 
     <section aria-label="语料规模概览" class="stats-pillars">
       ${pillarsHtml}
+    </section>
+
+    <section class="wiki-card" style="margin-bottom:22px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; border-left:4px solid var(--accent);">
+      <div style="flex:1 1 420px; min-width:0;">
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:4px;">
+          <strong style="font-size:1.08rem;">科研发现台 (/discover)</strong>
+          <span class="badge badge-accent">数据驱动试掘</span>
+          <span class="badge badge-checked">0 冲突混入 · #page=N 溯源</span>
+        </div>
+        <p style="margin:4px 0 0; font-size:0.88rem; color:var(--ink-muted); line-height:1.55;">
+          从 1,071 篇论文与 2,996 组对齐配方中自动挖掘：BT.2020 帕累托破壁分子雷达、跨论文 RDKit 构效跃迁（MMP）规律与反例、7×4 化学空间空白蓝海矩阵，以及 3 张可证伪科研假设卡（H1–H3）。
+        </p>
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <a href="/discover" class="btn btn-primary">进入科研发现台 →</a>
+      </div>
     </section>
 
     <section>

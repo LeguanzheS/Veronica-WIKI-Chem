@@ -1,0 +1,32 @@
+{
+  "family": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "resolved_model": "claude-sonnet-5-5-high",
+  "repeat": "rep1",
+  "qid": "Q1",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "a106392a-579c-4931-a8fd-a2900a0728ee",
+  "run_state": "RUN_STATE_IDLE",
+  "elapsed_sec": 320.29,
+  "tool_calls": 25,
+  "input_tokens": 193444,
+  "cached_tokens": 1677688,
+  "output_tokens": 36277,
+  "violations": [],
+  "answer_chars": 18933,
+  "score": {
+    "d1_hit": 8,
+    "d1_tot": 8,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 18,
+    "tot_all": 18,
+    "missed_d1": [],
+    "missed_d2": [],
+    "missed_d3": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "family": "claude",
+  "model": "claude-sonnet-5-5-low",
+  "resolved_model": "claude-sonnet-5-5-low",
+  "repeat": "rep1",
+  "qid": "Q1",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "fe8793e9-0316-493a-bea8-c2a541aab1ee",
+  "run_state": "RUN_STATE_IDLE",
+  "elapsed_sec": 88.01,
+  "tool_calls": 9,
+  "input_tokens": 89899,
+  "cached_tokens": 304891,
+  "output_tokens": 9237,
+  "violations": [],
+  "answer_chars": 9614,
+  "score": {
+    "d1_hit": 8,
+    "d1_tot": 8,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 1,
+    "d3_tot": 5,
+    "tot_hit": 14,
+    "tot_all": 18,
+    "missed_d1": [],
+    "missed_d2": [],
+    "missed_d3": [
+      "chen-2025 Table 1 tau_PF (3.5→0.7 ns) & kr^S (9.4e7→1.3e7)",
+      "lee-2022 single-step branching (70/51/13% & 7/40/83%)",
+      "lee-2022 C-H / C-Cl / C-Br homolytic BDE (~4.82 / 3.93 / 3.07 eV)",
+      "hu-2023 quantitative TBDE gradient (2.272/1.584 or 0.631/0.619 eV)"
+    ]
+  }
+}

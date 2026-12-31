@@ -1,0 +1,46 @@
+{
+  "family": "gemini",
+  "tier": "flash_lite",
+  "resolved_model": "gemini-3.5-flash-lite",
+  "repeat": "rep1",
+  "qid": "Q1",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "e7511c7c-96d8-4ea5-a02f-3cc0880f919a",
+  "elapsed_sec": 54.25,
+  "tool_calls": 5,
+  "input_tokens": 27996,
+  "cached_tokens": 66230,
+  "output_tokens": 9496,
+  "violations": [],
+  "answer_chars": 9125,
+  "score": {
+    "d1_hit": 4,
+    "d1_tot": 8,
+    "d2_hit": 2,
+    "d2_tot": 5,
+    "d3_hit": 0,
+    "d3_tot": 5,
+    "tot_hit": 6,
+    "tot_all": 18,
+    "missed_d1": [
+      "chen-2025-dbsebn",
+      "chen-2024-pxse-bn",
+      "hu-2022-bnsese",
+      "liu-2026-dbse-bn"
+    ],
+    "missed_d2": [
+      "Same-host heavy-atom >80x kRISC jump vs 2-3x tau_DF shortening & Phi_PF collapse",
+      "DBSe-BN 5-membered ring 1,341 h direct-OLED LT50 counterexample",
+      "BNOSe dual upconversion 412 nm O2-sensitive TTA vs 617 nm SPA discrimination"
+    ],
+    "missed_d3": [
+      "chen-2025 Table 1 tau_PF (3.5→0.7 ns) & kr^S (9.4e7→1.3e7)",
+      "lee-2022 single-step branching (70/51/13% & 7/40/83%)",
+      "lee-2022 C-H / C-Cl / C-Br homolytic BDE (~4.82 / 3.93 / 3.07 eV)",
+      "hu-2023 quantitative TBDE gradient (2.272/1.584 or 0.631/0.619 eV)",
+      "yi-thesis BN-2O/2S/2Se Phi_ISC (39.4/74.7/95.0%) or gou Phi_Delta (0.68→0.84)"
+    ]
+  }
+}

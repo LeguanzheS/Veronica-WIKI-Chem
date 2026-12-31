@@ -1,0 +1,18 @@
+{
+  "reason": "Round 3 incremental append: hu-2022-bnsese-preprint DMIC-TRZ kinetics & Devices D/E",
+  "before_sha256": "f661acd16d5cbce904379947653e061a53d219fb3fdc418159098d5a60fec3bb",
+  "after_sha256": "2f66329600f3d962c8c824746d9ce4c34bef21f0e2a8e56c2d330f0bbb91020b",
+  "changes": [
+    {
+      "before_line": 12,
+      "after_line": 12,
+      "before": [],
+      "after": [
+        "\r\n",
+        "## Round 3 · 重原子 B/N/Se 薄膜动力学与双角色器件（Hu 2022）\r\n",
+        "- [[hu-2022-bnsese-preprint]] · BNSSe / BNSeSe（1 wt% DMIC-TRZ 薄膜）：k_RISC = 6.0 × 10⁵ / 2.0 × 10⁶ s⁻¹（[电子页 4](../../sources/hu-2022-bnsese-preprint.pdf#page=4)）。\r\n",
+        "- [[hu-2022-bnsese-preprint]] · 器件 D（1 wt% BNSeSe 终端，DMIC-TRZ）：EL 512 nm / 48 nm，EQE_max = 36.8%，EQE_1000 = 34.0%；器件 E（25 wt% BNSeSe 敏化 1 wt% BN3）：EQE_max = 40.5%，EQE_1000 = 32.4%（[Table 2](../../sources/hu-2022-bnsese-preprint.pdf#page=5)）。\r\n"
+      ]
+    }
+  ]
+}

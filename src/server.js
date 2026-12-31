@@ -17,6 +17,12 @@ import {
 } from './data-loader.js';
 import { closeAllDbs, queryOne } from './db.js';
 import { getDeskRecords, getDeskRecipes, getDeskTotals } from './desk-service.js';
+import {
+  getDiscoverMmp,
+  getDiscoverOverview,
+  getDiscoverPareto,
+  getDiscoverWhitespace
+} from './discover-service.js';
 import { getArticleAuditPayload, renderArticleMarkdown } from './markdown-renderer.js';
 import {
   closeChemWorker,
@@ -51,6 +57,17 @@ import { renderHomePage, renderSearchPage } from './views/home.js';
 import { escapeHtml, renderLayout } from './views/layout.js';
 import { renderMoleculeDetailPage, renderMoleculesIndexPage } from './views/molecule.js';
 import { renderReaderPage } from './views/reader.js';
+
+let discoverViewLoader = null;
+async function loadDiscoverView() {
+  if (!discoverViewLoader) {
+    discoverViewLoader = import('./views/discover.js').catch((err) => {
+      discoverViewLoader = null;
+      throw err;
+    });
+  }
+  return discoverViewLoader;
+}
 
 function sendHtml(res, status, html) {
   res.writeHead(status, {
@@ -531,6 +548,27 @@ async function handleRequest(req, res) {
     return;
   }
 
+  if (pathname === '/api/discover/overview') {
+    sendJson(res, 200, getDiscoverOverview());
+    return;
+  }
+
+  if (pathname === '/api/discover/pareto') {
+    const band = url.searchParams.get('band') || 'all';
+    sendJson(res, 200, getDiscoverPareto(band));
+    return;
+  }
+
+  if (pathname === '/api/discover/mmp') {
+    sendJson(res, 200, getDiscoverMmp());
+    return;
+  }
+
+  if (pathname === '/api/discover/whitespace') {
+    sendJson(res, 200, getDiscoverWhitespace());
+    return;
+  }
+
   if (pathname === '/api/reader/page') {
     const file = url.searchParams.get('file') || '';
     const folder = url.searchParams.get('folder') || 'papers';
@@ -699,6 +737,16 @@ async function handleRequest(req, res) {
     return;
   }
 
+  if (pathname === '/discover') {
+    const { renderDiscoverPage } = await loadDiscoverView();
+    const overview = getDiscoverOverview();
+    const pareto = getDiscoverPareto('all');
+    const mmp = getDiscoverMmp();
+    const whitespace = getDiscoverWhitespace();
+    sendHtml(res, 200, renderDiscoverPage({ overview, pareto, mmp, whitespace }));
+    return;
+  }
+
   if (pathname === '/desk') {
     const params = Object.fromEntries(url.searchParams.entries());
     const initialTab = params.tab || 'recipes';
@@ -797,7 +845,7 @@ const isMain = process.argv[1] && path.resolve(process.argv[1]) === path.resolve
 if (isMain) {
   const server = createChemWikiServer();
   server.listen(PORT, HOST, () => {
-    console.log(`Veronica WIKI (Chem) listening at http://${HOST}:${PORT}/`);
+    console.log(`MR-TADF ChemWiki listening at http://${HOST}:${PORT}/`);
   });
 
   const shutdown = () => {

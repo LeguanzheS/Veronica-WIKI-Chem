@@ -1,0 +1,17 @@
+{
+  "reason": "Round 2 incremental append: tanaka-2021-dabna-ome DOBNA-Tol OLED & LT50",
+  "before_sha256": "047a0b5f7c1320ec2cd76ba44f2e1b7140e9ad874af62e2be2a07d5c84fa60cc",
+  "after_sha256": "f661acd16d5cbce904379947653e061a53d219fb3fdc418159098d5a60fec3bb",
+  "changes": [
+    {
+      "before_line": 9,
+      "after_line": 9,
+      "before": [],
+      "after": [
+        "\r\n",
+        "## Round 2 · 氧桥稠合蓝光与寿命条件（Tanaka 2021）\r\n",
+        "- [[tanaka-2021-dabna-ome]] · ν-DABNA-O-Me（1 wt% DOBNA-Tol OLED）：EL 465 nm / FWHM 23 nm，EQE_max = 29.5%，EQE_1000 = 26.9%（[Fig. 4](../../sources/tanaka-2021-dabna-ome.pdf#page=3)），LT50 = 314 h @ L0 = 100 cd/m²（[寿命正文](../../sources/tanaka-2021-dabna-ome.pdf#page=4)）。\r\n"
+      ]
+    }
+  ]
+}

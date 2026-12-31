@@ -20,6 +20,12 @@
 !/tests/unit/
 !/tests/unit/*.mjs
 !/tests/unit/doi.csv
+!/tests/e2e/
+!/tests/e2e/verify_discover.py
+!/discovery_pilot_20261230/
+!/discovery_pilot_20261230/**
+!/benchmarks/
+!/benchmarks/**
 !/content/
 !/content/page/
 !/content/page/*.md
@@ -54,3 +60,4 @@
 *.key
 *.pem
 __pycache__/
+stderr.log

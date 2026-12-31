@@ -1,0 +1,33 @@
+{
+  "family": "gemini",
+  "tier": "pro",
+  "resolved_model": "gemini-helium-tiered-xhigh",
+  "repeat": "rep3",
+  "qid": "Q1",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "8dac4558-1bf4-449e-b70c-f72af9025a4e",
+  "elapsed_sec": 262.79,
+  "tool_calls": 19,
+  "input_tokens": 100539,
+  "cached_tokens": 952414,
+  "output_tokens": 54865,
+  "violations": [],
+  "answer_chars": 34755,
+  "score": {
+    "d1_hit": 8,
+    "d1_tot": 8,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 4,
+    "d3_tot": 5,
+    "tot_hit": 17,
+    "tot_all": 18,
+    "missed_d1": [],
+    "missed_d2": [],
+    "missed_d3": [
+      "hu-2023 quantitative TBDE gradient (2.272/1.584 or 0.631/0.619 eV)"
+    ]
+  }
+}

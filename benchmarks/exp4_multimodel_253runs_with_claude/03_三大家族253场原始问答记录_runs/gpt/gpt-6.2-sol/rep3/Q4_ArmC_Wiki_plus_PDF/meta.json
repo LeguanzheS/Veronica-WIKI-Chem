@@ -1,0 +1,29 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.2-sol",
+  "repeat": "rep3",
+  "qid": "Q4",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 211.54,
+  "tool_calls": 5,
+  "input_tokens": 189740,
+  "cached_tokens": 150327,
+  "output_tokens": 9963,
+  "violations": [],
+  "answer_chars": 22824,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 6,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 16,
+    "tot_all": 16,
+    "missed_d1": [],
+    "missed_d2": [],
+    "missed_d3": []
+  }
+}

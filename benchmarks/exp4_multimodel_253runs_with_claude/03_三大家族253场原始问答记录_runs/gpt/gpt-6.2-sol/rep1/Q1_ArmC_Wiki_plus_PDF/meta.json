@@ -1,0 +1,33 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.2-sol",
+  "repeat": "rep1",
+  "qid": "Q1",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 272.48,
+  "tool_calls": 6,
+  "input_tokens": 284866,
+  "cached_tokens": 226461,
+  "output_tokens": 12891,
+  "violations": [],
+  "answer_chars": 29274,
+  "score": {
+    "d1_hit": 7,
+    "d1_tot": 8,
+    "d2_hit": 4,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 16,
+    "tot_all": 18,
+    "missed_d1": [
+      "liu-2026-dbse-bn"
+    ],
+    "missed_d2": [
+      "DBSe-BN 5-membered ring 1,341 h direct-OLED LT50 counterexample"
+    ],
+    "missed_d3": []
+  }
+}

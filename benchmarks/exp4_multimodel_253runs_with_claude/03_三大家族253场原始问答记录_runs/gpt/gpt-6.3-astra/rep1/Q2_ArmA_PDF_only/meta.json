@@ -1,0 +1,35 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.3-astra",
+  "repeat": "rep1",
+  "qid": "Q2",
+  "arm": "ArmA_PDF_only",
+  "returncode": 0,
+  "elapsed_sec": 295.4,
+  "tool_calls": 10,
+  "input_tokens": 278894,
+  "cached_tokens": 248557,
+  "output_tokens": 13048,
+  "violations": [],
+  "answer_chars": 28920,
+  "score": {
+    "d1_hit": 5,
+    "d1_tot": 6,
+    "d2_hit": 4,
+    "d2_tot": 5,
+    "d3_hit": 4,
+    "d3_tot": 5,
+    "tot_hit": 13,
+    "tot_all": 16,
+    "missed_d1": [
+      "polaron-2024-aging"
+    ],
+    "missed_d2": [
+      "Preprint vs formal journal version awareness / deduplication"
+    ],
+    "missed_d3": [
+      "jhun-2025 deuterated 1→1D Faraday yield 37% → 30%"
+    ]
+  },
+  "imported_from": "<WIKI_ROOT>\\research_lab\\gpt_ablation_20261221\\results\\Q2_ArmA_PDF_only"
+}

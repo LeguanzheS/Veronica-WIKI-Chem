@@ -1,0 +1,35 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.2-sol",
+  "repeat": "rep2",
+  "qid": "Q2",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 207.93,
+  "tool_calls": 5,
+  "input_tokens": 207128,
+  "cached_tokens": 164733,
+  "output_tokens": 9703,
+  "violations": [],
+  "answer_chars": 23458,
+  "score": {
+    "d1_hit": 4,
+    "d1_tot": 6,
+    "d2_hit": 3,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 12,
+    "tot_all": 16,
+    "missed_d1": [
+      "polaron-2024-aging",
+      "quan-2025-odabna"
+    ],
+    "missed_d2": [
+      "Preprint vs formal journal version awareness / deduplication",
+      "Quan 2025 measured 188→321 / 236→394 h separated from extrapolated 6,078 h"
+    ],
+    "missed_d3": []
+  }
+}

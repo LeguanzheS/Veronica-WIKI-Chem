@@ -1,0 +1,36 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.2-sol",
+  "repeat": "rep1",
+  "qid": "Q1",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 215.24,
+  "tool_calls": 6,
+  "input_tokens": 373894,
+  "cached_tokens": 295458,
+  "output_tokens": 9970,
+  "violations": [],
+  "answer_chars": 21931,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 8,
+    "d2_hit": 4,
+    "d2_tot": 5,
+    "d3_hit": 4,
+    "d3_tot": 5,
+    "tot_hit": 14,
+    "tot_all": 18,
+    "missed_d1": [
+      "chen-2025-dbsebn",
+      "gou-bnczbr-thesis"
+    ],
+    "missed_d2": [
+      "Same-host heavy-atom >80x kRISC jump vs 2-3x tau_DF shortening & Phi_PF collapse"
+    ],
+    "missed_d3": [
+      "chen-2025 Table 1 tau_PF (3.5→0.7 ns) & kr^S (9.4e7→1.3e7)"
+    ]
+  }
+}

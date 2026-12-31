@@ -1,0 +1,31 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.3-astra",
+  "repeat": "rep2",
+  "qid": "Q1",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 378.0,
+  "tool_calls": 8,
+  "input_tokens": 552196,
+  "cached_tokens": 489231,
+  "output_tokens": 15992,
+  "violations": [],
+  "answer_chars": 34983,
+  "score": {
+    "d1_hit": 7,
+    "d1_tot": 8,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 17,
+    "tot_all": 18,
+    "missed_d1": [
+      "chen-2024-pxse-bn"
+    ],
+    "missed_d2": [],
+    "missed_d3": []
+  }
+}

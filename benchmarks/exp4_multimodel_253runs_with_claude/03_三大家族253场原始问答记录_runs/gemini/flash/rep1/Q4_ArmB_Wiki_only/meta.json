@@ -1,0 +1,37 @@
+{
+  "family": "gemini",
+  "tier": "flash",
+  "resolved_model": "gemini-4-hydrogen-tiered-high",
+  "repeat": "rep1",
+  "qid": "Q4",
+  "arm": "ArmB_Wiki_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "03d395ed-0897-4174-b2b9-11c957361e59",
+  "elapsed_sec": 234.59,
+  "tool_calls": 19,
+  "input_tokens": 101753,
+  "cached_tokens": 887296,
+  "output_tokens": 42677,
+  "violations": [],
+  "answer_chars": 27518,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 6,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 0,
+    "d3_tot": 5,
+    "tot_hit": 11,
+    "tot_all": 16,
+    "missed_d1": [],
+    "missed_d2": [],
+    "missed_d3": [
+      "zheng-2025 corrupted header Delta E_ST INCREASE (0.16→0.22 & 0.18→0.22 eV)",
+      "zheng-2025 radiative rate kr jump (10.2→23.5 & 6.0→24.6 x10^7 or 1.02→2.35 & 0.60→2.46 x10^8)",
+      "chen-2026 methylene AcB2 Delta E_ST 0.19 eV vs COB2 0.10 eV",
+      "chen-2026 energy-scale FWHM narrowing (0.18 → 0.16 eV in toluene; 0.23 → 0.19 eV EL)",
+      "chen-2026 hexane-to-DMF 89 nm positive solvatochromism (481 → 570 nm)"
+    ]
+  }
+}

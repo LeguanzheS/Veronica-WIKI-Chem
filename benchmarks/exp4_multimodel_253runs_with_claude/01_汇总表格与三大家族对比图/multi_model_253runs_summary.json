@@ -1,0 +1,620 @@
+{
+  "totals": {
+    "total_valid_runs": 253,
+    "core_factorial_runs": 216,
+    "claude_validation_runs": 37,
+    "total_models_tested": 9,
+    "total_families_tested": 3,
+    "total_audited_tool_calls": 3290,
+    "total_protocol_violations": 0,
+    "total_checkpoint_evaluations": 4116,
+    "total_input_tokens": 35482086,
+    "total_output_tokens": 5392867
+  },
+  "core_factorial_6models_x_3repeats": {
+    "gemini/flash_lite": {
+      "family": "gemini",
+      "model_key": "flash_lite",
+      "display_name": "Gemini-Flash-Lite",
+      "tier_label": "Tier 1 (轻量级)",
+      "resolved_models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "n_runs": 36,
+      "n_repeats": 3,
+      "arms": {
+        "ArmA_PDF_only": {
+          "rep_hits_of_65": [
+            19,
+            15,
+            11
+          ],
+          "total_pct_mean": 23.1,
+          "total_pct_sd": 6.2,
+          "d1_pct_mean": 24.0,
+          "d1_pct_sd": 6.9,
+          "d2_pct_mean": 26.7,
+          "d2_pct_sd": 7.6,
+          "d3_pct_mean": 18.3,
+          "d3_pct_sd": 5.8,
+          "input_tokens_mean": 213500,
+          "input_tokens_sd": 51005,
+          "output_tokens_mean": 24838,
+          "tool_calls_mean": 66.7,
+          "elapsed_sec_per_sweep_mean": 264.9,
+          "token_delta_vs_armA_pct": 0.0
+        },
+        "ArmB_Wiki_only": {
+          "rep_hits_of_65": [
+            28,
+            32,
+            28
+          ],
+          "total_pct_mean": 45.1,
+          "total_pct_sd": 3.6,
+          "d1_pct_mean": 69.3,
+          "d1_pct_sd": 4.6,
+          "d2_pct_mean": 58.3,
+          "d2_pct_sd": 7.6,
+          "d3_pct_mean": 1.7,
+          "d3_pct_sd": 2.9,
+          "input_tokens_mean": 309235,
+          "input_tokens_sd": 206446,
+          "output_tokens_mean": 29374,
+          "tool_calls_mean": 101.7,
+          "elapsed_sec_per_sweep_mean": 357.5,
+          "token_delta_vs_armA_pct": 44.8
+        },
+        "ArmC_Wiki_plus_PDF": {
+          "rep_hits_of_65": [
+            22,
+            22,
+            29
+          ],
+          "total_pct_mean": 37.4,
+          "total_pct_sd": 6.2,
+          "d1_pct_mean": 53.3,
+          "d1_pct_sd": 10.1,
+          "d2_pct_mean": 43.3,
+          "d2_pct_sd": 2.9,
+          "d3_pct_mean": 11.7,
+          "d3_pct_sd": 10.4,
+          "input_tokens_mean": 166079,
+          "input_tokens_sd": 21955,
+          "output_tokens_mean": 21175,
+          "tool_calls_mean": 43.3,
+          "elapsed_sec_per_sweep_mean": 185.8,
+          "token_delta_vs_armA_pct": -22.2
+        }
+      }
+    },
+    "gemini/flash": {
+      "family": "gemini",
+      "model_key": "flash",
+      "display_name": "Gemini-Flash",
+      "tier_label": "Tier 2 (中量级)",
+      "resolved_models": [
+        "gemini-4-hydrogen-tiered-high"
+      ],
+      "n_runs": 36,
+      "n_repeats": 3,
+      "arms": {
+        "ArmA_PDF_only": {
+          "rep_hits_of_65": [
+            53,
+            57,
+            55
+          ],
+          "total_pct_mean": 84.6,
+          "total_pct_sd": 3.1,
+          "d1_pct_mean": 84.0,
+          "d1_pct_sd": 0.0,
+          "d2_pct_mean": 80.0,
+          "d2_pct_sd": 5.0,
+          "d3_pct_mean": 90.0,
+          "d3_pct_sd": 5.0,
+          "input_tokens_mean": 596357,
+          "input_tokens_sd": 23944,
+          "output_tokens_mean": 241515,
+          "tool_calls_mean": 122.3,
+          "elapsed_sec_per_sweep_mean": 1419.9,
+          "token_delta_vs_armA_pct": 0.0
+        },
+        "ArmB_Wiki_only": {
+          "rep_hits_of_65": [
+            45,
+            45,
+            47
+          ],
+          "total_pct_mean": 70.3,
+          "total_pct_sd": 1.8,
+          "d1_pct_mean": 100.0,
+          "d1_pct_sd": 0.0,
+          "d2_pct_mean": 95.0,
+          "d2_pct_sd": 5.0,
+          "d3_pct_mean": 8.3,
+          "d3_pct_sd": 2.9,
+          "input_tokens_mean": 355988,
+          "input_tokens_sd": 1110,
+          "output_tokens_mean": 136362,
+          "tool_calls_mean": 69,
+          "elapsed_sec_per_sweep_mean": 787.7,
+          "token_delta_vs_armA_pct": -40.3
+        },
+        "ArmC_Wiki_plus_PDF": {
+          "rep_hits_of_65": [
+            63,
+            59,
+            61
+          ],
+          "total_pct_mean": 93.8,
+          "total_pct_sd": 3.1,
+          "d1_pct_mean": 100.0,
+          "d1_pct_sd": 0.0,
+          "d2_pct_mean": 95.0,
+          "d2_pct_sd": 5.0,
+          "d3_pct_mean": 85.0,
+          "d3_pct_sd": 5.0,
+          "input_tokens_mean": 473713,
+          "input_tokens_sd": 54638,
+          "output_tokens_mean": 167524,
+          "tool_calls_mean": 98.7,
+          "elapsed_sec_per_sweep_mean": 1033.8,
+          "token_delta_vs_armA_pct": -20.6
+        }
+      }
+    },
+    "gemini/pro": {
+      "family": "gemini",
+      "model_key": "pro",
+      "display_name": "Gemini-Pro",
+      "tier_label": "Tier 3 (旗舰级)",
+      "resolved_models": [
+        "gemini-helium-tiered-xhigh"
+      ],
+      "n_runs": 36,
+      "n_repeats": 3,
+      "arms": {
+        "ArmA_PDF_only": {
+          "rep_hits_of_65": [
+            54,
+            54,
+            53
+          ],
+          "total_pct_mean": 82.6,
+          "total_pct_sd": 0.9,
+          "d1_pct_mean": 84.0,
+          "d1_pct_sd": 4.0,
+          "d2_pct_mean": 78.3,
+          "d2_pct_sd": 2.9,
+          "d3_pct_mean": 85.0,
+          "d3_pct_sd": 5.0,
+          "input_tokens_mean": 539149,
+          "input_tokens_sd": 79940,
+          "output_tokens_mean": 290762,
+          "tool_calls_mean": 105.7,
+          "elapsed_sec_per_sweep_mean": 1496.6,
+          "token_delta_vs_armA_pct": 0.0
+        },
+        "ArmB_Wiki_only": {
+          "rep_hits_of_65": [
+            47,
+            48,
+            50
+          ],
+          "total_pct_mean": 74.4,
+          "total_pct_sd": 2.4,
+          "d1_pct_mean": 100.0,
+          "d1_pct_sd": 0.0,
+          "d2_pct_mean": 93.3,
+          "d2_pct_sd": 5.8,
+          "d3_pct_mean": 23.3,
+          "d3_pct_sd": 2.9,
+          "input_tokens_mean": 482133,
+          "input_tokens_sd": 56221,
+          "output_tokens_mean": 209548,
+          "tool_calls_mean": 76.3,
+          "elapsed_sec_per_sweep_mean": 1020.7,
+          "token_delta_vs_armA_pct": -10.6
+        },
+        "ArmC_Wiki_plus_PDF": {
+          "rep_hits_of_65": [
+            62,
+            62,
+            60
+          ],
+          "total_pct_mean": 94.4,
+          "total_pct_sd": 1.8,
+          "d1_pct_mean": 100.0,
+          "d1_pct_sd": 0.0,
+          "d2_pct_mean": 93.3,
+          "d2_pct_sd": 7.6,
+          "d3_pct_mean": 88.3,
+          "d3_pct_sd": 10.4,
+          "input_tokens_mean": 476593,
+          "input_tokens_sd": 61103,
+          "output_tokens_mean": 220319,
+          "tool_calls_mean": 86,
+          "elapsed_sec_per_sweep_mean": 1123.9,
+          "token_delta_vs_armA_pct": -11.6
+        }
+      }
+    },
+    "gpt/gpt-6-luna": {
+      "family": "gpt",
+      "model_key": "gpt-6-luna",
+      "display_name": "GPT-6-Luna",
+      "tier_label": "Tier 1 (轻量级)",
+      "resolved_models": [
+        "gpt-6-luna"
+      ],
+      "n_runs": 36,
+      "n_repeats": 3,
+      "arms": {
+        "ArmA_PDF_only": {
+          "rep_hits_of_65": [
+            10,
+            9,
+            7
+          ],
+          "total_pct_mean": 13.3,
+          "total_pct_sd": 2.4,
+          "d1_pct_mean": 16.0,
+          "d1_pct_sd": 4.0,
+          "d2_pct_mean": 16.7,
+          "d2_pct_sd": 5.8,
+          "d3_pct_mean": 6.7,
+          "d3_pct_sd": 7.6,
+          "input_tokens_mean": 200190,
+          "input_tokens_sd": 28534,
+          "output_tokens_mean": 5162,
+          "tool_calls_mean": 6.7,
+          "elapsed_sec_per_sweep_mean": 125.2,
+          "token_delta_vs_armA_pct": 0.0
+        },
+        "ArmB_Wiki_only": {
+          "rep_hits_of_65": [
+            12,
+            20,
+            9
+          ],
+          "total_pct_mean": 21.0,
+          "total_pct_sd": 8.7,
+          "d1_pct_mean": 29.3,
+          "d1_pct_sd": 16.7,
+          "d2_pct_mean": 31.7,
+          "d2_pct_sd": 7.6,
+          "d3_pct_mean": 0.0,
+          "d3_pct_sd": 0.0,
+          "input_tokens_mean": 278573,
+          "input_tokens_sd": 25118,
+          "output_tokens_mean": 7792,
+          "tool_calls_mean": 10.3,
+          "elapsed_sec_per_sweep_mean": 175.7,
+          "token_delta_vs_armA_pct": 39.2
+        },
+        "ArmC_Wiki_plus_PDF": {
+          "rep_hits_of_65": [
+            27,
+            14,
+            24
+          ],
+          "total_pct_mean": 33.3,
+          "total_pct_sd": 10.5,
+          "d1_pct_mean": 46.7,
+          "d1_pct_sd": 16.2,
+          "d2_pct_mean": 40.0,
+          "d2_pct_sd": 13.2,
+          "d3_pct_mean": 10.0,
+          "d3_pct_sd": 17.3,
+          "input_tokens_mean": 373857,
+          "input_tokens_sd": 61779,
+          "output_tokens_mean": 9087,
+          "tool_calls_mean": 12.3,
+          "elapsed_sec_per_sweep_mean": 202.7,
+          "token_delta_vs_armA_pct": 86.8
+        }
+      }
+    },
+    "gpt/gpt-6.2-sol": {
+      "family": "gpt",
+      "model_key": "gpt-6.2-sol",
+      "display_name": "GPT-6.2-Sol",
+      "tier_label": "Tier 2 (中量级)",
+      "resolved_models": [
+        "gpt-6.2-sol"
+      ],
+      "n_runs": 36,
+      "n_repeats": 3,
+      "arms": {
+        "ArmA_PDF_only": {
+          "rep_hits_of_65": [
+            50,
+            44,
+            46
+          ],
+          "total_pct_mean": 71.8,
+          "total_pct_sd": 4.7,
+          "d1_pct_mean": 73.3,
+          "d1_pct_sd": 2.3,
+          "d2_pct_mean": 66.7,
+          "d2_pct_sd": 12.6,
+          "d3_pct_mean": 75.0,
+          "d3_pct_sd": 0.0,
+          "input_tokens_mean": 935807,
+          "input_tokens_sd": 75916,
+          "output_tokens_mean": 36294,
+          "tool_calls_mean": 19.7,
+          "elapsed_sec_per_sweep_mean": 785.3,
+          "token_delta_vs_armA_pct": 0.0
+        },
+        "ArmB_Wiki_only": {
+          "rep_hits_of_65": [
+            46,
+            45,
+            45
+          ],
+          "total_pct_mean": 69.7,
+          "total_pct_sd": 0.9,
+          "d1_pct_mean": 93.3,
+          "d1_pct_sd": 2.3,
+          "d2_pct_mean": 95.0,
+          "d2_pct_sd": 0.0,
+          "d3_pct_mean": 15.0,
+          "d3_pct_sd": 0.0,
+          "input_tokens_mean": 806820,
+          "input_tokens_sd": 27029,
+          "output_tokens_mean": 33269,
+          "tool_calls_mean": 23.3,
+          "elapsed_sec_per_sweep_mean": 720.9,
+          "token_delta_vs_armA_pct": -13.8
+        },
+        "ArmC_Wiki_plus_PDF": {
+          "rep_hits_of_65": [
+            55,
+            59,
+            54
+          ],
+          "total_pct_mean": 86.2,
+          "total_pct_sd": 4.1,
+          "d1_pct_mean": 86.7,
+          "d1_pct_sd": 2.3,
+          "d2_pct_mean": 88.3,
+          "d2_pct_sd": 7.6,
+          "d3_pct_mean": 83.3,
+          "d3_pct_sd": 7.6,
+          "input_tokens_mean": 837957,
+          "input_tokens_sd": 70224,
+          "output_tokens_mean": 36754,
+          "tool_calls_mean": 20,
+          "elapsed_sec_per_sweep_mean": 831.8,
+          "token_delta_vs_armA_pct": -10.5
+        }
+      }
+    },
+    "gpt/gpt-6.3-astra": {
+      "family": "gpt",
+      "model_key": "gpt-6.3-astra",
+      "display_name": "GPT-6.3-Astra",
+      "tier_label": "Tier 3 (旗舰级)",
+      "resolved_models": [
+        "gpt-6.3-astra"
+      ],
+      "n_runs": 36,
+      "n_repeats": 3,
+      "arms": {
+        "ArmA_PDF_only": {
+          "rep_hits_of_65": [
+            58,
+            55,
+            59
+          ],
+          "total_pct_mean": 88.2,
+          "total_pct_sd": 3.2,
+          "d1_pct_mean": 84.0,
+          "d1_pct_sd": 4.0,
+          "d2_pct_mean": 86.7,
+          "d2_pct_sd": 10.4,
+          "d3_pct_mean": 95.0,
+          "d3_pct_sd": 5.0,
+          "input_tokens_mean": 1593519,
+          "input_tokens_sd": 164136,
+          "output_tokens_mean": 55003,
+          "tool_calls_mean": 38.7,
+          "elapsed_sec_per_sweep_mean": 1256.7,
+          "token_delta_vs_armA_pct": 0.0
+        },
+        "ArmB_Wiki_only": {
+          "rep_hits_of_65": [
+            50,
+            53,
+            53
+          ],
+          "total_pct_mean": 80.0,
+          "total_pct_sd": 2.7,
+          "d1_pct_mean": 98.7,
+          "d1_pct_sd": 2.3,
+          "d2_pct_mean": 100.0,
+          "d2_pct_sd": 0.0,
+          "d3_pct_mean": 36.7,
+          "d3_pct_sd": 5.8,
+          "input_tokens_mean": 897126,
+          "input_tokens_sd": 56524,
+          "output_tokens_mean": 47507,
+          "tool_calls_mean": 30.7,
+          "elapsed_sec_per_sweep_mean": 1048.4,
+          "token_delta_vs_armA_pct": -43.7
+        },
+        "ArmC_Wiki_plus_PDF": {
+          "rep_hits_of_65": [
+            64,
+            63,
+            62
+          ],
+          "total_pct_mean": 96.9,
+          "total_pct_sd": 1.5,
+          "d1_pct_mean": 96.0,
+          "d1_pct_sd": 0.0,
+          "d2_pct_mean": 98.3,
+          "d2_pct_sd": 2.9,
+          "d3_pct_mean": 96.7,
+          "d3_pct_sd": 5.8,
+          "input_tokens_mean": 1077874,
+          "input_tokens_sd": 128369,
+          "output_tokens_mean": 54808,
+          "tool_calls_mean": 40.3,
+          "elapsed_sec_per_sweep_mean": 1227.0,
+          "token_delta_vs_armA_pct": -32.4
+        }
+      }
+    }
+  },
+  "claude_cross_family_validation": {
+    "claude-sonnet-5-5-low": {
+      "display_name": "Claude-Sonnet-5.5-Low",
+      "tier_label": "Tier 1 (轻量低思考)",
+      "total_audited_runs": 19,
+      "balanced_questions": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "balanced_checkpoints_per_arm": 65,
+      "arms": {
+        "ArmA_PDF_only": {
+          "hits": "24/65",
+          "total_pct": 36.9,
+          "d1": "8/25 (32.0%)",
+          "d2": "7/20 (35.0%)",
+          "d3": "9/20 (45.0%)",
+          "input_tokens": 175529,
+          "tool_calls": 21,
+          "token_delta_vs_armA_pct": 0.0
+        },
+        "ArmB_Wiki_only": {
+          "hits": "37/65",
+          "total_pct": 56.9,
+          "d1": "21/25 (84.0%)",
+          "d2": "16/20 (80.0%)",
+          "d3": "0/20 (0.0%)",
+          "input_tokens": 207895,
+          "tool_calls": 28,
+          "token_delta_vs_armA_pct": 18.4
+        },
+        "ArmC_Wiki_plus_PDF": {
+          "hits": "56/65",
+          "total_pct": 86.2,
+          "d1": "24/25 (96.0%)",
+          "d2": "19/20 (95.0%)",
+          "d3": "13/20 (65.0%)",
+          "input_tokens": 343415,
+          "tool_calls": 33,
+          "token_delta_vs_armA_pct": 95.6
+        }
+      },
+      "rep1_vs_rep2_Q1Q2_pct": {
+        "ArmA_PDF_only": [
+          32.4,
+          32.4
+        ],
+        "ArmB_Wiki_only": [
+          64.7,
+          61.8
+        ],
+        "ArmC_Wiki_plus_PDF": [
+          79.4,
+          73.5
+        ]
+      }
+    },
+    "claude-sonnet-5-5-high": {
+      "display_name": "Claude-Sonnet-5.5-High",
+      "tier_label": "Tier 2 (高思考 Sonnet)",
+      "total_audited_runs": 9,
+      "balanced_questions": [
+        "Q1",
+        "Q2",
+        "Q3"
+      ],
+      "balanced_checkpoints_per_arm": 49,
+      "arms": {
+        "ArmA_PDF_only": {
+          "hits": "38/49",
+          "total_pct": 77.6,
+          "d1": "16/19 (84.2%)",
+          "d2": "12/15 (80.0%)",
+          "d3": "10/15 (66.7%)",
+          "input_tokens": 564246,
+          "tool_calls": 55,
+          "token_delta_vs_armA_pct": 0.0
+        },
+        "ArmB_Wiki_only": {
+          "hits": "36/49",
+          "total_pct": 73.5,
+          "d1": "19/19 (100.0%)",
+          "d2": "15/15 (100.0%)",
+          "d3": "2/15 (13.3%)",
+          "input_tokens": 348210,
+          "tool_calls": 35,
+          "token_delta_vs_armA_pct": -38.3
+        },
+        "ArmC_Wiki_plus_PDF": {
+          "hits": "46/49",
+          "total_pct": 93.9,
+          "d1": "18/19 (94.7%)",
+          "d2": "15/15 (100.0%)",
+          "d3": "13/15 (86.7%)",
+          "input_tokens": 488388,
+          "tool_calls": 60,
+          "token_delta_vs_armA_pct": -13.4
+        }
+      },
+      "rep1_vs_rep2_Q1Q2_pct": {}
+    },
+    "claude-opus-5-5-high": {
+      "display_name": "Claude-Opus-5.5-High",
+      "tier_label": "Tier 3 (旗舰高思考 Opus)",
+      "total_audited_runs": 9,
+      "balanced_questions": [
+        "Q1",
+        "Q2",
+        "Q3"
+      ],
+      "balanced_checkpoints_per_arm": 49,
+      "arms": {
+        "ArmA_PDF_only": {
+          "hits": "37/49",
+          "total_pct": 75.5,
+          "d1": "16/19 (84.2%)",
+          "d2": "12/15 (80.0%)",
+          "d3": "9/15 (60.0%)",
+          "input_tokens": 465018,
+          "tool_calls": 43,
+          "token_delta_vs_armA_pct": 0.0
+        },
+        "ArmB_Wiki_only": {
+          "hits": "35/49",
+          "total_pct": 71.4,
+          "d1": "19/19 (100.0%)",
+          "d2": "15/15 (100.0%)",
+          "d3": "1/15 (6.7%)",
+          "input_tokens": 396328,
+          "tool_calls": 32,
+          "token_delta_vs_armA_pct": -14.8
+        },
+        "ArmC_Wiki_plus_PDF": {
+          "hits": "42/49",
+          "total_pct": 85.7,
+          "d1": "18/19 (94.7%)",
+          "d2": "13/15 (86.7%)",
+          "d3": "11/15 (73.3%)",
+          "input_tokens": 350098,
+          "tool_calls": 38,
+          "token_delta_vs_armA_pct": -24.7
+        }
+      },
+      "rep1_vs_rep2_Q1Q2_pct": {}
+    }
+  }
+}

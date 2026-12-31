@@ -1,0 +1,48 @@
+{
+  "family": "gpt",
+  "model": "gpt-6-luna",
+  "repeat": "rep3",
+  "qid": "Q1",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 23.47,
+  "tool_calls": 1,
+  "input_tokens": 35526,
+  "cached_tokens": 24305,
+  "output_tokens": 845,
+  "violations": [],
+  "answer_chars": 1627,
+  "score": {
+    "d1_hit": 2,
+    "d1_tot": 8,
+    "d2_hit": 0,
+    "d2_tot": 5,
+    "d3_hit": 0,
+    "d3_tot": 5,
+    "tot_hit": 2,
+    "tot_all": 18,
+    "missed_d1": [
+      "chen-2024-pxse-bn",
+      "lee-2022-halogen-mr",
+      "hu-2023-bnsto",
+      "hu-2022-bnsese",
+      "gou-bnczbr-thesis",
+      "yi-bnose-dual-thesis"
+    ],
+    "missed_d2": [
+      "Same-host heavy-atom >80x kRISC jump vs 2-3x tau_DF shortening & Phi_PF collapse",
+      "Identifiability / algebraic back-calculation trap warning",
+      "DBSe-BN 5-membered ring 1,341 h direct-OLED LT50 counterexample",
+      "TTA-UC 50% vs 100% theoretical ceiling normalization convention",
+      "BNOSe dual upconversion 412 nm O2-sensitive TTA vs 617 nm SPA discrimination"
+    ],
+    "missed_d3": [
+      "chen-2025 Table 1 tau_PF (3.5→0.7 ns) & kr^S (9.4e7→1.3e7)",
+      "lee-2022 single-step branching (70/51/13% & 7/40/83%)",
+      "lee-2022 C-H / C-Cl / C-Br homolytic BDE (~4.82 / 3.93 / 3.07 eV)",
+      "hu-2023 quantitative TBDE gradient (2.272/1.584 or 0.631/0.619 eV)",
+      "yi-thesis BN-2O/2S/2Se Phi_ISC (39.4/74.7/95.0%) or gou Phi_Delta (0.68→0.84)"
+    ]
+  }
+}

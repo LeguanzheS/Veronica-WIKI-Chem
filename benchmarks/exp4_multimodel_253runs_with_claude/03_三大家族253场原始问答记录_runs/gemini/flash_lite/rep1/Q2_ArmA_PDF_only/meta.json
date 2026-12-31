@@ -1,0 +1,44 @@
+{
+  "family": "gemini",
+  "tier": "flash_lite",
+  "resolved_model": "gemini-3.5-flash-lite",
+  "repeat": "rep1",
+  "qid": "Q2",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "ccd5d901-65f3-4407-aac6-f22c800c7143",
+  "elapsed_sec": 67.87,
+  "tool_calls": 13,
+  "input_tokens": 44081,
+  "cached_tokens": 175638,
+  "output_tokens": 5520,
+  "violations": [],
+  "answer_chars": 7306,
+  "score": {
+    "d1_hit": 1,
+    "d1_tot": 6,
+    "d2_hit": 3,
+    "d2_tot": 5,
+    "d3_hit": 2,
+    "d3_tot": 5,
+    "tot_hit": 6,
+    "tot_all": 16,
+    "missed_d1": [
+      "jhun-2025-degradation",
+      "polaron-2024-aging",
+      "wang-2024-deuterated-dbf",
+      "quan-pab-deuteration",
+      "huang-2023-perdeuteration"
+    ],
+    "missed_d2": [
+      "Wang 2024 same-host 3.4→24.3 h (7.15x) separated from 97.1 h host change",
+      "Multi-endpoint LT95 / LT80 / LT50 & initial luminance L0 separation"
+    ],
+    "missed_d3": [
+      "jhun-2025 1.04 V vs SCE anodic electrolysis Faraday degradation yield (37/46/59/79%)",
+      "jhun-2025 cyclization barrier Delta G_cyc (38.56→35.00 kcal/mol)",
+      "jhun-2025 rate-determining C-C cyclization (not C-H cleavage) -> secondary KIE"
+    ]
+  }
+}

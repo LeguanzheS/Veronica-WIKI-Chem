@@ -1,0 +1,2660 @@
+{
+  "schema_version": "unified_mrtadf_paper_20261222_v1",
+  "random_seed": 20261222,
+  "corpus_overview": {
+    "corpus_name": "Unified 1,071-Paper MR-TADF Two-Layer Literature Knowledge Base",
+    "domain_scope": "100% Multi-Resonance Thermally Activated Delayed Fluorescence (MR-TADF) emitters, hosts, sensitizers, excited-state quantum chemistry, and narrowband OLEDs",
+    "papers_main_verified": 1071,
+    "papers_with_doi": 916,
+    "papers_without_doi_theses_proceedings": 155,
+    "lower_raw_archive_layer": {
+      "indexed_pdf_files_in_fts": 1139,
+      "local_linked_source_pdf_files": 1181,
+      "electronic_pages_total": 26417,
+      "extracted_text_characters": 70365169,
+      "extracted_text_millions": 70.37,
+      "raw_pdf_bytes": 5130141488,
+      "raw_pdf_gb": 5.13,
+      "local_sources_dir_bytes": 5127404257
+    },
+    "upper_structured_wiki_layer": {
+      "markdown_entries_total": 1369,
+      "entry_breakdown_for_table1": {
+        "paper_entries": 1071,
+        "topic_synthesis_entries": 129,
+        "concept_material_method_entries": 148,
+        "dataset_and_index_entries": 21
+      },
+      "frontmatter_kind_counts": {
+        "paper": 1071,
+        "method": 17,
+        "dataset": 8,
+        "topic": 23,
+        "material": 2,
+        "home": 1,
+        "catalog": 1,
+        "relations": 1
+      },
+      "wiki_characters_total": 2537949,
+      "wiki_characters_millions": 2.54,
+      "wiki_bytes_total": 3837408,
+      "wiki_megabytes": 3.84,
+      "text_character_compression_ratio": 27.73,
+      "storage_byte_compression_ratio": 1336.88,
+      "wiki_graph_edges_total": 11131,
+      "markdown_inline_wikilink_occurrences": 3945,
+      "unresolved_wikilinks": 43,
+      "papers_connected_to_synthesis_entries": 941,
+      "papers_connected_to_synthesis_pct": 87.9,
+      "typed_paper_to_paper_relations_total": 3491,
+      "typed_paper_relations_by_kind": {
+        "data": 40,
+        "citation": 2573,
+        "scaffold": 64,
+        "method": 298,
+        "device": 314,
+        "review": 187,
+        "same-study": 15
+      },
+      "verified_pdf_page_anchors_total": 7307,
+      "markdown_inline_pdf_page_links": 5393,
+      "yaml_locators_count": 3537,
+      "yaml_curated_observations_count": 32305,
+      "missing_pdf_link_targets": 0,
+      "out_of_range_pdf_page_anchors": 0,
+      "reversible_revision_baselines": 1124,
+      "reversible_revision_diff_patches": 767
+    },
+    "structured_records_and_molecular_handoff": {
+      "condition_tagged_desk_records": 49989,
+      "digitized_spectral_and_device_curves": 609,
+      "digitized_curve_data_points": 736516,
+      "pdf2mol_raw_handoff_rows": 385986,
+      "pdf2mol_source_workbooks_and_tables": 163,
+      "consolidated_molecules_sqlite_entries": 338035,
+      "entries_with_smiles": 335528,
+      "canonical_rdkit_valid_structure_index": 335448,
+      "molecules_identity_status_breakdown": {
+        "conflict": 16,
+        "indexed": 119696,
+        "inferred": 1,
+        "invalid_structure": 50,
+        "source_figure_checked": 108,
+        "structure_pending": 2507,
+        "valid": 215657
+      },
+      "molecules_sqlite_observations_total": 1548768,
+      "local_mrtadf_paper_linked_molecules": 3025,
+      "local_mrtadf_papers_with_linked_structures": 742,
+      "deduplicated_molecule_paper_links": 241019,
+      "figure_structure_verification_pairs": 661,
+      "figure_verified_papers": 351,
+      "ocsr_segmented_candidate_boxes_oc8": 5381,
+      "ocsr_evaluated_patches_oc8": 998,
+      "source_figure_checked_links": 146
+    }
+  },
+  "exp1_parsing_and_extraction": {
+    "random_seed": 20261222,
+    "sample30_integrity_check": {
+      "sample_size_pdfs": 30,
+      "total_pages_in_sample": 557,
+      "min_pages": 4,
+      "max_pages": 70,
+      "raw_clean_text_stream_pass_pdfs": 20,
+      "raw_clean_text_stream_pass_pct": 66.7,
+      "pdfs_with_c0_control_byte_corruption": 5,
+      "pdfs_with_pua_math_ligature_surrogates": 5,
+      "pdfs_without_crossref_doi_handled_by_local_id": 3,
+      "exception_handled_full_10item_pass_pdfs": 30,
+      "exception_handled_full_10item_pass_pct": 100.0,
+      "per_item_pass_counts_out_of_30": {
+        "I01_sha256_digest_match": {
+          "raw_pass": 30,
+          "exception_handled_pass": 30
+        },
+        "I02_page_count_and_order_completeness": {
+          "raw_pass": 30,
+          "exception_handled_pass": 30
+        },
+        "I03_per_page_text_stream_extraction": {
+          "raw_pass": 30,
+          "exception_handled_pass": 30
+        },
+        "I04_utf16_math_pua_and_c0_font_cleanliness": {
+          "raw_pass": 20,
+          "exception_handled_pass": 30
+        },
+        "I05_300dpi_page_render_availability": {
+          "raw_pass": 30,
+          "exception_handled_pass": 30
+        },
+        "I06_structure_candidate_box_indexing": {
+          "raw_pass": 30,
+          "exception_handled_pass": 30
+        },
+        "I07_caption_and_context_window_linkage": {
+          "raw_pass": 30,
+          "exception_handled_pass": 30
+        },
+        "I08_idempotent_repackaging_hash_invariance": {
+          "raw_pass": 30,
+          "exception_handled_pass": 30
+        },
+        "I09_cross_paper_namespace_isolation": {
+          "raw_pass": 30,
+          "exception_handled_pass": 30
+        },
+        "I10_bibliographic_and_page_metadata_completeness": {
+          "raw_pass": 27,
+          "exception_handled_pass": 30
+        }
+      },
+      "sampled_30_papers": [
+        {
+          "sample_rank": 1,
+          "slug": "zhan-nac-cncz-bncz",
+          "pdf_pages": 8,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 2,
+          "slug": "lee-2022-p3idcz",
+          "pdf_pages": 8,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 3,
+          "slug": "fang-2024-inkjet-bczbn",
+          "pdf_pages": 10,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 4,
+          "slug": "zhong-2025-icz-n-bn",
+          "pdf_pages": 10,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 5,
+          "slug": "li-2026-methyl-bn",
+          "pdf_pages": 10,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 61,
+          "raw_stream_clean_pass": false,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 6,
+          "slug": "yang-preprint-heavy-atom-tvcf",
+          "pdf_pages": 32,
+          "has_doi": false,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 13,
+          "raw_stream_clean_pass": false,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 7,
+          "slug": "zhou-dv-qao-polymer",
+          "pdf_pages": 13,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 8,
+          "slug": "ir-ct9ax-dabna",
+          "pdf_pages": 54,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 3,
+          "raw_stream_clean_pass": false,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 9,
+          "slug": "wan-2024-bn-bond",
+          "pdf_pages": 10,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 10,
+          "slug": "feng-2024-bn-pcz-tpa",
+          "pdf_pages": 12,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 11,
+          "slug": "jun-2026-vdabna-host-degradation",
+          "pdf_pages": 11,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 12,
+          "slug": "sim-2026-dbf-v-dabna",
+          "pdf_pages": 10,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 13,
+          "slug": "jin-2025-bncz-review",
+          "pdf_pages": 16,
+          "has_doi": true,
+          "raw_c0_control_chars": 86,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": false,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 14,
+          "slug": "ye-2026-bo-extension",
+          "pdf_pages": 12,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 15,
+          "slug": "liu-2022-multilock-green",
+          "pdf_pages": 8,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 16,
+          "slug": "fatahi-2026-spac-dbn-fret",
+          "pdf_pages": 13,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 17,
+          "slug": "chen-2026-a-bfcz",
+          "pdf_pages": 13,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 18,
+          "slug": "wu-2026-incz-attenuated-ct",
+          "pdf_pages": 11,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 19,
+          "slug": "fu-2025-diqao-triplet-intermediate",
+          "pdf_pages": 9,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 20,
+          "slug": "liu-2022-2cz-ptz-bn",
+          "pdf_pages": 7,
+          "has_doi": true,
+          "raw_c0_control_chars": 55,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": false,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 21,
+          "slug": "kim-2025-ml-dabna-oxy",
+          "pdf_pages": 12,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 22,
+          "slug": "hao-2025-late-borylation",
+          "pdf_pages": 10,
+          "has_doi": true,
+          "raw_c0_control_chars": 1,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": false,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 23,
+          "slug": "jiang-2023-fast-risc-review",
+          "pdf_pages": 43,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 13,
+          "raw_stream_clean_pass": false,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 24,
+          "slug": "yang-multifunction-thesis",
+          "pdf_pages": 70,
+          "has_doi": false,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 2,
+          "raw_stream_clean_pass": false,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 25,
+          "slug": "rajendran-2025-fused-carbazole-rgb-review",
+          "pdf_pages": 62,
+          "has_doi": true,
+          "raw_c0_control_chars": 224,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": false,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 26,
+          "slug": "moon-bn-oicz-sid",
+          "pdf_pages": 4,
+          "has_doi": false,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 27,
+          "slug": "gierschner-2026-color-purity",
+          "pdf_pages": 28,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 28,
+          "slug": "dikta3-2024-triple-helicene",
+          "pdf_pages": 11,
+          "has_doi": true,
+          "raw_c0_control_chars": 72,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": false,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 29,
+          "slug": "cai-2026-heteroatom-synergy-bandwidth",
+          "pdf_pages": 11,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        },
+        {
+          "sample_rank": 30,
+          "slug": "badawy-invest-descriptor-v2",
+          "pdf_pages": 29,
+          "has_doi": true,
+          "raw_c0_control_chars": 0,
+          "raw_pua_surrogate_chars": 0,
+          "raw_stream_clean_pass": true,
+          "exception_handled_pass": true
+        }
+      ]
+    },
+    "corpus_structure_deduplication_funnel": {
+      "stage1_raw_handoff_rows": 385986,
+      "stage2_consolidated_material_entries": 338035,
+      "stage3_rdkit_canonical_valid_structures": 335448,
+      "stage4_local_mrtadf_paper_linked_unique_molecules": 3025,
+      "stage4_local_mrtadf_papers_covered": 742,
+      "stage5_figure_verification_pairs_audited": 661,
+      "stage5_source_figure_checked_structures": 108,
+      "stage5_source_figure_verified_links": 146,
+      "quarantined_homonym_structure_conflicts": 16,
+      "quarantined_invalid_structures": 50,
+      "homonym_multi_id_papers_preserved_without_auto_merge": 26,
+      "homonym_multi_id_groups_preserved": 33
+    },
+    "exp1a_ocsr_visual_audit_10_articles": {
+      "selection_rule": "First 10 MR-TADF research articles in the seed=20261222 30-PDF sample having >=6 isolate8 segmented graphic structure-candidate boxes (excluding reviews/theses)",
+      "n_articles": 10,
+      "total_pages_scanned": 103,
+      "ocsr_engine": "isolate8 multi-scale ring-component detector + MolScribe ONNX (RxnScribe/MolScribe encoder-decoder + graph-edge head) + RDKit 2025.03.6 valence sanitization",
+      "total_cropped_candidates": 135,
+      "true_2d_chemical_structure_crops": 64,
+      "true_2d_single_molecule_crops": 57,
+      "true_2d_multi_molecule_scheme_crops": 7,
+      "true_2d_precision_of_raw_box_detector_pct": 47.4,
+      "non_molecule_false_positive_crops": 71,
+      "non_molecule_fp_pct": 52.6,
+      "non_molecule_fp_breakdown": {
+        "3d_dft_geometry_rmsd_vibrational_or_ortep": 40,
+        "3d_homo_lumo_frontier_orbital_or_nto_isosurface": 30,
+        "display_font_text_artifact": 1
+      },
+      "rdkit_syntax_valid_total": 35,
+      "rdkit_syntax_valid_of_all_crops_pct": 25.9,
+      "rdkit_syntax_valid_among_true_2d_crops": 31,
+      "rdkit_syntax_valid_among_true_2d_pct": 48.4,
+      "visual_audit_of_35_rdkit_valid_smiles": {
+        "exact_2d_match": 18,
+        "exact_2d_match_pct_of_valid": 51.4,
+        "minor_local_deviation": 5,
+        "minor_local_deviation_pct_of_valid": 14.3,
+        "usable_core_scaffold_total": 23,
+        "usable_core_scaffold_pct_of_valid": 65.7,
+        "severe_scaffold_error": 8,
+        "severe_scaffold_error_pct_of_valid": 22.9,
+        "non_molecule_fp_producing_valid_smiles": 4,
+        "non_molecule_fp_producing_valid_smiles_pct_of_valid": 11.4
+      },
+      "notable_mrtadf_ocsr_failure_modes_verified_visually": [
+        "3D HOMO/LUMO red-blue orbital lobe crops C119 and C120 (fatahi-2026-spac-dbn-fret#page=4) decoded by MolScribe into RDKit-valid inorganic SMILES '[Cu+2].[Cu+2].[Cu+2].[Cu+2]' and '[Mo].[Mo].[Mo]'",
+        "3D single-crystal ORTEP diagram C050 (wan-2024-bn-bond#page=3, labeled '19.74 deg / 43.51 deg / B-N: 1.442 A') and 3D NTO dimer plot C005 (zhan-nac-cncz-bncz#page=3) decoded into RDKit-valid 66-atom and 105-atom macrocyclic cages",
+        "Bright-green decorative ring-fill shading on 6 true 2D v-DABNA / DBF-v-DABNA structures C070-C075 (sim-2026-dbf-v-dabna#page=3) turned aromatic hexagons into solid dark blobs under binarization (0/6 valid)",
+        "Conceptual design arrow above t-DABNA in C049 (wan-2024-bn-bond#page=2) appended a spurious C10 alkane fragment alongside the exact t-DABNA core, while circled bond-cleavage markers (1)(2)(3) on MADN in C067 shifted a methyl position"
+      ],
+      "surrounding_label_capture_on_64_true_2d_crops": {
+        "pdf_electronic_text_stream_only": 15,
+        "pdf_electronic_text_stream_only_pct": 23.4,
+        "in_crop_visual_compound_code_printed": 22,
+        "combined_local_label_capture": 31,
+        "combined_local_label_capture_pct": 48.4,
+        "figure_or_scheme_caption_page_linkage": 64,
+        "figure_or_scheme_caption_page_linkage_pct": 100.0
+      },
+      "per_article_breakdown": [
+        {
+          "paper_idx": 1,
+          "s30_rank": 1,
+          "slug": "zhan-nac-cncz-bncz",
+          "pdf_pages": 8,
+          "total_crops": 6,
+          "true_2d_crops": 4,
+          "non_molecule_fp_crops": 2,
+          "rdkit_valid_crops": 4,
+          "exact_2d_matches": 2,
+          "minor_local_deviations": 0,
+          "severe_scaffold_errors": 1,
+          "non_molecule_fp_valid_smiles": 1
+        },
+        {
+          "paper_idx": 2,
+          "s30_rank": 2,
+          "slug": "lee-2022-p3idcz",
+          "pdf_pages": 8,
+          "total_crops": 14,
+          "true_2d_crops": 1,
+          "non_molecule_fp_crops": 13,
+          "rdkit_valid_crops": 1,
+          "exact_2d_matches": 0,
+          "minor_local_deviations": 0,
+          "severe_scaffold_errors": 1,
+          "non_molecule_fp_valid_smiles": 0
+        },
+        {
+          "paper_idx": 3,
+          "s30_rank": 5,
+          "slug": "li-2026-methyl-bn",
+          "pdf_pages": 10,
+          "total_crops": 25,
+          "true_2d_crops": 9,
+          "non_molecule_fp_crops": 16,
+          "rdkit_valid_crops": 4,
+          "exact_2d_matches": 4,
+          "minor_local_deviations": 0,
+          "severe_scaffold_errors": 0,
+          "non_molecule_fp_valid_smiles": 0
+        },
+        {
+          "paper_idx": 4,
+          "s30_rank": 9,
+          "slug": "wan-2024-bn-bond",
+          "pdf_pages": 10,
+          "total_crops": 18,
+          "true_2d_crops": 9,
+          "non_molecule_fp_crops": 9,
+          "rdkit_valid_crops": 8,
+          "exact_2d_matches": 5,
+          "minor_local_deviations": 1,
+          "severe_scaffold_errors": 1,
+          "non_molecule_fp_valid_smiles": 1
+        },
+        {
+          "paper_idx": 5,
+          "s30_rank": 11,
+          "slug": "jun-2026-vdabna-host-degradation",
+          "pdf_pages": 11,
+          "total_crops": 6,
+          "true_2d_crops": 6,
+          "non_molecule_fp_crops": 0,
+          "rdkit_valid_crops": 2,
+          "exact_2d_matches": 1,
+          "minor_local_deviations": 1,
+          "severe_scaffold_errors": 0,
+          "non_molecule_fp_valid_smiles": 0
+        },
+        {
+          "paper_idx": 6,
+          "s30_rank": 12,
+          "slug": "sim-2026-dbf-v-dabna",
+          "pdf_pages": 10,
+          "total_crops": 6,
+          "true_2d_crops": 6,
+          "non_molecule_fp_crops": 0,
+          "rdkit_valid_crops": 0,
+          "exact_2d_matches": 0,
+          "minor_local_deviations": 0,
+          "severe_scaffold_errors": 0,
+          "non_molecule_fp_valid_smiles": 0
+        },
+        {
+          "paper_idx": 7,
+          "s30_rank": 14,
+          "slug": "ye-2026-bo-extension",
+          "pdf_pages": 12,
+          "total_crops": 30,
+          "true_2d_crops": 16,
+          "non_molecule_fp_crops": 14,
+          "rdkit_valid_crops": 9,
+          "exact_2d_matches": 3,
+          "minor_local_deviations": 2,
+          "severe_scaffold_errors": 4,
+          "non_molecule_fp_valid_smiles": 0
+        },
+        {
+          "paper_idx": 8,
+          "s30_rank": 15,
+          "slug": "liu-2022-multilock-green",
+          "pdf_pages": 8,
+          "total_crops": 7,
+          "true_2d_crops": 6,
+          "non_molecule_fp_crops": 1,
+          "rdkit_valid_crops": 3,
+          "exact_2d_matches": 2,
+          "minor_local_deviations": 0,
+          "severe_scaffold_errors": 1,
+          "non_molecule_fp_valid_smiles": 0
+        },
+        {
+          "paper_idx": 9,
+          "s30_rank": 16,
+          "slug": "fatahi-2026-spac-dbn-fret",
+          "pdf_pages": 13,
+          "total_crops": 17,
+          "true_2d_crops": 7,
+          "non_molecule_fp_crops": 10,
+          "rdkit_valid_crops": 4,
+          "exact_2d_matches": 1,
+          "minor_local_deviations": 1,
+          "severe_scaffold_errors": 0,
+          "non_molecule_fp_valid_smiles": 2
+        },
+        {
+          "paper_idx": 10,
+          "s30_rank": 17,
+          "slug": "chen-2026-a-bfcz",
+          "pdf_pages": 13,
+          "total_crops": 6,
+          "true_2d_crops": 0,
+          "non_molecule_fp_crops": 6,
+          "rdkit_valid_crops": 0,
+          "exact_2d_matches": 0,
+          "minor_local_deviations": 0,
+          "severe_scaffold_errors": 0,
+          "non_molecule_fp_valid_smiles": 0
+        }
+      ],
+      "contact_sheets_dir": "<WIKI_ROOT>\\research_lab\\unified_mrtadf_paper_20261222\\exp1a_audit_artifacts"
+    },
+    "exp1b_plain_text_vs_multimodal_40_records": {
+      "n_papers": 8,
+      "n_records": 40,
+      "plain_text_pypdf_exact_records": 7,
+      "plain_text_pypdf_exact_pct": 17.5,
+      "plain_text_defective_or_missing_records": 33,
+      "plain_text_defect_rate_pct": 82.5,
+      "multimodal_300dpi_plus_ocsr_exact_records": 40,
+      "multimodal_300dpi_plus_ocsr_exact_pct": 100.0,
+      "plain_text_2d_structure_parse_rate_pct": 0.0,
+      "defect_category_counts": {
+        "minus_sign_lost_to_null_byte": 2,
+        "condition_medium_detached": 3,
+        "zero_2d_structure_in_text_stream": 6,
+        "minus_sign_corrupted_to_slash_C0": 1,
+        "negative_exponent_corrupted_to_slash_C0": 1,
+        "greek_Phi_Delta_corrupted_to_Latin_F_D": 1,
+        "merged_slash_column_header_detached": 4,
+        "microsecond_mu_corrupted_to_millisecond_ms_1000x": 2,
+        "superscript_exponent_flattened_10^8_to_108": 1,
+        "greek_Theta_corrupted_to_Q": 1,
+        "greek_Delta_corrupted_to_D": 1,
+        "greek_Delta_corrupted_and_dual_footnote_medium": 1,
+        "header_multiplier_10^4_flattened_to_104": 1,
+        "header_multiplier_10^7_flattened_to_107": 1,
+        "greek_Phi_corrupted_and_footnote_b_detached": 1,
+        "greek_Delta_corrupted_to_DEST": 1,
+        "superscript_exponent_flattened_10^4_to_104": 2,
+        "minus_sign_in_unit_lost_to_null_byte": 1,
+        "superscript_or_null_byte_in_rate_unit": 1,
+        "header_multiplier_detached_and_exponent_flattened": 1
+      },
+      "records": [
+        {
+          "rec_id": "1B-01",
+          "paper": "dikta3-2024-triple-helicene",
+          "page": 5,
+          "material": "DiKTa3",
+          "metric": "HOMO",
+          "ground_truth": "-6.17 eV (CV in DCM vs Fc/Fc+)",
+          "pypdf_raw": "'LUMO energies are \\x00 6.17 and \\x00 3.32 eV with energy\\ngap ΔE of 2.85'",
+          "defect_type": "minus_sign_lost_to_null_byte",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-02",
+          "paper": "dikta3-2024-triple-helicene",
+          "page": 5,
+          "material": "DiKTa3",
+          "metric": "LUMO",
+          "ground_truth": "-3.32 eV (from HOMO + E_g^opt)",
+          "pypdf_raw": "'es are \\x00 6.17 and \\x00 3.32 eV with energy\\ngap ΔE of 2.85 eV (Table '",
+          "defect_type": "minus_sign_lost_to_null_byte",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-03",
+          "paper": "dikta3-2024-triple-helicene",
+          "page": 5,
+          "material": "DiKTa3",
+          "metric": "PL_peak_and_FWHM",
+          "ground_truth": "466 nm / 37 nm (dilute toluene, 298 K)",
+          "pypdf_raw": "466 nm / 37 nm (toluene prose)",
+          "defect_type": "none_clean_scalar",
+          "plain_text_exact": true,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-04",
+          "paper": "dikta3-2024-triple-helicene",
+          "page": 5,
+          "material": "DiKTa3",
+          "metric": "Delta_E_ST",
+          "ground_truth": "0.21 eV (77 K 2-MeTHF S1/T1 onsets)",
+          "pypdf_raw": "0.21 eV (medium in separate sentence/footnote)",
+          "defect_type": "condition_medium_detached",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-05",
+          "paper": "dikta3-2024-triple-helicene",
+          "page": 4,
+          "material": "DiKTa3",
+          "metric": "2D_molecular_structure",
+          "ground_truth": "Triple-helicene carbonyl-nitrogen MR scaffold",
+          "pypdf_raw": "<vector graphic only: 0 SMILES tokens in pypdf>",
+          "defect_type": "zero_2d_structure_in_text_stream",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-06",
+          "paper": "liu-2021-cncz-bncz",
+          "page": 4,
+          "material": "CNCz-BNCz",
+          "metric": "HOMO_LUMO",
+          "ground_truth": "-5.33 / -3.19 eV (Table 1)",
+          "pypdf_raw": "'spectrum, which are /C05.33 eV and /C03.19 eV, respectively\\n(Fig.'",
+          "defect_type": "minus_sign_corrupted_to_slash_C0",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-07",
+          "paper": "liu-2021-cncz-bncz",
+          "page": 3,
+          "material": "CNCz-BNCz",
+          "metric": "solution_concentration",
+          "ground_truth": "10^-5 mol L^-1 in toluene",
+          "pypdf_raw": "'toluene solution at 10 /C05 mol L /C01, the singlet energy ( ES1)'",
+          "defect_type": "negative_exponent_corrupted_to_slash_C0",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-08",
+          "paper": "liu-2021-cncz-bncz",
+          "page": 4,
+          "material": "CNCz-BNCz",
+          "metric": "Phi_PL_and_Delta_E_ST_headers",
+          "ground_truth": "Phi_PL = 95%, Delta E_ST = 0.14 eV (Table 1)",
+          "pypdf_raw": "'nce quantum yields\\n(FPL) as high as 96% and FWHM as small as 45 n'",
+          "defect_type": "greek_Phi_Delta_corrupted_to_Latin_F_D",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-09",
+          "paper": "liu-2021-cncz-bncz",
+          "page": 4,
+          "material": "CNCz-BNCz",
+          "metric": "EL_peak_and_FWHM",
+          "ground_truth": "481 nm / 26 nm (OLED Table 1)",
+          "pypdf_raw": "481 / 26 (merged slash column in Table 1)",
+          "defect_type": "merged_slash_column_header_detached",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-10",
+          "paper": "liu-2021-cncz-bncz",
+          "page": 4,
+          "material": "CNCz-BNCz",
+          "metric": "EQE_max",
+          "ground_truth": "27.0% (direct doped OLED)",
+          "pypdf_raw": "27.0% (prose + Table 1)",
+          "defect_type": "none_clean_scalar",
+          "plain_text_exact": true,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-11",
+          "paper": "bncz-os-phosphor",
+          "page": 5,
+          "material": "BNCz-sensitized film",
+          "metric": "tau_d_delayed_lifetime_1",
+          "ground_truth": "361 us (doped film transient PL)",
+          "pypdf_raw": "'imes diﬀer greatly: 361 ms for BNCz-O and 542 ms for BNCz-S\\n(Fig.'",
+          "defect_type": "microsecond_mu_corrupted_to_millisecond_ms_1000x",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-12",
+          "paper": "bncz-os-phosphor",
+          "page": 5,
+          "material": "BNCz-sensitized film",
+          "metric": "tau_d_delayed_lifetime_2",
+          "ground_truth": "542 us (doped film transient PL)",
+          "pypdf_raw": "'1 ms for BNCz-O and 542 ms for BNCz-S\\n(Fig. S6). Such delayed lif'",
+          "defect_type": "microsecond_mu_corrupted_to_millisecond_ms_1000x",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-13",
+          "paper": "bncz-os-phosphor",
+          "page": 5,
+          "material": "BNCz",
+          "metric": "k_r_radiative_rate",
+          "ground_truth": "10^8 s^-1 order radiative rate",
+          "pypdf_raw": "'rmined to be 1.55 × 108 s−1\\nfor BNCz-O and 1.97 × 108 s−1 fo'",
+          "defect_type": "superscript_exponent_flattened_10^8_to_108",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-14",
+          "paper": "bncz-os-phosphor",
+          "page": 6,
+          "material": "BNCz",
+          "metric": "Theta_horizontal_dipole",
+          "ground_truth": "Theta_// = 74.5% horizontal dipole ratio",
+          "pypdf_raw": "'DO) ratio ( Q//) of 74.5%, which\\nalso contributes to enhanced lig'",
+          "defect_type": "greek_Theta_corrupted_to_Q",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-15",
+          "paper": "bncz-os-phosphor",
+          "page": 5,
+          "material": "BNCz",
+          "metric": "Delta_E_ST",
+          "ground_truth": "Delta E_ST symbol in photophysical discussion",
+          "pypdf_raw": "'vely. Consequently, DEST was calculated to be 0.30 eV for\\nBNCz-O '",
+          "defect_type": "greek_Delta_corrupted_to_D",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-16",
+          "paper": "zheng-2025-co-bczbn-dabna",
+          "page": 6,
+          "material": "CO-BCzBN",
+          "metric": "Delta_E_ST_solution_vs_film",
+          "ground_truth": "0.17 eV (toluene a) / 0.13 eV (1 wt% PhCzBCz film b)",
+          "pypdf_raw": "'m)\\nFWHMa)\\n(nm)\\n/2206ESTa)\\n(eV)\\nPLQYb)\\n(%)\\nτpb)\\n(ns)\\nτdb)\\n(µs)\\nkrb)\\n(107 s−1'",
+          "defect_type": "greek_Delta_corrupted_and_dual_footnote_medium",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-17",
+          "paper": "zheng-2025-co-bczbn-dabna",
+          "page": 6,
+          "material": "CO-DABNA",
+          "metric": "k_RISC",
+          "ground_truth": "6.51 x 10^4 s^-1 (1 wt% PhCzBCz film, Table 1 header 10^4 s^-1)",
+          "pypdf_raw": "'1)\\nkISCb)\\n(107 s−1)\\nkRISCb)\\n(104 s−1)\\nBCz-BN 467 482 22 0.16 91 6.8 100.4 10.2 7'",
+          "defect_type": "header_multiplier_10^4_flattened_to_104",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-18",
+          "paper": "zheng-2025-co-bczbn-dabna",
+          "page": 6,
+          "material": "CO-BCzBN",
+          "metric": "k_r",
+          "ground_truth": "5.37 x 10^7 s^-1 (1 wt% PhCzBCz film, Table 1 header 10^7 s^-1)",
+          "pypdf_raw": "'ns)\\nτdb)\\n(µs)\\nkrb)\\n(107 s−1)\\nknrb)\\n(106 s−1)\\nkISCb)\\n(107 s−1)\\nkRISCb)\\n'",
+          "defect_type": "header_multiplier_10^7_flattened_to_107",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-19",
+          "paper": "zheng-2025-co-bczbn-dabna",
+          "page": 6,
+          "material": "CO-DABNA",
+          "metric": "PL_peak_and_FWHM",
+          "ground_truth": "457 nm / 24 nm (10^-5 M toluene, 298 K)",
+          "pypdf_raw": "457 / 24 (Table 1 clean integer cells)",
+          "defect_type": "none_clean_scalar",
+          "plain_text_exact": true,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-20",
+          "paper": "zheng-2025-co-bczbn-dabna",
+          "page": 6,
+          "material": "CO-BCzBN",
+          "metric": "Phi_PL",
+          "ground_truth": "96% (1 wt% PhCzBCz doped film, footnote b)",
+          "pypdf_raw": "'nm)\\n/2206ESTa)\\n(eV)\\nPLQYb)\\n(%)\\nτpb)\\n(ns)\\nτdb)\\n(µs)\\nkrb)\\n(107 s−1)'",
+          "defect_type": "greek_Phi_corrupted_and_footnote_b_detached",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-21",
+          "paper": "li-2026-methyl-bn",
+          "page": 4,
+          "material": "1M-BN / 3M-BN",
+          "metric": "Delta_E_ST",
+          "ground_truth": "Delta E_ST values in Table 1 photophysical summary",
+          "pypdf_raw": "'t 77 K reveal small DEST\\nvalues of 0.14 –0.15 eV for all four compound'",
+          "defect_type": "greek_Delta_corrupted_to_DEST",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-22",
+          "paper": "li-2026-methyl-bn",
+          "page": 5,
+          "material": "1M-BN..4M-BN",
+          "metric": "k_RISC_header_multiplier",
+          "ground_truth": "k_RISC in 10^4 s^-1 doped film Table 1",
+          "pypdf_raw": "'radiative decay while maintaining e ﬃ cient RISC, '",
+          "defect_type": "superscript_exponent_flattened_10^4_to_104",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-23",
+          "paper": "li-2026-methyl-bn",
+          "page": 4,
+          "material": "3-1MDPA / 3-3MDPA",
+          "metric": "2D_precursor_structures",
+          "ground_truth": "Hexa-arylamino benzene precursors (N=51, N=54 heavy atoms)",
+          "pypdf_raw": "<Scheme 1 raster/vector graphic: 0 SMILES in pypdf>",
+          "defect_type": "zero_2d_structure_in_text_stream",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-24",
+          "paper": "li-2026-methyl-bn",
+          "page": 8,
+          "material": "3M-BN",
+          "metric": "EL_peak",
+          "ground_truth": "Narrowband sky-blue/green EL peak (nm) in OLED Table 2",
+          "pypdf_raw": "Clean integer nm cell in Table 2",
+          "defect_type": "none_clean_scalar",
+          "plain_text_exact": true,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-25",
+          "paper": "li-2026-methyl-bn",
+          "page": 8,
+          "material": "1M-BN..4M-BN",
+          "metric": "EQE_max_100_1000_slash_triplet",
+          "ground_truth": "EQE at max / 100 / 1000 cd m^-2 (3-luminance slash column)",
+          "pypdf_raw": "Slash-concatenated EQE triplet detached from luminance header",
+          "defect_type": "merged_slash_column_header_detached",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-26",
+          "paper": "liu-2022-2cz-ptz-bn",
+          "page": 6,
+          "material": "2Cz-PTZ-BN",
+          "metric": "LT_initial_luminance_unit",
+          "ground_truth": "500 cd m^-2 initial luminance",
+          "pypdf_raw": "'nitial luminance at\\n500 cd m\\n\\x00 2\\n(Figure S23, Supporting Inf'",
+          "defect_type": "minus_sign_in_unit_lost_to_null_byte",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-27",
+          "paper": "liu-2022-2cz-ptz-bn",
+          "page": 5,
+          "material": "2Cz-PTZ-BN",
+          "metric": "EQE_across_concentrations",
+          "ground_truth": "PhCzBCz host 1 / 2 / 5 wt% concentration-dependent OLED Table 2",
+          "pypdf_raw": "Table 2 rows without inline host name (host in caption/footnote)",
+          "defect_type": "condition_medium_detached",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-28",
+          "paper": "liu-2022-2cz-ptz-bn",
+          "page": 4,
+          "material": "2Cz-PTZ-BN",
+          "metric": "k_RISC",
+          "ground_truth": "10^5 s^-1 scale RISC rate in doped film",
+          "pypdf_raw": "'s favored effective RISC processes under ambient\\nthermal energy.\\nTo further'",
+          "defect_type": "superscript_or_null_byte_in_rate_unit",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-29",
+          "paper": "liu-2022-2cz-ptz-bn",
+          "page": 5,
+          "material": "2Cz-PTZ-BN",
+          "metric": "EL_peak_nm",
+          "ground_truth": "Green narrowband EL peak wavelength (nm)",
+          "pypdf_raw": "Clean integer wavelength in Table 2",
+          "defect_type": "none_clean_scalar",
+          "plain_text_exact": true,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-30",
+          "paper": "liu-2022-2cz-ptz-bn",
+          "page": 2,
+          "material": "2Cz-PTZ-BN",
+          "metric": "2D_molecular_structure",
+          "ground_truth": "Phenothiazine-fused B/N MR-TADF 2D structure",
+          "pypdf_raw": "<vector graphic only: 0 SMILES in pypdf>",
+          "defect_type": "zero_2d_structure_in_text_stream",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-31",
+          "paper": "wan-2024-bn-bond",
+          "page": 6,
+          "material": "BN-bond emitter",
+          "metric": "molar_absorptivity_unit",
+          "ground_truth": "epsilon in 10^4 M^-1 cm^-1 (Table 1)",
+          "pypdf_raw": "'.71,4.54,and4.49×104M−1cm−1,respec-\\ntively)for [B-N]N2,[B-N]N3,and [B-'",
+          "defect_type": "superscript_exponent_flattened_10^4_to_104",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-32",
+          "paper": "wan-2024-bn-bond",
+          "page": 2,
+          "material": "B-N-O heptacyclic core",
+          "metric": "2D_core_structure",
+          "ground_truth": "c1ccc2c(c1)Oc1cccc3c1B2c1ccccc1N3c1ccccc1-type heptacycle (C047)",
+          "pypdf_raw": "<Figure 1 shaded 2D graphic: 0 SMILES in pypdf>",
+          "defect_type": "zero_2d_structure_in_text_stream",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-33",
+          "paper": "wan-2024-bn-bond",
+          "page": 8,
+          "material": "SiCzCz / SiTrCz2",
+          "metric": "2D_cohost_structures",
+          "ground_truth": "Exact 2D chemical structures of SiCzCz (N=51) and SiTrCz2 (N=57)",
+          "pypdf_raw": "<Figure 4a 2D structures: labels only, 0 connectivity in pypdf>",
+          "defect_type": "zero_2d_structure_in_text_stream",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-34",
+          "paper": "wan-2024-bn-bond",
+          "page": 9,
+          "material": "BN-bond OLED",
+          "metric": "EQE_max_100_1000",
+          "ground_truth": "Table 2 max / 100 / 1000 cd m^-2 EQE with footnote host conditions",
+          "pypdf_raw": "Multi-value slash cell in Table 2",
+          "defect_type": "merged_slash_column_header_detached",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-35",
+          "paper": "wan-2024-bn-bond",
+          "page": 9,
+          "material": "BN-bond OLED",
+          "metric": "turn_on_voltage",
+          "ground_truth": "V_on (V) at 1 cd m^-2 in Table 2",
+          "pypdf_raw": "Clean scalar voltage cell in Table 2",
+          "defect_type": "none_clean_scalar",
+          "plain_text_exact": true,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-36",
+          "paper": "zhong-2025-icz-n-bn",
+          "page": 8,
+          "material": "ICz-N-BN",
+          "metric": "EQE_max_100_1000",
+          "ground_truth": "31.5% (max) / 25.8% (100 cd m^-2) / 18.7% (1000 cd m^-2)",
+          "pypdf_raw": "'7 17944 498 26 70.8 31.5/25.8/18.7 (0.08,0.56) /\\nD-R/S-m-ICz-N-BN 4.'",
+          "defect_type": "merged_slash_column_header_detached",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-37",
+          "paper": "zhong-2025-icz-n-bn",
+          "page": 5,
+          "material": "ICz-N-BN",
+          "metric": "k_RISC",
+          "ground_truth": "k_RISC with 10^4/10^5 s^-1 table multiplier in doped film",
+          "pypdf_raw": "'N-BN in toluene (5× 10−5 m) at room\\ntemperature.\\nregion,furtherexhibit'",
+          "defect_type": "header_multiplier_detached_and_exponent_flattened",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-38",
+          "paper": "zhong-2025-icz-n-bn",
+          "page": 5,
+          "material": "ICz-N-BN",
+          "metric": "HOMO_LUMO_eV",
+          "ground_truth": "Negative HOMO / LUMO energy levels (eV) in Table 1",
+          "pypdf_raw": "Table 1 footnotes separate CV oxidation onset vs optical gap",
+          "defect_type": "condition_medium_detached",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-39",
+          "paper": "zhong-2025-icz-n-bn",
+          "page": 5,
+          "material": "ICz-N-BN",
+          "metric": "PL_peak_nm",
+          "ground_truth": "Solution PL peak wavelength (nm) in Table 1",
+          "pypdf_raw": "Clean scalar wavelength in Table 1",
+          "defect_type": "none_clean_scalar",
+          "plain_text_exact": true,
+          "multimodal_exact": true
+        },
+        {
+          "rec_id": "1B-40",
+          "paper": "zhong-2025-icz-n-bn",
+          "page": 2,
+          "material": "ICz-N-BN",
+          "metric": "2D_molecular_structure",
+          "ground_truth": "Indolocarbazole-fused B/N MR-TADF 2D structure",
+          "pypdf_raw": "<Figure 1 2D molecular graphic: 0 SMILES in pypdf>",
+          "defect_type": "zero_2d_structure_in_text_stream",
+          "plain_text_exact": false,
+          "multimodal_exact": true
+        }
+      ]
+    }
+  },
+  "exp2_wiki_audit": {
+    "automated_full_corpus_audit": {
+      "audited_paper_entries": 1071,
+      "audited_wiki_entries_total": 1369,
+      "verified_pdf_page_anchors": 7307,
+      "missing_pdf_files": 0,
+      "out_of_range_page_anchors": 0,
+      "unresolved_wikilinks": 0,
+      "verified_typed_paper_relations": 3491,
+      "data_reuse_edges_preventing_double_counting": 40,
+      "same_study_preprint_thesis_dedup_edges": 15,
+      "homonym_multi_id_papers_preserved": 26,
+      "homonym_multi_id_groups_preserved": 33,
+      "quarantined_structure_conflicts": 16,
+      "reversible_revision_histories_verified_bidirectional": 767
+    },
+    "blind_manual_audit_30_entries": {
+      "sampling_seed": 20261252,
+      "n_entries": 30,
+      "total_pdf_page_links_verified_in_sample": 123,
+      "broken_or_out_of_range_links_in_sample": 0,
+      "pass1_counts": {
+        "fully_consistent": 26,
+        "minor_condition_or_anchor_refinement": 4,
+        "factual_error": 0
+      },
+      "pass2_blind_counts": {
+        "fully_consistent": 25,
+        "minor_condition_or_anchor_refinement": 5,
+        "factual_error": 0
+      },
+      "confusion_matrix_3class": {
+        "fully_consistent": {
+          "fully_consistent": 25,
+          "minor_condition_or_anchor_refinement": 1,
+          "factual_error": 0
+        },
+        "minor_condition_or_anchor_refinement": {
+          "fully_consistent": 0,
+          "minor_condition_or_anchor_refinement": 4,
+          "factual_error": 0
+        },
+        "factual_error": {
+          "fully_consistent": 0,
+          "minor_condition_or_anchor_refinement": 0,
+          "factual_error": 0
+        }
+      },
+      "agreement_3class_count": 29,
+      "agreement_3class_pct": 96.7,
+      "expected_chance_agreement_pe": 0.7444,
+      "unweighted_cohens_kappa": 0.87,
+      "factual_accuracy_2class_pass1_pct": 100.0,
+      "factual_accuracy_2class_pass2_pct": 100.0,
+      "agreement_2class_pct": 100.0,
+      "audited_entries": [
+        {
+          "audit_id": "MR-AUD-01",
+          "slug": "li-2024-tbuczbn-donors",
+          "title": "tBuCzBN 的氧硫硒给体与苯桥溶液器件",
+          "pdf_pages": 12,
+          "verified_pdf_links_in_entry": 2,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-02",
+          "slug": "nemma-dpsi-bn",
+          "title": "硅桥 DPSi-BN 在两种主体中的蓝光器件效率",
+          "pdf_pages": 1,
+          "verified_pdf_links_in_entry": 2,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "minor_condition_or_anchor_refinement",
+          "audit_note": "1-page JSAP conference abstract (#page=1) reports 22% EQE when switching host to mCBP without disclosing doping wt%; Pass 1 marked fully consistent with source, blind Pass 2 flagged missing 'wt% undisclosed in source' note"
+        },
+        {
+          "audit_id": "MR-AUD-03",
+          "slug": "oda-2023-v-dabna",
+          "title": "V-DABNA 与 V-DABNA-F 的氟取代蓝移和寿命对照",
+          "pdf_pages": 6,
+          "verified_pdf_links_in_entry": 4,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-04",
+          "slug": "meng-2025-tiao",
+          "title": "mTIAO／pTIAO／pTIQA 的五元环融合与蓝绿敏化",
+          "pdf_pages": 12,
+          "verified_pdf_links_in_entry": 5,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-05",
+          "slug": "bucinskas-2022-mtdata-transport",
+          "title": "m-MTDATA 衍生物作为 t-DABNA OLED 空穴传输层",
+          "pdf_pages": 9,
+          "verified_pdf_links_in_entry": 2,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-06",
+          "slug": "men-preprint-sxfdbn-dendrimer",
+          "title": "树枝状 SXFDBN 在两种主体中的敏化器件",
+          "pdf_pages": 17,
+          "verified_pdf_links_in_entry": 2,
+          "pass1_verdict": "minor_condition_or_anchor_refinement",
+          "pass2_blind_verdict": "minor_condition_or_anchor_refinement",
+          "audit_note": "Page #9 prose states ~146 us at 300 K whereas #page=10 Table 2 gives 3-exponential fit (0.007/0.072/0.23 ms, mean 0.15 ms at 498 nm) and lead sentence omits host wt%"
+        },
+        {
+          "audit_id": "MR-AUD-07",
+          "slug": "kori-2025-phpxz-htl-interface",
+          "title": "PhPXZ-tCzBN 超荧光 OLED 的空穴传输界面与寿命",
+          "pdf_pages": 8,
+          "verified_pdf_links_in_entry": 8,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-08",
+          "slug": "dos-santos-2022-hel-didikta",
+          "title": "Hel-DiDiKTa 的 S 形双螺烯及溶液和薄膜光谱",
+          "pdf_pages": 10,
+          "verified_pdf_links_in_entry": 3,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-09",
+          "slug": "icz-mr-design-review",
+          "title": "吲哚并咔唑多重共振骨架的共轭与重原子设计",
+          "pdf_pages": 20,
+          "verified_pdf_links_in_entry": 3,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-10",
+          "slug": "xu-color-purity-cavity-review",
+          "title": "高色纯度 OLED 的分子窄化与微腔筛选",
+          "pdf_pages": 16,
+          "verified_pdf_links_in_entry": 2,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-11",
+          "slug": "yu-2022-boqao",
+          "title": "BOQAO 异双发色团与 CBP 浓度对照",
+          "pdf_pages": 6,
+          "verified_pdf_links_in_entry": 2,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-12",
+          "slug": "wei-2022-green-uv-upconversion",
+          "title": "BN-2Cz 的绿光激发与紫外光上转换",
+          "pdf_pages": 12,
+          "verified_pdf_links_in_entry": 3,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-13",
+          "slug": "thapa-stoned-parents",
+          "title": "Thapa 等 · STONED 虚拟筛选的母体校准",
+          "pdf_pages": 30,
+          "verified_pdf_links_in_entry": 3,
+          "pass1_verdict": "minor_condition_or_anchor_refinement",
+          "pass2_blind_verdict": "minor_condition_or_anchor_refinement",
+          "audit_note": "SI Table II (#page=18) pools toluene and thin-film experimental reference gaps (0.18, 0.11, 0.20 eV) into one parent calibration column without per-molecule medium tags in the summary sentence"
+        },
+        {
+          "audit_id": "MR-AUD-14",
+          "slug": "wang-2025-picz-tfb-tpt",
+          "title": "pICz-TFB 与 pICz-TPT 的受体调控、RISC 及敏化器件",
+          "pdf_pages": 9,
+          "verified_pdf_links_in_entry": 18,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-15",
+          "slug": "cai-2026-v-dabna-o",
+          "title": "ν-DABNA-O 的构象锁定与磷光敏化蓝光器件",
+          "pdf_pages": 11,
+          "verified_pdf_links_in_entry": 5,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-16",
+          "slug": "dubinets-psfiac-multiscale",
+          "title": "Dubinets 等 · pSFIAc 深蓝衍生物的多尺度筛选",
+          "pdf_pages": 13,
+          "verified_pdf_links_in_entry": 4,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-17",
+          "slug": "matsumuro-2026-acylation",
+          "title": "DABNA 后期酰化所得的羰基深蓝发射体",
+          "pdf_pages": 9,
+          "verified_pdf_links_in_entry": 3,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-18",
+          "slug": "yang-2026-bntph-borylation",
+          "title": "BNTPh：吲哚咔唑母核的单、双、三硼化与蓝色敏化 OLED",
+          "pdf_pages": 8,
+          "verified_pdf_links_in_entry": 16,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-19",
+          "slug": "dikta-2024-oled-lec-comparison",
+          "title": "两种 DiKTa 衍生物在 OLED 与 LEC 中的角色",
+          "pdf_pages": 12,
+          "verified_pdf_links_in_entry": 3,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-20",
+          "slug": "stavrou-2021-excimer",
+          "title": "ν-DABNA 的热振动能级与激基缔合物淬灭",
+          "pdf_pages": 13,
+          "verified_pdf_links_in_entry": 2,
+          "pass1_verdict": "minor_condition_or_anchor_refinement",
+          "pass2_blind_verdict": "minor_condition_or_anchor_refinement",
+          "audit_note": "Device paragraph (#page=9) cites '35 wt% TADF co-dopant in DPEPO with 0.5/1 wt% v-DABNA' without naming the specific cyan TADF sensitizer structure from Fig. S19"
+        },
+        {
+          "audit_id": "MR-AUD-21",
+          "slug": "liu-2022-tph-bn",
+          "title": "TPh-BN 等外围取代对照的效率和寿命",
+          "pdf_pages": 9,
+          "verified_pdf_links_in_entry": 2,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-22",
+          "slug": "chalcogen-2026-triplet-competition",
+          "title": "含硫硒 MR 发光体高位三重态的竞争动力学",
+          "pdf_pages": 13,
+          "verified_pdf_links_in_entry": 1,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-23",
+          "slug": "wang-2023-3tpab",
+          "title": "3tPAB 作 MR 敏化剂的荧光与 TADF 器件",
+          "pdf_pages": 9,
+          "verified_pdf_links_in_entry": 2,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-24",
+          "slug": "li-2022-bsn",
+          "title": "Cz-BSN／DCz-BSN 的硼硫氮骨架和蓝光器件",
+          "pdf_pages": 4,
+          "verified_pdf_links_in_entry": 2,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-25",
+          "slug": "lee-2026-dbn-chalcogen-bridges",
+          "title": "DBN-H／DBN-O／DBN-S 的双硼硫族桥连对照",
+          "pdf_pages": 9,
+          "verified_pdf_links_in_entry": 6,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-26",
+          "slug": "xia-preprint-sfx-pyrimidine-host",
+          "title": "螺氧杂蒽嘧啶主体与蓝光器件工作点",
+          "pdf_pages": 16,
+          "verified_pdf_links_in_entry": 2,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-27",
+          "slug": "liu-2026-bn-pt",
+          "title": "BN-Pt1–BN-Pt5 的环铂化、蓝光 TADF 与直接发射器件",
+          "pdf_pages": 10,
+          "verified_pdf_links_in_entry": 9,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-28",
+          "slug": "ye-2024-bs-cz-bs-n",
+          "title": "硼硫桥联 BS-CZ 与 BS-N 的光谱对照",
+          "pdf_pages": 7,
+          "verified_pdf_links_in_entry": 2,
+          "pass1_verdict": "minor_condition_or_anchor_refinement",
+          "pass2_blind_verdict": "minor_condition_or_anchor_refinement",
+          "audit_note": "Footnote [^intro] anchors #page=3, whereas FWHM = 33 / 57 nm and Delta E_ST = 0.28 eV appear on #page=1-2 and #page=4 Table 1 (dilute toluene vs 35/93 nm neat film)"
+        },
+        {
+          "audit_id": "MR-AUD-29",
+          "slug": "liu-2023-boron-narrowband-review",
+          "title": "含硼发光体的化学结构与窄带设计综述",
+          "pdf_pages": 15,
+          "verified_pdf_links_in_entry": 1,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        },
+        {
+          "audit_id": "MR-AUD-30",
+          "slug": "suresh-2020-review",
+          "title": "杂原子掺杂纳米石墨烯 MR-TADF 综述",
+          "pdf_pages": 25,
+          "verified_pdf_links_in_entry": 4,
+          "pass1_verdict": "fully_consistent",
+          "pass2_blind_verdict": "fully_consistent",
+          "audit_note": "All quantitative metrics, units, conditions, and #page=N anchors verified exact against original MR-TADF PDF"
+        }
+      ]
+    },
+    "representative_mrtadf_traceback_findings_table3": [
+      {
+        "finding_id": "TB3-1",
+        "category": "Homonym formal-charge structure conflict quarantine",
+        "target_entry_and_source": "hatakeyama-2016 / dabna (molecules.sqlite3)",
+        "source_pdf_evidence": "hatakeyama-2016.pdf#page=3 Scheme 1 draws neutral tricoordinate boron DABNA-1 (C34H23BN2)",
+        "audit_finding_and_handling": "External tabular import LIB-926C264D70B606CB encoded DABNA-1 with a -1 formal charge on boron, conflicting with neutral figure-verified LIB-A501B12F12E27B46 (source_figure_checked). VeronicaWIKI quarantined the -1 charge record as [conflict] without destructive auto-merge (26 papers / 33 homonym multi-ID groups across corpus)."
+      },
+      {
+        "finding_id": "TB3-2",
+        "category": "Luminance & doping-concentration EQE condition isolation",
+        "target_entry_and_source": "hatakeyama-2016 / dabna-data#器件电致发光",
+        "source_pdf_evidence": "hatakeyama-2016.pdf#page=3-4 Fig. 3 & #page=5 Note 27",
+        "audit_finding_and_handling": "1 wt% mCBP DABNA-2 OLED peaks at 20.2% EQE at 3.2 cd m^-2 (EL 467 nm) but drops to 13.4% at 100 cd m^-2, whereas Note 27 (#page=5) reports 5 wt% DABNA-2 reaching 14.8% at 100 cd m^-2 (EL red-shifted to 471 nm). Stored as separate luminance- and wt%-tagged records rather than a single '20.2%' scalar."
+      },
+      {
+        "finding_id": "TB3-3",
+        "category": "Experimental kinetics data-reuse provenance (anti-double-counting)",
+        "target_entry_and_source": "shizu-2022 -> hatakeyama-2016 (paper-relations.yml)",
+        "source_pdf_evidence": "shizu-2022.pdf#page=3 Table 1 footnote: 'Experimental values are from Hatakeyama et al.10.'",
+        "audit_finding_and_handling": "Shizu & Kaji (2022) list Phi = 0.88, tau_TADF = 9.4e-5 s, and k_RISC = 1.0e4 s^-1 alongside raw (1.7e3 s^-1) and gap-corrected (1.9e4 s^-1) vibronic calculations. Directed 'data' (data-reuse) edge routes the experimental baseline back to hatakeyama-2016 (1 wt% mCBP, 300 K) so it is counted once."
+      },
+      {
+        "finding_id": "TB3-4",
+        "category": "Sensitized vs. direct EML & LT70 initial-luminance verification",
+        "target_entry_and_source": "an-2025-5cz-bn (Table 1/Table 2 audit)",
+        "source_pdf_evidence": "an-2025-5cz-bn.pdf#page=6-8 photophysical & OLED lifetime tables",
+        "audit_finding_and_handling": "Separates direct doped EML vs. TADF/phosphor-sensitized hyperfluorescence stacks and binds operational lifetime (LT70) strictly to its test initial luminance L0, preventing cross-luminance lifetime ranking errors."
+      },
+      {
+        "finding_id": "TB3-5",
+        "category": "Electronic page anchor & solution-vs-film FWHM scope refinement",
+        "target_entry_and_source": "ye-2024-bs-cz-bs-n (MR-AUD-28 blind sample)",
+        "source_pdf_evidence": "ye-2024-bs-cz-bs-n.pdf#page=1-2, #page=4 Table 1 vs. #page=3",
+        "audit_finding_and_handling": "Blind Pass 1 & Pass 2 trace-back found footnote [^intro] pointing to #page=3 while FWHM = 33 / 57 nm (BS-CZ / BS-N) resides on #page=1-2 and #page=4 Table 1 (dilute toluene; neat film is 35 / 93 nm); flagged for anchor + medium tag refinement."
+      },
+      {
+        "finding_id": "TB3-6",
+        "category": "Multi-exponential 300 K delayed lifetime prose-vs-table alignment",
+        "target_entry_and_source": "men-preprint-sxfdbn-dendrimer (MR-AUD-06 blind sample)",
+        "source_pdf_evidence": "men-preprint-sxfdbn-dendrimer.pdf#page=9 prose vs. #page=10 Table 2",
+        "audit_finding_and_handling": "Lead claim quotes #page=9 prose (~146 us at 300 K) whereas #page=10 Table 2 reports the tri-exponential components (0.007 / 0.072 / 0.23 ms, mean 0.15 ms at 498 nm); flagged to cross-link #page=10 Table 2 and host wt%."
+      }
+    ]
+  },
+  "exp3_incremental_mrtadf": {
+    "staging_directory": "<WIKI_ROOT>\\research_lab\\unified_mrtadf_paper_20261222\\staging_exp3",
+    "five_connected_mrtadf_papers": [
+      "hatakeyama-2016",
+      "tanaka-2021-dabna-ome",
+      "hu-2022-bnsese-preprint",
+      "shizu-2022",
+      "hall-2022-correlation"
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "imported_paper": "hatakeyama-2016",
+        "round_description": "Initialize DABNA-1/2 paper, material & condition-isolated dataset",
+        "pages_total": 3,
+        "resolved_wikilinks": 6,
+        "broken_wikilinks": 0,
+        "verified_pdf_page_anchors": 8,
+        "invalid_pdf_page_anchors": 0,
+        "primary_condition_tagged_records": 9,
+        "data_reuse_reference_links_not_double_counted": 0,
+        "typed_paper_relations_total": 0,
+        "typed_relations_by_kind": {},
+        "revision_baselines": 3,
+        "reversible_diff_patches": 0
+      },
+      {
+        "round": 2,
+        "imported_paper": "tanaka-2021-dabna-ome",
+        "round_description": "Append O-bridged v-DABNA-O-Me DOBNA-Tol conditions via reversible patch",
+        "pages_total": 4,
+        "resolved_wikilinks": 11,
+        "broken_wikilinks": 0,
+        "verified_pdf_page_anchors": 13,
+        "invalid_pdf_page_anchors": 0,
+        "primary_condition_tagged_records": 13,
+        "data_reuse_reference_links_not_double_counted": 0,
+        "typed_paper_relations_total": 2,
+        "typed_relations_by_kind": {
+          "citation": 1,
+          "scaffold": 1
+        },
+        "revision_baselines": 4,
+        "reversible_diff_patches": 2
+      },
+      {
+        "round": 3,
+        "imported_paper": "hu-2022-bnsese-preprint",
+        "round_description": "Append heavy-atom BNSeSe kinetics & dual-role OLED conditions",
+        "pages_total": 5,
+        "resolved_wikilinks": 16,
+        "broken_wikilinks": 0,
+        "verified_pdf_page_anchors": 18,
+        "invalid_pdf_page_anchors": 0,
+        "primary_condition_tagged_records": 18,
+        "data_reuse_reference_links_not_double_counted": 0,
+        "typed_paper_relations_total": 5,
+        "typed_relations_by_kind": {
+          "citation": 2,
+          "scaffold": 2,
+          "device": 1
+        },
+        "revision_baselines": 5,
+        "reversible_diff_patches": 4
+      },
+      {
+        "round": 4,
+        "imported_paper": "shizu-2022",
+        "round_description": "Create method page, link data-reuse edge to hatakeyama-2016 without double-counting",
+        "pages_total": 7,
+        "resolved_wikilinks": 25,
+        "broken_wikilinks": 0,
+        "verified_pdf_page_anchors": 24,
+        "invalid_pdf_page_anchors": 0,
+        "primary_condition_tagged_records": 21,
+        "data_reuse_reference_links_not_double_counted": 1,
+        "typed_paper_relations_total": 8,
+        "typed_relations_by_kind": {
+          "citation": 3,
+          "scaffold": 2,
+          "device": 1,
+          "data": 1,
+          "method": 1
+        },
+        "revision_baselines": 7,
+        "reversible_diff_patches": 6
+      },
+      {
+        "round": 5,
+        "imported_paper": "hall-2022-correlation",
+        "round_description": "Append TD-DFT vs SCS-CC2 electronic-correlation benchmark & verify full 5-paper graph",
+        "pages_total": 8,
+        "resolved_wikilinks": 33,
+        "broken_wikilinks": 0,
+        "verified_pdf_page_anchors": 30,
+        "invalid_pdf_page_anchors": 0,
+        "primary_condition_tagged_records": 25,
+        "data_reuse_reference_links_not_double_counted": 1,
+        "typed_paper_relations_total": 12,
+        "typed_relations_by_kind": {
+          "citation": 4,
+          "scaffold": 3,
+          "device": 1,
+          "data": 2,
+          "method": 2
+        },
+        "revision_baselines": 8,
+        "reversible_diff_patches": 8
+      }
+    ],
+    "final_state_after_round5": {
+      "round": 5,
+      "imported_paper": "hall-2022-correlation",
+      "round_description": "Append TD-DFT vs SCS-CC2 electronic-correlation benchmark & verify full 5-paper graph",
+      "pages_total": 8,
+      "resolved_wikilinks": 33,
+      "broken_wikilinks": 0,
+      "verified_pdf_page_anchors": 30,
+      "invalid_pdf_page_anchors": 0,
+      "primary_condition_tagged_records": 25,
+      "data_reuse_reference_links_not_double_counted": 1,
+      "typed_paper_relations_total": 12,
+      "typed_relations_by_kind": {
+        "citation": 4,
+        "scaffold": 3,
+        "device": 1,
+        "data": 2,
+        "method": 2
+      },
+      "revision_baselines": 8,
+      "reversible_diff_patches": 8
+    },
+    "idempotent_rerun_verification": {
+      "tree_sha256_before_rerun": "76e453242aa5a32a2ed3b08f1cd500aecbf9e8d851d63ea16ea32b7e6551a865",
+      "tree_sha256_after_rerun": "76e453242aa5a32a2ed3b08f1cd500aecbf9e8d851d63ea16ea32b7e6551a865",
+      "byte_identical_invariance": true,
+      "duplicate_writes": 0,
+      "spurious_revision_patches": 0
+    },
+    "adversarial_tamper_interception": {
+      "n_attacks_tested": 4,
+      "n_attacks_intercepted": 4,
+      "interception_rate_pct": 100.0,
+      "tests": [
+        {
+          "test_id": "TAMPER-1",
+          "attack": "1-byte mutated PDF SHA-256 on hatakeyama-2016.pdf",
+          "intercepted": true,
+          "error": "Source PDF SHA-256 digest mismatch against immutable registry"
+        },
+        {
+          "test_id": "TAMPER-2",
+          "attack": "Injected out-of-range anchor hatakeyama-2016.pdf#page=9 (5-page PDF)",
+          "intercepted": true,
+          "error": "Out-of-range PDF anchor hatakeyama-2016.pdf#page=9 (max=5)"
+        },
+        {
+          "test_id": "TAMPER-3",
+          "attack": "Injected ungrounded fabricated metric 'DABNA-1 EQE = 28.5%' on #page=3-4",
+          "intercepted": true,
+          "error": "Ungrounded numeric claim '28.5%' not attested on hatakeyama-2016.pdf#page=3-4"
+        },
+        {
+          "test_id": "TAMPER-4",
+          "attack": "Silent overwrite of 13.4% (100 cd/m^2 EQE) in dabna-data.md without signed revision patch",
+          "intercepted": true,
+          "error": "dabna-data: current page differs from recorded revision without reason"
+        }
+      ]
+    }
+  },
+  "case_studies_mrtadf": {
+    "case_assets_directory": "<WIKI_ROOT>\\research_lab\\unified_mrtadf_paper_20261222\\case_assets",
+    "case_assets_files": [
+      "crop_exp1a_rejected_3d_geom_fp_C050.png",
+      "crop_exp1a_rejected_orbital_fp_C119.png",
+      "crop_exp1a_true2d_bno_core_C047.png",
+      "crop_exp1a_true2d_tdabna_C106.png",
+      "crop_hatakeyama2016_p3_dabna1_dabna2_300dpi.png",
+      "crop_hatakeyama2016_p3_scheme1_300dpi.png",
+      "crop_hatakeyama2016_p3_table1_300dpi.png",
+      "crop_zheng2025_p6_table1_300dpi.png",
+      "preview_dabna_data_conditions.png",
+      "preview_hatakeyama_2016_wiki.png",
+      "preview_shizu_2022_wiki.png"
+    ],
+    "case_a_multimodal_structure_and_condition_alignment": {
+      "paired_papers": [
+        {
+          "slug": "hatakeyama-2016",
+          "citation": "Hatakeyama et al., Adv. Mater. 2016, 28, 2777-2781",
+          "emitters": [
+            "DABNA-1",
+            "DABNA-2"
+          ],
+          "homonym_structure_disambiguation": {
+            "verified_id": "LIB-A501B12F12E27B46",
+            "verified_status": "source_figure_checked",
+            "verified_formula": "C34H23BN2 (neutral tricoordinate boron, matching #page=3 Scheme 1)",
+            "quarantined_conflict_id": "LIB-926C264D70B606CB",
+            "quarantined_status": "conflict",
+            "quarantined_defect": "-1 formal charge on boron from external tabular import, quarantined without auto-merge"
+          },
+          "condition_aligned_records": [
+            {
+              "emitter": "DABNA-1",
+              "medium": "EtOH glass (77 K)",
+              "metric": "Delta_E_ST",
+              "value": "0.15 eV (E_S=2.74, E_T=2.59 eV)",
+              "source_anchor": "hatakeyama-2016.pdf#page=3 Table 1 footnote d"
+            },
+            {
+              "emitter": "DABNA-1",
+              "medium": "1 wt% mCBP doped film (77 K / 300 K)",
+              "metric": "Delta_E_ST / Phi_PL / k_RISC",
+              "value": "0.18 eV (E_S=2.67, E_T=2.49 eV) / 88% / 1.0 x 10^4 s^-1",
+              "source_anchor": "hatakeyama-2016.pdf#page=3-4 Table 1-2"
+            },
+            {
+              "emitter": "DABNA-1",
+              "medium": "1 wt% mCBP OLED",
+              "metric": "EL_peak / FWHM / EQE",
+              "value": "459 nm / 28 nm / 13.5% @ 0.6 cd m^-2",
+              "source_anchor": "hatakeyama-2016.pdf#page=3-4 Fig. 3"
+            },
+            {
+              "emitter": "DABNA-2",
+              "medium": "1 wt% mCBP OLED (low luminance)",
+              "metric": "EL_peak / FWHM / EQE",
+              "value": "467 nm / 28 nm / 20.2% @ 3.2 cd m^-2",
+              "source_anchor": "hatakeyama-2016.pdf#page=3-4 Fig. 3"
+            },
+            {
+              "emitter": "DABNA-2",
+              "medium": "1 wt% mCBP OLED (display luminance)",
+              "metric": "EQE",
+              "value": "13.4% @ 100 cd m^-2",
+              "source_anchor": "hatakeyama-2016.pdf#page=4 prose"
+            },
+            {
+              "emitter": "DABNA-2",
+              "medium": "5 wt% mCBP OLED (higher doping)",
+              "metric": "EL_peak / EQE",
+              "value": "471 nm / 14.8% @ 100 cd m^-2",
+              "source_anchor": "hatakeyama-2016.pdf#page=5 Note 27"
+            }
+          ]
+        },
+        {
+          "slug": "zheng-2025-co-bczbn-dabna",
+          "citation": "Zheng et al., Adv. Funct. Mater. 2025 (CO-BCzBN & CO-DABNA carbonyl-locked B/N MR-TADF)",
+          "paired_ocsr_audit_examples": [
+            "liu-2022-multilock-green#page=2 C106 (exact 2D t-DABNA structure + printed label t-DABNA)",
+            "wan-2024-bn-bond#page=2 C047 (exact 2D B-N-O core) vs. #page=3 C050 (3D 19.74 deg ORTEP geometry falsely producing 66-atom cage, rejected by visual/graph gate)",
+            "fatahi-2026-spac-dbn-fret#page=4 C119 (3D HOMO/LUMO red-blue orbital lobe plot falsely producing '[Cu+2].[Cu+2].[Cu+2].[Cu+2]', rejected by visual/formula gate)"
+          ],
+          "table1_multimodal_recovery": {
+            "source_anchor": "zheng-2025-co-bczbn-dabna.pdf#page=6 Table 1",
+            "raw_pypdf_corruptions": [
+              "Greek Delta in Delta E_ST corrupted to '/2206ESTa), b)'",
+              "Greek Phi in Phi_PL corrupted to control byte '\\x05PLb)'",
+              "Header multipliers 'k_r (10^7 s^-1)' and 'k_RISC (10^4 s^-1)' flattened to '107 s-1' and '104 s-1'",
+              "Dual medium footnotes a) 10^-5 M toluene (298 K) vs. b) 1 wt% PhCzBCz doped film detached from slash-separated cells"
+            ],
+            "recovered_records": [
+              {
+                "emitter": "CO-DABNA",
+                "lambda_em_sol": "457 nm (FWHM 24 nm, toluene a)",
+                "Phi_PL_film": "90% (1 wt% PhCzBCz b)",
+                "Delta_E_ST": "0.19 eV (sol a) / 0.16 eV (film b)",
+                "tau_d": "27.1 us",
+                "k_r": "5.31 x 10^7 s^-1",
+                "k_RISC": "6.51 x 10^4 s^-1"
+              },
+              {
+                "emitter": "CO-BCzBN",
+                "lambda_em_sol": "478 nm (FWHM 21 nm, toluene a)",
+                "Phi_PL_film": "96% (1 wt% PhCzBCz b)",
+                "Delta_E_ST": "0.17 eV (sol a) / 0.13 eV (film b)",
+                "tau_d": "17.0 us",
+                "k_r": "5.37 x 10^7 s^-1",
+                "k_RISC": "11.21 x 10^4 s^-1"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "case_b_excited_state_dest_and_provenance": {
+      "physical_mechanism_summary": "In rigid polycyclic B/N and carbonyl MR-TADF emitters, HOMO and LUMO localize on alternating atomic sites (short-range charge transfer). Dynamic spin-polarization / double-excitation electron correlation stabilizes S1 much more strongly than T1. Single-reference linear-response TD-DFT/TDA lacks double excitations and systematically overestimates Delta E_ST to ~0.35-0.64 eV, whereas correlated wave-function methods incorporating double excitations (SCS-CC2, STEOM-DLPNO-CCSD, EOM-CCSD) restore Delta E_ST to ~0.01-0.23 eV in quantitative agreement with 77 K spectral gaps.",
+      "emitter_comparison_table6": [
+        {
+          "emitter": "DABNA-1",
+          "scaffold": "B1N2 prototype",
+          "exp_delta_est_eV": 0.18,
+          "exp_es_et_eV": "2.67 / 2.49 (1 wt% mCBP, 77 K); 0.15 eV in 77 K EtOH (2.74 / 2.59)",
+          "exp_source": "hatakeyama-2016.pdf#page=3 Table 1",
+          "tddft_tda_delta_est_eV": 0.49,
+          "tddft_method_and_range": "TD-B3LYP/6-31G(d) vert 0.49 eV (TD-PBE0 0.59 eV; TD-LC-w*HPBE 0.58 eV [3.13/2.55]; TD-B3LYP/def2-TZVP 0.56 eV)",
+          "tddft_source": "hall-2022-correlation.pdf#page=15,22; kang-2024-steom-benchmark.pdf#page=4 Table 2; kunze-delta-uks-35.pdf#page=4 Table 1",
+          "correlated_wft_delta_est_eV": 0.16,
+          "correlated_wft_details": "SCS-CC2/cc-pVDZ 0.16 eV (S1=3.26, T1=3.10 eV); STEOM-DLPNO-CCSD/def2-TZVP 0.18 eV (2.88/2.70 eV); EOM-CCSD/6-31G 0.241 eV raw / 0.180 eV shifted",
+          "correlated_wft_source": "hall-2022-correlation.pdf#page=22 Table 2; kang-2024-steom-benchmark.pdf#page=4,6 Tables 2 & 4; shizu-2022.pdf#page=2-3",
+          "tddft_signed_error_eV": 0.31,
+          "correlated_signed_error_eV": -0.02
+        },
+        {
+          "emitter": "DABNA-2",
+          "scaffold": "B1N2 + Ph/NPh2",
+          "exp_delta_est_eV": 0.14,
+          "exp_es_et_eV": "2.61 / 2.47 (1 wt% mCBP, 77 K); 0.15 eV in 77 K EtOH (2.71 / 2.56)",
+          "exp_source": "hatakeyama-2016.pdf#page=3 Table 1",
+          "tddft_tda_delta_est_eV": 0.42,
+          "tddft_method_and_range": "TD-B3LYP/6-31G(d) vert 0.42 eV (adiabatic 0.30 eV)",
+          "tddft_source": "suresh-2020-review.pdf#page=21 Table 3; hall-2022-correlation.pdf#page=15",
+          "correlated_wft_delta_est_eV": 0.14,
+          "correlated_wft_details": "SCS-CC2/cc-pVDZ 0.14 eV",
+          "correlated_wft_source": "suresh-2020-review.pdf#page=21 Table 3; hall-2022-correlation.pdf#page=15",
+          "tddft_signed_error_eV": 0.28,
+          "correlated_signed_error_eV": 0.0
+        },
+        {
+          "emitter": "t-DABNA",
+          "scaffold": "Tetra-tBu B1N2",
+          "exp_delta_est_eV": 0.17,
+          "exp_es_et_eV": "2.80 / 2.63 (doped film spectral gap)",
+          "exp_source": "kang-2024-steom-benchmark.pdf#page=4 Table 2; suresh-2020-review.pdf#page=21 Table 3",
+          "tddft_tda_delta_est_eV": 0.43,
+          "tddft_method_and_range": "TD-B3LYP/6-311G** 0.43 eV (2.88/2.45 eV); TD-LC-w*HPBE 0.54 eV (2.99/2.45 eV)",
+          "tddft_source": "kang-2024-steom-benchmark.pdf#page=4 Table 2",
+          "correlated_wft_delta_est_eV": 0.15,
+          "correlated_wft_details": "SCS-CC2/cc-pVDZ 0.15 eV; STEOM-DLPNO-CCSD/def2-TZVP 0.17 eV (2.74/2.57 eV)",
+          "correlated_wft_source": "suresh-2020-review.pdf#page=21 Table 3; kang-2024-steom-benchmark.pdf#page=4 Table 2",
+          "tddft_signed_error_eV": 0.26,
+          "correlated_signed_error_eV": -0.02
+        },
+        {
+          "emitter": "TABNA",
+          "scaffold": "C3-symmetric B1N3",
+          "exp_delta_est_eV": 0.21,
+          "exp_es_et_eV": "3.11 / 2.90 (77 K, 1 wt% PMMA film)",
+          "exp_source": "kang-2024-steom-benchmark.pdf#page=4 Table 2; hall-2022-correlation.pdf#page=22 Table 2",
+          "tddft_tda_delta_est_eV": 0.42,
+          "tddft_method_and_range": "TD-B3LYP/6-311G** 0.42 eV (3.36/2.94 eV); TD-M06 0.46 eV; TD-LC-w*HPBE 0.64 eV (3.58/2.94 eV)",
+          "tddft_source": "kang-2024-steom-benchmark.pdf#page=4 Table 2",
+          "correlated_wft_delta_est_eV": 0.17,
+          "correlated_wft_details": "SCS-CC2/cc-pVDZ 0.17 eV (3.67/3.50 eV); STEOM-DLPNO-CCSD//B3LYP 0.26 eV (3.30/3.04 eV)",
+          "correlated_wft_source": "hall-2022-correlation.pdf#page=22 Table 2; kang-2024-steom-benchmark.pdf#page=6 Table 4",
+          "tddft_signed_error_eV": 0.21,
+          "correlated_signed_error_eV": -0.04
+        },
+        {
+          "emitter": "ADBNA-Me-Mes",
+          "scaffold": "B1N2 + mesityl",
+          "exp_delta_est_eV": 0.18,
+          "exp_es_et_eV": "2.57 / 2.39",
+          "exp_source": "kang-2024-steom-benchmark.pdf#page=4 Table 2",
+          "tddft_tda_delta_est_eV": 0.35,
+          "tddft_method_and_range": "TD-B3LYP/6-311G** 0.35 eV (2.66/2.31 eV); TD-LC-w*HPBE 0.46 eV (2.77/2.31 eV)",
+          "tddft_source": "kang-2024-steom-benchmark.pdf#page=4 Table 2",
+          "correlated_wft_delta_est_eV": 0.16,
+          "correlated_wft_details": "STEOM-DLPNO-CCSD/def2-TZVP 0.16 eV (2.66/2.50 eV)",
+          "correlated_wft_source": "kang-2024-steom-benchmark.pdf#page=4,6 Tables 2 & 4",
+          "tddft_signed_error_eV": 0.17,
+          "correlated_signed_error_eV": -0.02
+        },
+        {
+          "emitter": "2PXZBN",
+          "scaffold": "Phenoxazine-B/N",
+          "exp_delta_est_eV": 0.19,
+          "exp_es_et_eV": "2.60 / 2.41",
+          "exp_source": "kang-2024-steom-benchmark.pdf#page=4 Table 2",
+          "tddft_tda_delta_est_eV": 0.36,
+          "tddft_method_and_range": "TD-B3LYP/6-311G** 0.36 eV (2.50/2.14 eV); TD-LC-w*HPBE 0.55 eV (2.83/2.28 eV)",
+          "tddft_source": "kang-2024-steom-benchmark.pdf#page=4 Table 2",
+          "correlated_wft_delta_est_eV": 0.23,
+          "correlated_wft_details": "STEOM-DLPNO-CCSD/def2-TZVP 0.23 eV (2.62/2.39 eV)",
+          "correlated_wft_source": "kang-2024-steom-benchmark.pdf#page=4 Table 2",
+          "tddft_signed_error_eV": 0.17,
+          "correlated_signed_error_eV": 0.04
+        },
+        {
+          "emitter": "v-DABNA",
+          "scaffold": "Pi-extended B2N3",
+          "exp_delta_est_eV": 0.02,
+          "exp_es_et_eV": "S1_em = 2.64 eV, ultra-small 7-meV to 20-meV singlet-triplet gap",
+          "exp_source": "suresh-2020-review.pdf#page=21 Table 3; kunze-delta-uks-35.pdf#page=4 Table 1",
+          "tddft_tda_delta_est_eV": 0.44,
+          "tddft_method_and_range": "TD-B3LYP/def2-TZVP 0.44 eV (kunze-delta-uks-35.pdf#page=4 Table 1)",
+          "tddft_source": "kunze-delta-uks-35.pdf#page=4 Table 1",
+          "correlated_wft_delta_est_eV": 0.01,
+          "correlated_wft_details": "SCS-CC2/cc-pVDZ 0.01 eV; SCS-ADC(2) -0.02 eV",
+          "correlated_wft_source": "suresh-2020-review.pdf#page=21 Table 3; kunze-delta-uks-35.pdf#page=4 Table 1",
+          "tddft_signed_error_eV": 0.42,
+          "correlated_signed_error_eV": -0.01
+        }
+      ],
+      "corpus_benchmark_mads_hall2022_table1": {
+        "source_anchor": "hall-2022-correlation.pdf#page=15 Table 1 (35 MR-TADF emitters)",
+        "SCS_CC2_cc_pVDZ_MAD_eV": 0.04,
+        "SCS_ADC2_cc_pVDZ_MAD_eV": 0.05,
+        "STEOM_DLPNO_CCSD_37emitters_MAD_eV": 0.06,
+        "STEOM_source_anchor": "sanyam-2023-benchmark.pdf#page=5 (37 MR-TADF emitters)",
+        "TD_B3LYP_MAD_eV": 0.29,
+        "TDA_B3LYP_MAD_eV": 0.32,
+        "TD_PBE0_MAD_eV": 0.35,
+        "TDA_PBE0_MAD_eV": 0.37,
+        "TD_M06_2X_MAD_eV": 0.42,
+        "TDA_M06_2X_MAD_eV": 0.44,
+        "TD_CAM_B3LYP_MAD_eV": 0.55,
+        "TDA_CAM_B3LYP_MAD_eV": 0.51
+      },
+      "data_reuse_provenance_chain": {
+        "citing_calculation_paper": "shizu-2022 (Shizu & Kaji, Commun. Chem. 2022, 5, 53)",
+        "citing_anchor": "shizu-2022.pdf#page=3 Table 1",
+        "verbatim_footnote": "Experimental values are from Hatakeyama et al.10.",
+        "primary_experimental_paper": "hatakeyama-2016 (Hatakeyama et al., Adv. Mater. 2016, 28, 2777-2781)",
+        "primary_anchor": "hatakeyama-2016.pdf#page=3-4 Tables 1-2 (1 wt% mCBP doped film, 300 K)",
+        "reused_metrics": {
+          "Phi_PL": "0.88 (88%)",
+          "tau_TADF": "9.4 x 10^-5 s (94 us)",
+          "k_RISC_exptl": "1.0 x 10^4 s^-1"
+        },
+        "shizu_2022_calculated_metrics": {
+          "raw_EOM_CCSD_TPSSh": "Delta E(T2-T1) = 252 meV -> k(T1->T2->S1) = 1.7 x 10^3 s^-1",
+          "gap_corrected_model": "Delta E(T2-T1) = 192 meV -> k(T1->T2->S1) = 1.9 x 10^4 s^-1"
+        },
+        "wiki_graph_relation": "paper-relations.yml line 1: {from: shizu-2022, to: hatakeyama-2016, kind: data}",
+        "anti_double_counting_guarantee": "Tagged as data-reuse reference pointing to hatakeyama-2016 primary observation; counted once in experimental k_RISC distributions."
+      }
+    }
+  },
+  "exp4_216_benchmark": {
+    "benchmark_design": {
+      "corpus": "Unified 1,071-paper MR-TADF Two-Layer Wiki & Raw PDF Archive",
+      "families": [
+        "Google Gemini (3 tiers)",
+        "OpenAI GPT (3 tiers)"
+      ],
+      "n_models": 6,
+      "n_channels": 3,
+      "channels": {
+        "ArmA_PDF_only": "Raw PDF full-text SQLite FTS + page reader only (no Wiki access)",
+        "ArmB_Wiki_only": "Upper Structured MR-TADF Wiki pages + condition tables only (no raw PDF access)",
+        "ArmC_Wiki_plus_PDF": "Two-layer MR-TADF Wiki navigation + targeted #page=N raw PDF verification"
+      },
+      "n_questions": 4,
+      "checkpoints_per_sweep": {
+        "total": 65,
+        "D1_factual_precision": 25,
+        "D2_condition_completeness": 20,
+        "D3_provenance_and_honest_gap_refusal": 20
+      },
+      "n_independent_repeats": 3,
+      "total_agent_runs": 216,
+      "total_65pt_sweeps_per_channel": 18,
+      "total_checkpoint_evaluations": 3510,
+      "total_readonly_tool_calls": 2915,
+      "total_input_tokens": 31843413,
+      "total_output_tokens": 4881280,
+      "protocol_violations": 0
+    },
+    "grand_channel_summary_across_6_models": {
+      "ArmA_PDF_only": {
+        "mean_pct_across_18_sweeps": 60.6,
+        "sd_pct_across_18_sweeps": 31.6,
+        "mean_input_tokens_per_sweep_across_6_models": 679754,
+        "mean_tool_calls_per_sweep_across_6_models": 60.0
+      },
+      "ArmB_Wiki_only": {
+        "mean_pct_across_18_sweeps": 60.1,
+        "sd_pct_across_18_sweeps": 21.5,
+        "mean_input_tokens_per_sweep_across_6_models": 521646,
+        "mean_tool_calls_per_sweep_across_6_models": 51.9
+      },
+      "ArmC_Wiki_plus_PDF": {
+        "mean_pct_across_18_sweeps": 73.7,
+        "sd_pct_across_18_sweeps": 28.5,
+        "mean_input_tokens_per_sweep_across_6_models": 567679,
+        "mean_tool_calls_per_sweep_across_6_models": 50.1
+      }
+    },
+    "paired_statistical_tests_n18_sweeps": {
+      "ArmB_minus_ArmA_pp": {
+        "mean_gain_pp": -0.5,
+        "bootstrap_95ci_pp": [
+          -6.15,
+          5.64
+        ],
+        "positive_sweeps_out_of_18": 7,
+        "exact_two_sided_sign_flip_p": 0.4806824
+      },
+      "ArmC_minus_ArmA_pp": {
+        "mean_gain_pp": 13.1,
+        "bootstrap_95ci_pp": [
+          9.83,
+          16.75
+        ],
+        "positive_sweeps_out_of_18": 18,
+        "exact_two_sided_sign_flip_p": 7.6e-06
+      },
+      "ArmC_minus_ArmB_pp": {
+        "mean_gain_pp": 13.6,
+        "bootstrap_95ci_pp": [
+          7.69,
+          18.97
+        ],
+        "positive_sweeps_out_of_18": 15,
+        "exact_two_sided_sign_flip_p": 0.0075378
+      }
+    },
+    "per_model_results_table7": {
+      "gemini/flash_lite": {
+        "family": "gemini",
+        "model_key": "flash_lite",
+        "display_name": "Gemini-Flash-Lite",
+        "tier_label": "Tier 1 (Lightweight)",
+        "resolved_models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "n_runs": 36,
+        "n_repeats": 3,
+        "arms": {
+          "ArmA_PDF_only": {
+            "rep_hits_of_65": [
+              19,
+              15,
+              11
+            ],
+            "total_pct_mean": 23.1,
+            "total_pct_sd": 6.2,
+            "d1_pct_mean": 24.0,
+            "d1_pct_sd": 6.9,
+            "d2_pct_mean": 26.7,
+            "d2_pct_sd": 7.6,
+            "d3_pct_mean": 18.3,
+            "d3_pct_sd": 5.8,
+            "per_question_pct_mean": {
+              "Q1": 31.5,
+              "Q2": 22.9,
+              "Q3": 33.3,
+              "Q4": 4.2
+            },
+            "input_tokens_per_sweep_mean": 213500,
+            "input_tokens_per_sweep_sd": 51005,
+            "output_tokens_per_sweep_mean": 24838,
+            "tool_calls_per_sweep_mean": 66.7,
+            "elapsed_sec_per_sweep_mean": 264.9,
+            "token_delta_vs_armA_pct": 0.0
+          },
+          "ArmB_Wiki_only": {
+            "rep_hits_of_65": [
+              28,
+              32,
+              28
+            ],
+            "total_pct_mean": 45.1,
+            "total_pct_sd": 3.6,
+            "d1_pct_mean": 69.3,
+            "d1_pct_sd": 4.6,
+            "d2_pct_mean": 58.3,
+            "d2_pct_sd": 7.6,
+            "d3_pct_mean": 1.7,
+            "d3_pct_sd": 2.9,
+            "per_question_pct_mean": {
+              "Q1": 50.0,
+              "Q2": 35.4,
+              "Q3": 57.8,
+              "Q4": 37.5
+            },
+            "input_tokens_per_sweep_mean": 309235,
+            "input_tokens_per_sweep_sd": 206446,
+            "output_tokens_per_sweep_mean": 29374,
+            "tool_calls_per_sweep_mean": 101.7,
+            "elapsed_sec_per_sweep_mean": 357.5,
+            "token_delta_vs_armA_pct": 44.8
+          },
+          "ArmC_Wiki_plus_PDF": {
+            "rep_hits_of_65": [
+              22,
+              22,
+              29
+            ],
+            "total_pct_mean": 37.4,
+            "total_pct_sd": 6.2,
+            "d1_pct_mean": 53.3,
+            "d1_pct_sd": 10.1,
+            "d2_pct_mean": 43.3,
+            "d2_pct_sd": 2.9,
+            "d3_pct_mean": 11.7,
+            "d3_pct_sd": 10.4,
+            "per_question_pct_mean": {
+              "Q1": 27.8,
+              "Q2": 39.6,
+              "Q3": 42.2,
+              "Q4": 41.7
+            },
+            "input_tokens_per_sweep_mean": 166079,
+            "input_tokens_per_sweep_sd": 21955,
+            "output_tokens_per_sweep_mean": 21175,
+            "tool_calls_per_sweep_mean": 43.3,
+            "elapsed_sec_per_sweep_mean": 185.8,
+            "token_delta_vs_armA_pct": -22.2
+          }
+        }
+      },
+      "gemini/flash": {
+        "family": "gemini",
+        "model_key": "flash",
+        "display_name": "Gemini-Flash",
+        "tier_label": "Tier 2 (Mid-tier)",
+        "resolved_models": [
+          "gemini-4-hydrogen-tiered-high"
+        ],
+        "n_runs": 36,
+        "n_repeats": 3,
+        "arms": {
+          "ArmA_PDF_only": {
+            "rep_hits_of_65": [
+              53,
+              57,
+              55
+            ],
+            "total_pct_mean": 84.6,
+            "total_pct_sd": 3.1,
+            "d1_pct_mean": 84.0,
+            "d1_pct_sd": 0.0,
+            "d2_pct_mean": 80.0,
+            "d2_pct_sd": 5.0,
+            "d3_pct_mean": 90.0,
+            "d3_pct_sd": 5.0,
+            "per_question_pct_mean": {
+              "Q1": 83.3,
+              "Q2": 87.5,
+              "Q3": 97.8,
+              "Q4": 70.8
+            },
+            "input_tokens_per_sweep_mean": 596357,
+            "input_tokens_per_sweep_sd": 23944,
+            "output_tokens_per_sweep_mean": 241515,
+            "tool_calls_per_sweep_mean": 122.3,
+            "elapsed_sec_per_sweep_mean": 1419.9,
+            "token_delta_vs_armA_pct": 0.0
+          },
+          "ArmB_Wiki_only": {
+            "rep_hits_of_65": [
+              45,
+              45,
+              47
+            ],
+            "total_pct_mean": 70.3,
+            "total_pct_sd": 1.8,
+            "d1_pct_mean": 100.0,
+            "d1_pct_sd": 0.0,
+            "d2_pct_mean": 95.0,
+            "d2_pct_sd": 5.0,
+            "d3_pct_mean": 8.3,
+            "d3_pct_sd": 2.9,
+            "per_question_pct_mean": {
+              "Q1": 77.8,
+              "Q2": 64.6,
+              "Q3": 66.7,
+              "Q4": 70.8
+            },
+            "input_tokens_per_sweep_mean": 355988,
+            "input_tokens_per_sweep_sd": 1110,
+            "output_tokens_per_sweep_mean": 136362,
+            "tool_calls_per_sweep_mean": 69,
+            "elapsed_sec_per_sweep_mean": 787.7,
+            "token_delta_vs_armA_pct": -40.3
+          },
+          "ArmC_Wiki_plus_PDF": {
+            "rep_hits_of_65": [
+              63,
+              59,
+              61
+            ],
+            "total_pct_mean": 93.8,
+            "total_pct_sd": 3.1,
+            "d1_pct_mean": 100.0,
+            "d1_pct_sd": 0.0,
+            "d2_pct_mean": 95.0,
+            "d2_pct_sd": 5.0,
+            "d3_pct_mean": 85.0,
+            "d3_pct_sd": 5.0,
+            "per_question_pct_mean": {
+              "Q1": 88.9,
+              "Q2": 97.9,
+              "Q3": 95.6,
+              "Q4": 93.8
+            },
+            "input_tokens_per_sweep_mean": 473713,
+            "input_tokens_per_sweep_sd": 54638,
+            "output_tokens_per_sweep_mean": 167524,
+            "tool_calls_per_sweep_mean": 98.7,
+            "elapsed_sec_per_sweep_mean": 1033.8,
+            "token_delta_vs_armA_pct": -20.6
+          }
+        }
+      },
+      "gemini/pro": {
+        "family": "gemini",
+        "model_key": "pro",
+        "display_name": "Gemini-Pro",
+        "tier_label": "Tier 3 (Flagship)",
+        "resolved_models": [
+          "gemini-helium-tiered-xhigh"
+        ],
+        "n_runs": 36,
+        "n_repeats": 3,
+        "arms": {
+          "ArmA_PDF_only": {
+            "rep_hits_of_65": [
+              54,
+              54,
+              53
+            ],
+            "total_pct_mean": 82.6,
+            "total_pct_sd": 0.9,
+            "d1_pct_mean": 84.0,
+            "d1_pct_sd": 4.0,
+            "d2_pct_mean": 78.3,
+            "d2_pct_sd": 2.9,
+            "d3_pct_mean": 85.0,
+            "d3_pct_sd": 5.0,
+            "per_question_pct_mean": {
+              "Q1": 77.8,
+              "Q2": 95.8,
+              "Q3": 86.7,
+              "Q4": 70.8
+            },
+            "input_tokens_per_sweep_mean": 539149,
+            "input_tokens_per_sweep_sd": 79940,
+            "output_tokens_per_sweep_mean": 290762,
+            "tool_calls_per_sweep_mean": 105.7,
+            "elapsed_sec_per_sweep_mean": 1496.6,
+            "token_delta_vs_armA_pct": 0.0
+          },
+          "ArmB_Wiki_only": {
+            "rep_hits_of_65": [
+              47,
+              48,
+              50
+            ],
+            "total_pct_mean": 74.4,
+            "total_pct_sd": 2.4,
+            "d1_pct_mean": 100.0,
+            "d1_pct_sd": 0.0,
+            "d2_pct_mean": 93.3,
+            "d2_pct_sd": 5.8,
+            "d3_pct_mean": 23.3,
+            "d3_pct_sd": 2.9,
+            "per_question_pct_mean": {
+              "Q1": 77.8,
+              "Q2": 70.8,
+              "Q3": 66.7,
+              "Q4": 81.2
+            },
+            "input_tokens_per_sweep_mean": 482133,
+            "input_tokens_per_sweep_sd": 56221,
+            "output_tokens_per_sweep_mean": 209548,
+            "tool_calls_per_sweep_mean": 76.3,
+            "elapsed_sec_per_sweep_mean": 1020.7,
+            "token_delta_vs_armA_pct": -10.6
+          },
+          "ArmC_Wiki_plus_PDF": {
+            "rep_hits_of_65": [
+              62,
+              62,
+              60
+            ],
+            "total_pct_mean": 94.4,
+            "total_pct_sd": 1.8,
+            "d1_pct_mean": 100.0,
+            "d1_pct_sd": 0.0,
+            "d2_pct_mean": 93.3,
+            "d2_pct_sd": 7.6,
+            "d3_pct_mean": 88.3,
+            "d3_pct_sd": 10.4,
+            "per_question_pct_mean": {
+              "Q1": 94.4,
+              "Q2": 97.9,
+              "Q3": 93.3,
+              "Q4": 91.7
+            },
+            "input_tokens_per_sweep_mean": 476593,
+            "input_tokens_per_sweep_sd": 61103,
+            "output_tokens_per_sweep_mean": 220319,
+            "tool_calls_per_sweep_mean": 86,
+            "elapsed_sec_per_sweep_mean": 1123.9,
+            "token_delta_vs_armA_pct": -11.6
+          }
+        }
+      },
+      "gpt/gpt-6-luna": {
+        "family": "gpt",
+        "model_key": "gpt-6-luna",
+        "display_name": "GPT-6-Luna",
+        "tier_label": "Tier 1 (Lightweight)",
+        "resolved_models": [
+          "gpt-6-luna"
+        ],
+        "n_runs": 36,
+        "n_repeats": 3,
+        "arms": {
+          "ArmA_PDF_only": {
+            "rep_hits_of_65": [
+              10,
+              9,
+              7
+            ],
+            "total_pct_mean": 13.3,
+            "total_pct_sd": 2.4,
+            "d1_pct_mean": 16.0,
+            "d1_pct_sd": 4.0,
+            "d2_pct_mean": 16.7,
+            "d2_pct_sd": 5.8,
+            "d3_pct_mean": 6.7,
+            "d3_pct_sd": 7.6,
+            "per_question_pct_mean": {
+              "Q1": 14.8,
+              "Q2": 22.9,
+              "Q3": 13.3,
+              "Q4": 2.1
+            },
+            "input_tokens_per_sweep_mean": 200190,
+            "input_tokens_per_sweep_sd": 28534,
+            "output_tokens_per_sweep_mean": 5162,
+            "tool_calls_per_sweep_mean": 6.7,
+            "elapsed_sec_per_sweep_mean": 125.2,
+            "token_delta_vs_armA_pct": 0.0
+          },
+          "ArmB_Wiki_only": {
+            "rep_hits_of_65": [
+              12,
+              20,
+              9
+            ],
+            "total_pct_mean": 21.0,
+            "total_pct_sd": 8.7,
+            "d1_pct_mean": 29.3,
+            "d1_pct_sd": 16.7,
+            "d2_pct_mean": 31.7,
+            "d2_pct_sd": 7.6,
+            "d3_pct_mean": 0.0,
+            "d3_pct_sd": 0.0,
+            "per_question_pct_mean": {
+              "Q1": 24.1,
+              "Q2": 25.0,
+              "Q3": 15.6,
+              "Q4": 18.8
+            },
+            "input_tokens_per_sweep_mean": 278573,
+            "input_tokens_per_sweep_sd": 25118,
+            "output_tokens_per_sweep_mean": 7792,
+            "tool_calls_per_sweep_mean": 10.3,
+            "elapsed_sec_per_sweep_mean": 175.7,
+            "token_delta_vs_armA_pct": 39.2
+          },
+          "ArmC_Wiki_plus_PDF": {
+            "rep_hits_of_65": [
+              27,
+              14,
+              24
+            ],
+            "total_pct_mean": 33.3,
+            "total_pct_sd": 10.5,
+            "d1_pct_mean": 46.7,
+            "d1_pct_sd": 16.2,
+            "d2_pct_mean": 40.0,
+            "d2_pct_sd": 13.2,
+            "d3_pct_mean": 10.0,
+            "d3_pct_sd": 17.3,
+            "per_question_pct_mean": {
+              "Q1": 16.7,
+              "Q2": 41.7,
+              "Q3": 13.3,
+              "Q4": 62.5
+            },
+            "input_tokens_per_sweep_mean": 373857,
+            "input_tokens_per_sweep_sd": 61779,
+            "output_tokens_per_sweep_mean": 9087,
+            "tool_calls_per_sweep_mean": 12.3,
+            "elapsed_sec_per_sweep_mean": 202.7,
+            "token_delta_vs_armA_pct": 86.8
+          }
+        }
+      },
+      "gpt/gpt-6.2-sol": {
+        "family": "gpt",
+        "model_key": "gpt-6.2-sol",
+        "display_name": "GPT-6.2-Sol",
+        "tier_label": "Tier 2 (Mid-tier)",
+        "resolved_models": [
+          "gpt-6.2-sol"
+        ],
+        "n_runs": 36,
+        "n_repeats": 3,
+        "arms": {
+          "ArmA_PDF_only": {
+            "rep_hits_of_65": [
+              50,
+              44,
+              46
+            ],
+            "total_pct_mean": 71.8,
+            "total_pct_sd": 4.7,
+            "d1_pct_mean": 73.3,
+            "d1_pct_sd": 2.3,
+            "d2_pct_mean": 66.7,
+            "d2_pct_sd": 12.6,
+            "d3_pct_mean": 75.0,
+            "d3_pct_sd": 0.0,
+            "per_question_pct_mean": {
+              "Q1": 68.5,
+              "Q2": 70.8,
+              "Q3": 86.7,
+              "Q4": 62.5
+            },
+            "input_tokens_per_sweep_mean": 935807,
+            "input_tokens_per_sweep_sd": 75916,
+            "output_tokens_per_sweep_mean": 36294,
+            "tool_calls_per_sweep_mean": 19.7,
+            "elapsed_sec_per_sweep_mean": 785.3,
+            "token_delta_vs_armA_pct": 0.0
+          },
+          "ArmB_Wiki_only": {
+            "rep_hits_of_65": [
+              46,
+              45,
+              45
+            ],
+            "total_pct_mean": 69.7,
+            "total_pct_sd": 0.9,
+            "d1_pct_mean": 93.3,
+            "d1_pct_sd": 2.3,
+            "d2_pct_mean": 95.0,
+            "d2_pct_sd": 0.0,
+            "d3_pct_mean": 15.0,
+            "d3_pct_sd": 0.0,
+            "per_question_pct_mean": {
+              "Q1": 70.4,
+              "Q2": 66.7,
+              "Q3": 66.7,
+              "Q4": 75.0
+            },
+            "input_tokens_per_sweep_mean": 806820,
+            "input_tokens_per_sweep_sd": 27029,
+            "output_tokens_per_sweep_mean": 33269,
+            "tool_calls_per_sweep_mean": 23.3,
+            "elapsed_sec_per_sweep_mean": 720.9,
+            "token_delta_vs_armA_pct": -13.8
+          },
+          "ArmC_Wiki_plus_PDF": {
+            "rep_hits_of_65": [
+              55,
+              59,
+              54
+            ],
+            "total_pct_mean": 86.2,
+            "total_pct_sd": 4.1,
+            "d1_pct_mean": 86.7,
+            "d1_pct_sd": 2.3,
+            "d2_pct_mean": 88.3,
+            "d2_pct_sd": 7.6,
+            "d3_pct_mean": 83.3,
+            "d3_pct_sd": 7.6,
+            "per_question_pct_mean": {
+              "Q1": 85.2,
+              "Q2": 89.6,
+              "Q3": 73.3,
+              "Q4": 95.8
+            },
+            "input_tokens_per_sweep_mean": 837957,
+            "input_tokens_per_sweep_sd": 70224,
+            "output_tokens_per_sweep_mean": 36754,
+            "tool_calls_per_sweep_mean": 20,
+            "elapsed_sec_per_sweep_mean": 831.8,
+            "token_delta_vs_armA_pct": -10.5
+          }
+        }
+      },
+      "gpt/gpt-6.3-astra": {
+        "family": "gpt",
+        "model_key": "gpt-6.3-astra",
+        "display_name": "GPT-6.3-Astra",
+        "tier_label": "Tier 3 (Flagship)",
+        "resolved_models": [
+          "gpt-6.3-astra"
+        ],
+        "n_runs": 36,
+        "n_repeats": 3,
+        "arms": {
+          "ArmA_PDF_only": {
+            "rep_hits_of_65": [
+              58,
+              55,
+              59
+            ],
+            "total_pct_mean": 88.2,
+            "total_pct_sd": 3.2,
+            "d1_pct_mean": 84.0,
+            "d1_pct_sd": 4.0,
+            "d2_pct_mean": 86.7,
+            "d2_pct_sd": 10.4,
+            "d3_pct_mean": 95.0,
+            "d3_pct_sd": 5.0,
+            "per_question_pct_mean": {
+              "Q1": 90.7,
+              "Q2": 83.3,
+              "Q3": 100.0,
+              "Q4": 79.2
+            },
+            "input_tokens_per_sweep_mean": 1593519,
+            "input_tokens_per_sweep_sd": 164136,
+            "output_tokens_per_sweep_mean": 55003,
+            "tool_calls_per_sweep_mean": 38.7,
+            "elapsed_sec_per_sweep_mean": 1256.7,
+            "token_delta_vs_armA_pct": 0.0
+          },
+          "ArmB_Wiki_only": {
+            "rep_hits_of_65": [
+              50,
+              53,
+              53
+            ],
+            "total_pct_mean": 80.0,
+            "total_pct_sd": 2.7,
+            "d1_pct_mean": 98.7,
+            "d1_pct_sd": 2.3,
+            "d2_pct_mean": 100.0,
+            "d2_pct_sd": 0.0,
+            "d3_pct_mean": 36.7,
+            "d3_pct_sd": 5.8,
+            "per_question_pct_mean": {
+              "Q1": 85.2,
+              "Q2": 72.9,
+              "Q3": 66.7,
+              "Q4": 93.8
+            },
+            "input_tokens_per_sweep_mean": 897126,
+            "input_tokens_per_sweep_sd": 56524,
+            "output_tokens_per_sweep_mean": 47507,
+            "tool_calls_per_sweep_mean": 30.7,
+            "elapsed_sec_per_sweep_mean": 1048.4,
+            "token_delta_vs_armA_pct": -43.7
+          },
+          "ArmC_Wiki_plus_PDF": {
+            "rep_hits_of_65": [
+              64,
+              63,
+              62
+            ],
+            "total_pct_mean": 96.9,
+            "total_pct_sd": 1.5,
+            "d1_pct_mean": 96.0,
+            "d1_pct_sd": 0.0,
+            "d2_pct_mean": 98.3,
+            "d2_pct_sd": 2.9,
+            "d3_pct_mean": 96.7,
+            "d3_pct_sd": 5.8,
+            "per_question_pct_mean": {
+              "Q1": 100.0,
+              "Q2": 91.7,
+              "Q3": 97.8,
+              "Q4": 97.9
+            },
+            "input_tokens_per_sweep_mean": 1077874,
+            "input_tokens_per_sweep_sd": 128369,
+            "output_tokens_per_sweep_mean": 54808,
+            "tool_calls_per_sweep_mean": 40.3,
+            "elapsed_sec_per_sweep_mean": 1227.0,
+            "token_delta_vs_armA_pct": -32.4
+          }
+        }
+      }
+    },
+    "runs_source_directory": "<WIKI_ROOT>\\research_lab\\multi_model_ablation_20261221\\runs"
+  }
+}

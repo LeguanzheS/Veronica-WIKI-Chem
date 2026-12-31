@@ -1,0 +1,42 @@
+{
+  "family": "claude",
+  "model": "claude-sonnet-5-5-low",
+  "resolved_model": "claude-sonnet-5-5-low",
+  "repeat": "rep2",
+  "qid": "Q1",
+  "arm": "ArmB_Wiki_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "7bba1df1-a1b2-40c8-9da9-b03a40bfd6ea",
+  "run_state": "RUN_STATE_IDLE",
+  "elapsed_sec": 62.74,
+  "tool_calls": 5,
+  "input_tokens": 55021,
+  "cached_tokens": 120832,
+  "output_tokens": 6897,
+  "violations": [],
+  "answer_chars": 8312,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 8,
+    "d2_hit": 4,
+    "d2_tot": 5,
+    "d3_hit": 1,
+    "d3_tot": 5,
+    "tot_hit": 11,
+    "tot_all": 18,
+    "missed_d1": [
+      "chen-2024-pxse-bn",
+      "hu-2022-bnsese"
+    ],
+    "missed_d2": [
+      "Same-host heavy-atom >80x kRISC jump vs 2-3x tau_DF shortening & Phi_PF collapse"
+    ],
+    "missed_d3": [
+      "chen-2025 Table 1 tau_PF (3.5→0.7 ns) & kr^S (9.4e7→1.3e7)",
+      "lee-2022 single-step branching (70/51/13% & 7/40/83%)",
+      "lee-2022 C-H / C-Cl / C-Br homolytic BDE (~4.82 / 3.93 / 3.07 eV)",
+      "hu-2023 quantitative TBDE gradient (2.272/1.584 or 0.631/0.619 eV)"
+    ]
+  }
+}

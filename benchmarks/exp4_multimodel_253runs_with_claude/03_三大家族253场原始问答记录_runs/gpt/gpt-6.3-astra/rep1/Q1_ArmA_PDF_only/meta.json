@@ -1,0 +1,34 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.3-astra",
+  "repeat": "rep1",
+  "qid": "Q1",
+  "arm": "ArmA_PDF_only",
+  "returncode": 0,
+  "elapsed_sec": 370.06,
+  "tool_calls": 7,
+  "input_tokens": 245447,
+  "cached_tokens": 207214,
+  "output_tokens": 16783,
+  "violations": [],
+  "answer_chars": 38757,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 8,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 4,
+    "d3_tot": 5,
+    "tot_hit": 15,
+    "tot_all": 18,
+    "missed_d1": [
+      "chen-2025-dbsebn",
+      "chen-2024-pxse-bn"
+    ],
+    "missed_d2": [],
+    "missed_d3": [
+      "chen-2025 Table 1 tau_PF (3.5→0.7 ns) & kr^S (9.4e7→1.3e7)"
+    ]
+  },
+  "imported_from": "<WIKI_ROOT>\\research_lab\\gpt_ablation_20261221\\results\\Q1_ArmA_PDF_only"
+}

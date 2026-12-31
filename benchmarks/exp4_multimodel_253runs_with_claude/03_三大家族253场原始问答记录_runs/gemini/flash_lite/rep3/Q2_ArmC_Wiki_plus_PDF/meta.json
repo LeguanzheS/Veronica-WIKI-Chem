@@ -1,0 +1,41 @@
+{
+  "family": "gemini",
+  "tier": "flash_lite",
+  "resolved_model": "gemini-3.5-flash-lite",
+  "repeat": "rep3",
+  "qid": "Q2",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "1476c8fb-4e78-4ff3-b480-4a4147ae81a0",
+  "elapsed_sec": 69.27,
+  "tool_calls": 19,
+  "input_tokens": 60366,
+  "cached_tokens": 342970,
+  "output_tokens": 7094,
+  "violations": [],
+  "answer_chars": 8479,
+  "score": {
+    "d1_hit": 4,
+    "d1_tot": 6,
+    "d2_hit": 2,
+    "d2_tot": 5,
+    "d3_hit": 3,
+    "d3_tot": 5,
+    "tot_hit": 9,
+    "tot_all": 16,
+    "missed_d1": [
+      "polaron-2024-aging",
+      "quan-pab-deuteration"
+    ],
+    "missed_d2": [
+      "Preprint vs formal journal version awareness / deduplication",
+      "Quan 2025 measured 188→321 / 236→394 h separated from extrapolated 6,078 h",
+      "Multi-endpoint LT95 / LT80 / LT50 & initial luminance L0 separation"
+    ],
+    "missed_d3": [
+      "jhun-2025 1.04 V vs SCE anodic electrolysis Faraday degradation yield (37/46/59/79%)",
+      "jhun-2025 deuterated 1→1D Faraday yield 37% → 30%"
+    ]
+  }
+}

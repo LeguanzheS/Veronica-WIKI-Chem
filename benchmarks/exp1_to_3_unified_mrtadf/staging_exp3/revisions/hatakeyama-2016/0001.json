@@ -1,0 +1,17 @@
+{
+  "reason": "Round 4 incremental back-link: shizu-2022 data-reuse provenance edge",
+  "before_sha256": "be06ad94b4925c832a0ca7c0dcf17c6918524f5fd0a48a77e7678312d5ec0451",
+  "after_sha256": "592a91d6d72010c2da3e8fc3b7d15a56f4da5eae8dfa81bba7d7f19a9b41db63",
+  "changes": [
+    {
+      "before_line": 8,
+      "after_line": 8,
+      "before": [],
+      "after": [
+        "\r\n",
+        "## 后续动力学复用溯源（Round 4 · Shizu & Kaji 2022）\r\n",
+        "[[shizu-2022]] [Table 1](../../sources/shizu-2022.pdf#page=3) 中的实验参照（Φ = 0.88，τ_TADF = 94 μs，k_RISC = 1.0 × 10⁴ s⁻¹）直接引用本文 1 wt% mCBP 薄膜数据，通过有向 `data`（实验数据复用）边回指本页。\r\n"
+      ]
+    }
+  ]
+}

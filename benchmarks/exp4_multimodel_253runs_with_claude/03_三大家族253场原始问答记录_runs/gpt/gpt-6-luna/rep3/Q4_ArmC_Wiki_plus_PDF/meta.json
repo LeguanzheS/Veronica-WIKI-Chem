@@ -1,0 +1,36 @@
+{
+  "family": "gpt",
+  "model": "gpt-6-luna",
+  "repeat": "rep3",
+  "qid": "Q4",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 78.86,
+  "tool_calls": 5,
+  "input_tokens": 141191,
+  "cached_tokens": 109396,
+  "output_tokens": 3742,
+  "violations": [],
+  "answer_chars": 7205,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 6,
+    "d2_hit": 2,
+    "d2_tot": 5,
+    "d3_hit": 3,
+    "d3_tot": 5,
+    "tot_hit": 11,
+    "tot_all": 16,
+    "missed_d1": [],
+    "missed_d2": [
+      "CO-v-DABNA LUMO stabilization (-2.44 → -2.97/-3.03 eV) & S1-T3 SOC",
+      "CO-BCzBN slow kRISC & severe direct roll-off (35.1% → 7.0%) vs sensitized",
+      "Two <30 nm deep-blue topology strategies with quantitative device metrics"
+    ],
+    "missed_d3": [
+      "chen-2026 methylene AcB2 Delta E_ST 0.19 eV vs COB2 0.10 eV",
+      "chen-2026 hexane-to-DMF 89 nm positive solvatochromism (481 → 570 nm)"
+    ]
+  }
+}

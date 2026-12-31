@@ -1,0 +1,33 @@
+{
+  "family": "gemini",
+  "tier": "flash",
+  "resolved_model": "gemini-4-hydrogen-tiered-high",
+  "repeat": "rep2",
+  "qid": "Q2",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "8833e3ad-3af7-4365-b1e2-2ac9177fe203",
+  "elapsed_sec": 248.16,
+  "tool_calls": 26,
+  "input_tokens": 103745,
+  "cached_tokens": 1404125,
+  "output_tokens": 36367,
+  "violations": [],
+  "answer_chars": 27107,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 6,
+    "d2_hit": 4,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 15,
+    "tot_all": 16,
+    "missed_d1": [],
+    "missed_d2": [
+      "Preprint vs formal journal version awareness / deduplication"
+    ],
+    "missed_d3": []
+  }
+}

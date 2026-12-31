@@ -1,0 +1,31 @@
+{
+  "family": "gemini",
+  "tier": "pro",
+  "resolved_model": "gemini-helium-tiered-xhigh",
+  "repeat": "rep1",
+  "qid": "Q4",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "f768fb65-2697-4127-a325-7ed8971d646c",
+  "elapsed_sec": 324.5,
+  "tool_calls": 23,
+  "input_tokens": 189253,
+  "cached_tokens": 1288431,
+  "output_tokens": 58004,
+  "violations": [],
+  "answer_chars": 36807,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 6,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 16,
+    "tot_all": 16,
+    "missed_d1": [],
+    "missed_d2": [],
+    "missed_d3": []
+  }
+}

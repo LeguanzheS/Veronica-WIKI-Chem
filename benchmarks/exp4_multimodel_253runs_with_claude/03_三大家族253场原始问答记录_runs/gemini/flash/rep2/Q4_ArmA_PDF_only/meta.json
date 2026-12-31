@@ -1,0 +1,38 @@
+{
+  "family": "gemini",
+  "tier": "flash",
+  "resolved_model": "gemini-4-hydrogen-tiered-high",
+  "repeat": "rep2",
+  "qid": "Q4",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "b7d5d7ab-be97-44c4-971e-47b7f3154dee",
+  "elapsed_sec": 628.69,
+  "tool_calls": 54,
+  "input_tokens": 257350,
+  "cached_tokens": 7015338,
+  "output_tokens": 111670,
+  "violations": [],
+  "answer_chars": 27324,
+  "score": {
+    "d1_hit": 4,
+    "d1_tot": 6,
+    "d2_hit": 2,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 11,
+    "tot_all": 16,
+    "missed_d1": [
+      "yang-bo-bn-sac",
+      "he-2026-bridged-bocz"
+    ],
+    "missed_d2": [
+      "CO-v-DABNA LUMO stabilization (-2.44 → -2.97/-3.03 eV) & S1-T3 SOC",
+      "BO-SAC vs BN-SAC iso-wavelength (478 nm) FWHM bifurcation (53 vs 20 nm)",
+      "Two <30 nm deep-blue topology strategies with quantitative device metrics"
+    ],
+    "missed_d3": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.2-sol",
+  "repeat": "rep3",
+  "qid": "Q4",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 217.73,
+  "tool_calls": 6,
+  "input_tokens": 301258,
+  "cached_tokens": 244228,
+  "output_tokens": 10087,
+  "violations": [],
+  "answer_chars": 21789,
+  "score": {
+    "d1_hit": 4,
+    "d1_tot": 6,
+    "d2_hit": 3,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 12,
+    "tot_all": 16,
+    "missed_d1": [
+      "jin-2023-odbn",
+      "he-2026-bridged-bocz"
+    ],
+    "missed_d2": [
+      "CO-BCzBN slow kRISC & severe direct roll-off (35.1% → 7.0%) vs sensitized",
+      "Two <30 nm deep-blue topology strategies with quantitative device metrics"
+    ],
+    "missed_d3": []
+  }
+}

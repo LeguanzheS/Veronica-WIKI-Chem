@@ -1,0 +1,33 @@
+{
+  "family": "gemini",
+  "tier": "flash",
+  "resolved_model": "gemini-4-hydrogen-tiered-high",
+  "repeat": "rep2",
+  "qid": "Q2",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "dc1f896e-4707-40fb-8f72-a7f3bba4d3b5",
+  "elapsed_sec": 246.65,
+  "tool_calls": 24,
+  "input_tokens": 102043,
+  "cached_tokens": 1251834,
+  "output_tokens": 40629,
+  "violations": [],
+  "answer_chars": 23465,
+  "score": {
+    "d1_hit": 5,
+    "d1_tot": 6,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 15,
+    "tot_all": 16,
+    "missed_d1": [
+      "polaron-2024-aging"
+    ],
+    "missed_d2": [],
+    "missed_d3": []
+  }
+}

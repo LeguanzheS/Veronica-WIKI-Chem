@@ -1,0 +1,37 @@
+{
+  "family": "claude",
+  "model": "claude-sonnet-5-5-high",
+  "resolved_model": "claude-sonnet-5-5-high",
+  "repeat": "rep1",
+  "qid": "Q2",
+  "arm": "ArmB_Wiki_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "1af3da28-606b-404b-9f29-d9a3a0ff86b7",
+  "run_state": "RUN_STATE_IDLE",
+  "elapsed_sec": 113.07,
+  "tool_calls": 9,
+  "input_tokens": 91193,
+  "cached_tokens": 293196,
+  "output_tokens": 13529,
+  "violations": [],
+  "answer_chars": 11911,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 6,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 1,
+    "d3_tot": 5,
+    "tot_hit": 12,
+    "tot_all": 16,
+    "missed_d1": [],
+    "missed_d2": [],
+    "missed_d3": [
+      "jhun-2025 1.04 V vs SCE anodic electrolysis Faraday degradation yield (37/46/59/79%)",
+      "jhun-2025 cyclization barrier Delta G_cyc (38.56→35.00 kcal/mol)",
+      "jhun-2025 dehydrogenated byproduct [4-2H]/[M-2H] (m/z 810.51) deep hole trap (Eox 0.80 V)",
+      "jhun-2025 deuterated 1→1D Faraday yield 37% → 30%"
+    ]
+  }
+}

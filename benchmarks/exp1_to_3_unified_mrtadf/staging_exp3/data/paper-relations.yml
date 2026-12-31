@@ -1,0 +1,63 @@
+- from: tanaka-2021-dabna-ome
+  to: hatakeyama-2016
+  kind: citation
+  page: 1
+  note: Cites founding DABNA B/N MR-TADF design
+- from: tanaka-2021-dabna-ome
+  to: hatakeyama-2016
+  kind: scaffold
+  page: 3
+  note: Extends DABNA B/N core to O-bridged v-DABNA-O-Me
+- from: hu-2022-bnsese-preprint
+  to: hatakeyama-2016
+  kind: citation
+  page: 1
+  note: Cites Hatakeyama 2016 DABNA-1 baseline RISC rate
+- from: hu-2022-bnsese-preprint
+  to: hatakeyama-2016
+  kind: scaffold
+  page: 2
+  note: Modifies B/N MR core with Se bridges
+- from: hu-2022-bnsese-preprint
+  to: tanaka-2021-dabna-ome
+  kind: device
+  page: 5
+  note: High-luminance 1,000 cd/m^2 roll-off suppression comparison across heteroatom-modified
+    B/N OLEDs
+- from: shizu-2022
+  to: hatakeyama-2016
+  kind: data
+  page: 3
+  note: Table 1 experimental reference values reused verbatim from Hatakeyama 2016
+    Ref. 10
+- from: shizu-2022
+  to: hatakeyama-2016
+  kind: citation
+  page: 1
+  note: Cites Hatakeyama 2016 for DABNA-1 experimental photophysics
+- from: shizu-2022
+  to: hu-2022-bnsese-preprint
+  kind: method
+  page: 3
+  note: Contrasts light-atom T2-mediated vibronic RISC vs heavy-atom Se SOC enhancement
+- from: hall-2022-correlation
+  to: hatakeyama-2016
+  kind: data
+  page: 15
+  note: Uses Hatakeyama 2016 experimental Delta E_ST of DABNA-1/2 as benchmark reference
+- from: hall-2022-correlation
+  to: hatakeyama-2016
+  kind: citation
+  page: 1
+  note: Cites Hatakeyama 2016 founding MR-TADF report
+- from: hall-2022-correlation
+  to: shizu-2022
+  kind: method
+  page: 15
+  note: Complements EOM-CCSD single-molecule kinetics with 35-molecule SCS-CC2 electronic-correlation
+    benchmark
+- from: hall-2022-correlation
+  to: tanaka-2021-dabna-ome
+  kind: scaffold
+  page: 22
+  note: Benchmarks pi-extended v-DABNA scaffold family alongside DABNA-1/2

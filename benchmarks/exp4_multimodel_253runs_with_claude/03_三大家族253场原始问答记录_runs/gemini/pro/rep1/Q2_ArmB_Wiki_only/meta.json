@@ -1,0 +1,37 @@
+{
+  "family": "gemini",
+  "tier": "pro",
+  "resolved_model": "gemini-helium-tiered-xhigh",
+  "repeat": "rep1",
+  "qid": "Q2",
+  "arm": "ArmB_Wiki_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "a637fd64-3907-41fe-acb7-fe695d4841a1",
+  "elapsed_sec": 244.77,
+  "tool_calls": 19,
+  "input_tokens": 97314,
+  "cached_tokens": 902457,
+  "output_tokens": 49882,
+  "violations": [],
+  "answer_chars": 31350,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 6,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 0,
+    "d3_tot": 5,
+    "tot_hit": 11,
+    "tot_all": 16,
+    "missed_d1": [],
+    "missed_d2": [],
+    "missed_d3": [
+      "jhun-2025 1.04 V vs SCE anodic electrolysis Faraday degradation yield (37/46/59/79%)",
+      "jhun-2025 cyclization barrier Delta G_cyc (38.56→35.00 kcal/mol)",
+      "jhun-2025 dehydrogenated byproduct [4-2H]/[M-2H] (m/z 810.51) deep hole trap (Eox 0.80 V)",
+      "jhun-2025 rate-determining C-C cyclization (not C-H cleavage) -> secondary KIE",
+      "jhun-2025 deuterated 1→1D Faraday yield 37% → 30%"
+    ]
+  }
+}

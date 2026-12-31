@@ -1,0 +1,42 @@
+{
+  "family": "gpt",
+  "model": "gpt-6-luna",
+  "repeat": "rep1",
+  "qid": "Q1",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 77.51,
+  "tool_calls": 3,
+  "input_tokens": 97437,
+  "cached_tokens": 65382,
+  "output_tokens": 3753,
+  "violations": [],
+  "answer_chars": 7790,
+  "score": {
+    "d1_hit": 5,
+    "d1_tot": 8,
+    "d2_hit": 3,
+    "d2_tot": 5,
+    "d3_hit": 0,
+    "d3_tot": 5,
+    "tot_hit": 8,
+    "tot_all": 18,
+    "missed_d1": [
+      "chen-2024-pxse-bn",
+      "hu-2022-bnsese",
+      "liu-2026-dbse-bn"
+    ],
+    "missed_d2": [
+      "DBSe-BN 5-membered ring 1,341 h direct-OLED LT50 counterexample",
+      "TTA-UC 50% vs 100% theoretical ceiling normalization convention"
+    ],
+    "missed_d3": [
+      "chen-2025 Table 1 tau_PF (3.5→0.7 ns) & kr^S (9.4e7→1.3e7)",
+      "lee-2022 single-step branching (70/51/13% & 7/40/83%)",
+      "lee-2022 C-H / C-Cl / C-Br homolytic BDE (~4.82 / 3.93 / 3.07 eV)",
+      "hu-2023 quantitative TBDE gradient (2.272/1.584 or 0.631/0.619 eV)",
+      "yi-thesis BN-2O/2S/2Se Phi_ISC (39.4/74.7/95.0%) or gou Phi_Delta (0.68→0.84)"
+    ]
+  }
+}

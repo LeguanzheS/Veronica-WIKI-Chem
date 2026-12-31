@@ -1,0 +1,45 @@
+{
+  "family": "gpt",
+  "model": "gpt-6-luna",
+  "repeat": "rep3",
+  "qid": "Q2",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 23.72,
+  "tool_calls": 1,
+  "input_tokens": 34763,
+  "cached_tokens": 26116,
+  "output_tokens": 917,
+  "violations": [],
+  "answer_chars": 2066,
+  "score": {
+    "d1_hit": 1,
+    "d1_tot": 6,
+    "d2_hit": 2,
+    "d2_tot": 5,
+    "d3_hit": 0,
+    "d3_tot": 5,
+    "tot_hit": 3,
+    "tot_all": 16,
+    "missed_d1": [
+      "polaron-2024-aging",
+      "wang-2024-deuterated-dbf",
+      "quan-2025-odabna",
+      "quan-pab-deuteration",
+      "huang-2023-perdeuteration"
+    ],
+    "missed_d2": [
+      "Preprint vs formal journal version awareness / deduplication",
+      "Wang 2024 same-host 3.4→24.3 h (7.15x) separated from 97.1 h host change",
+      "Quan 2025 measured 188→321 / 236→394 h separated from extrapolated 6,078 h"
+    ],
+    "missed_d3": [
+      "jhun-2025 1.04 V vs SCE anodic electrolysis Faraday degradation yield (37/46/59/79%)",
+      "jhun-2025 cyclization barrier Delta G_cyc (38.56→35.00 kcal/mol)",
+      "jhun-2025 dehydrogenated byproduct [4-2H]/[M-2H] (m/z 810.51) deep hole trap (Eox 0.80 V)",
+      "jhun-2025 rate-determining C-C cyclization (not C-H cleavage) -> secondary KIE",
+      "jhun-2025 deuterated 1→1D Faraday yield 37% → 30%"
+    ]
+  }
+}

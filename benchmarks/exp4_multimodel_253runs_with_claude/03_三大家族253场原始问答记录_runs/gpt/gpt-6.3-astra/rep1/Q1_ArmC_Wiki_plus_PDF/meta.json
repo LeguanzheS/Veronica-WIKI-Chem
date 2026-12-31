@@ -1,0 +1,29 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.3-astra",
+  "repeat": "rep1",
+  "qid": "Q1",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "returncode": 0,
+  "elapsed_sec": 405.98,
+  "tool_calls": 8,
+  "input_tokens": 246311,
+  "cached_tokens": 212033,
+  "output_tokens": 18400,
+  "violations": [],
+  "answer_chars": 41573,
+  "score": {
+    "d1_hit": 8,
+    "d1_tot": 8,
+    "d2_hit": 5,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 18,
+    "tot_all": 18,
+    "missed_d1": [],
+    "missed_d2": [],
+    "missed_d3": []
+  },
+  "imported_from": "<WIKI_ROOT>\\research_lab\\gpt_ablation_20261221\\results\\Q1_ArmC_Wiki_plus_PDF"
+}

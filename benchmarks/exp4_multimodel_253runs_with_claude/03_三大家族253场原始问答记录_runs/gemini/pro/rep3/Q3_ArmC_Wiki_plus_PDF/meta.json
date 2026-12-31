@@ -1,0 +1,35 @@
+{
+  "family": "gemini",
+  "tier": "pro",
+  "resolved_model": "gemini-helium-tiered-xhigh",
+  "repeat": "rep3",
+  "qid": "Q3",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "ddf8ccdd-3b24-42ab-8d6a-6459a03a6411",
+  "elapsed_sec": 244.83,
+  "tool_calls": 22,
+  "input_tokens": 96064,
+  "cached_tokens": 1084775,
+  "output_tokens": 42616,
+  "violations": [],
+  "answer_chars": 30563,
+  "score": {
+    "d1_hit": 5,
+    "d1_tot": 5,
+    "d2_hit": 4,
+    "d2_tot": 5,
+    "d3_hit": 4,
+    "d3_tot": 5,
+    "tot_hit": 13,
+    "tot_all": 15,
+    "missed_d1": [],
+    "missed_d2": [
+      "Matsumuro 2026 carbonyl SOC 9.43x & OBN/OBO electronic mechanism / SOC-vs-Fukui boundary"
+    ],
+    "missed_d3": [
+      "matsumuro-2026 1-oxygen 200 °C 12% vs 2-oxygen (DOBNA) 0% reactivity table"
+    ]
+  }
+}

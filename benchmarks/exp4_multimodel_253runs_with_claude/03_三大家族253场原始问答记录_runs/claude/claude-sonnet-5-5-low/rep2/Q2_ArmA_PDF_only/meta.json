@@ -1,0 +1,42 @@
+{
+  "family": "claude",
+  "model": "claude-sonnet-5-5-low",
+  "resolved_model": "claude-sonnet-5-5-low",
+  "repeat": "rep2",
+  "qid": "Q2",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "82181151-d23f-48ff-bd77-0a31446cb483",
+  "run_state": "RUN_STATE_IDLE",
+  "elapsed_sec": 57.64,
+  "tool_calls": 6,
+  "input_tokens": 45551,
+  "cached_tokens": 141221,
+  "output_tokens": 5507,
+  "violations": [],
+  "answer_chars": 6866,
+  "score": {
+    "d1_hit": 3,
+    "d1_tot": 6,
+    "d2_hit": 3,
+    "d2_tot": 5,
+    "d3_hit": 3,
+    "d3_tot": 5,
+    "tot_hit": 9,
+    "tot_all": 16,
+    "missed_d1": [
+      "polaron-2024-aging",
+      "quan-pab-deuteration",
+      "huang-2023-perdeuteration"
+    ],
+    "missed_d2": [
+      "Wang 2024 same-host 3.4→24.3 h (7.15x) separated from 97.1 h host change",
+      "Quan 2025 measured 188→321 / 236→394 h separated from extrapolated 6,078 h"
+    ],
+    "missed_d3": [
+      "jhun-2025 cyclization barrier Delta G_cyc (38.56→35.00 kcal/mol)",
+      "jhun-2025 rate-determining C-C cyclization (not C-H cleavage) -> secondary KIE"
+    ]
+  }
+}

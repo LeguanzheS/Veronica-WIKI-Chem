@@ -1,0 +1,35 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.2-sol",
+  "repeat": "rep1",
+  "qid": "Q3",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 148.2,
+  "tool_calls": 5,
+  "input_tokens": 211147,
+  "cached_tokens": 161733,
+  "output_tokens": 6792,
+  "violations": [],
+  "answer_chars": 14557,
+  "score": {
+    "d1_hit": 4,
+    "d1_tot": 5,
+    "d2_hit": 4,
+    "d2_tot": 5,
+    "d3_hit": 4,
+    "d3_tot": 5,
+    "tot_hit": 12,
+    "tot_all": 15,
+    "missed_d1": [
+      "lee-2026-bn-gyr"
+    ],
+    "missed_d2": [
+      "IDCz-Br temperature branching 165 °C vs 135 °C"
+    ],
+    "missed_d3": [
+      "matsumuro-2026 1-oxygen 200 °C 12% vs 2-oxygen (DOBNA) 0% reactivity table"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "family": "gpt",
+  "model": "gpt-6.2-sol",
+  "repeat": "rep2",
+  "qid": "Q1",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 225.37,
+  "tool_calls": 6,
+  "input_tokens": 267721,
+  "cached_tokens": 217029,
+  "output_tokens": 10476,
+  "violations": [],
+  "answer_chars": 22892,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 8,
+    "d2_hit": 3,
+    "d2_tot": 5,
+    "d3_hit": 3,
+    "d3_tot": 5,
+    "tot_hit": 12,
+    "tot_all": 18,
+    "missed_d1": [
+      "chen-2025-dbsebn",
+      "chen-2024-pxse-bn"
+    ],
+    "missed_d2": [
+      "Same-host heavy-atom >80x kRISC jump vs 2-3x tau_DF shortening & Phi_PF collapse",
+      "BNOSe dual upconversion 412 nm O2-sensitive TTA vs 617 nm SPA discrimination"
+    ],
+    "missed_d3": [
+      "chen-2025 Table 1 tau_PF (3.5→0.7 ns) & kr^S (9.4e7→1.3e7)",
+      "lee-2022 single-step branching (70/51/13% & 7/40/83%)"
+    ]
+  }
+}

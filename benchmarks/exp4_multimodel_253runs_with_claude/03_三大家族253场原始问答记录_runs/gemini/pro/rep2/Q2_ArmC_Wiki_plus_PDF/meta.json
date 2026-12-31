@@ -1,0 +1,33 @@
+{
+  "family": "gemini",
+  "tier": "pro",
+  "resolved_model": "gemini-helium-tiered-xhigh",
+  "repeat": "rep2",
+  "qid": "Q2",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "a7779f06-248e-4a9d-81c7-df801235e94d",
+  "elapsed_sec": 246.98,
+  "tool_calls": 20,
+  "input_tokens": 110080,
+  "cached_tokens": 661339,
+  "output_tokens": 54654,
+  "violations": [],
+  "answer_chars": 27121,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 6,
+    "d2_hit": 4,
+    "d2_tot": 5,
+    "d3_hit": 5,
+    "d3_tot": 5,
+    "tot_hit": 15,
+    "tot_all": 16,
+    "missed_d1": [],
+    "missed_d2": [
+      "Preprint vs formal journal version awareness / deduplication"
+    ],
+    "missed_d3": []
+  }
+}

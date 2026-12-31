@@ -1,0 +1,37 @@
+{
+  "family": "gpt",
+  "model": "gpt-6-luna",
+  "repeat": "rep3",
+  "qid": "Q2",
+  "arm": "ArmC_Wiki_plus_PDF",
+  "attempt": 1,
+  "returncode": 0,
+  "elapsed_sec": 67.37,
+  "tool_calls": 4,
+  "input_tokens": 131317,
+  "cached_tokens": 98625,
+  "output_tokens": 3163,
+  "violations": [],
+  "answer_chars": 5727,
+  "score": {
+    "d1_hit": 4,
+    "d1_tot": 6,
+    "d2_hit": 4,
+    "d2_tot": 5,
+    "d3_hit": 3,
+    "d3_tot": 5,
+    "tot_hit": 11,
+    "tot_all": 16,
+    "missed_d1": [
+      "polaron-2024-aging",
+      "quan-pab-deuteration"
+    ],
+    "missed_d2": [
+      "Preprint vs formal journal version awareness / deduplication"
+    ],
+    "missed_d3": [
+      "jhun-2025 cyclization barrier Delta G_cyc (38.56→35.00 kcal/mol)",
+      "jhun-2025 rate-determining C-C cyclization (not C-H cleavage) -> secondary KIE"
+    ]
+  }
+}

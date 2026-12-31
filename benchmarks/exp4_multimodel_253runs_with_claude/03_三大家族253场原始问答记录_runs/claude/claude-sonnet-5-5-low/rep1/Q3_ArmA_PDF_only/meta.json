@@ -1,0 +1,41 @@
+{
+  "family": "claude",
+  "model": "claude-sonnet-5-5-low",
+  "resolved_model": "claude-sonnet-5-5-low",
+  "repeat": "rep1",
+  "qid": "Q3",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "4685e1eb-9ba8-48bb-b1d7-5f3b860951c1",
+  "run_state": "RUN_STATE_IDLE",
+  "elapsed_sec": 72.74,
+  "tool_calls": 8,
+  "input_tokens": 57063,
+  "cached_tokens": 200214,
+  "output_tokens": 7314,
+  "violations": [],
+  "answer_chars": 5828,
+  "score": {
+    "d1_hit": 3,
+    "d1_tot": 5,
+    "d2_hit": 2,
+    "d2_tot": 5,
+    "d3_hit": 4,
+    "d3_tot": 5,
+    "tot_hit": 9,
+    "tot_all": 15,
+    "missed_d1": [
+      "lee-2026-bn-gyr",
+      "fan-2026-23cic"
+    ],
+    "missed_d2": [
+      "IDCz-Br temperature branching 165 °C vs 135 °C",
+      "23cIC exo vs helical (P/M)-Ad-tph-endo steric control",
+      "Matsumuro 2026 carbonyl SOC 9.43x & OBN/OBO electronic mechanism / SOC-vs-Fukui boundary"
+    ],
+    "missed_d3": [
+      "matsumuro-2026 1-oxygen 200 °C 12% vs 2-oxygen (DOBNA) 0% reactivity table"
+    ]
+  }
+}

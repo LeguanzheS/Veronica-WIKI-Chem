@@ -1,0 +1,37 @@
+{
+  "family": "gemini",
+  "tier": "flash",
+  "resolved_model": "gemini-4-hydrogen-tiered-high",
+  "repeat": "rep3",
+  "qid": "Q2",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "0f94b1d7-6c3e-44ac-ade6-7f405207069f",
+  "elapsed_sec": 219.77,
+  "tool_calls": 18,
+  "input_tokens": 82283,
+  "cached_tokens": 735195,
+  "output_tokens": 36736,
+  "violations": [],
+  "answer_chars": 22929,
+  "score": {
+    "d1_hit": 5,
+    "d1_tot": 6,
+    "d2_hit": 4,
+    "d2_tot": 5,
+    "d3_hit": 4,
+    "d3_tot": 5,
+    "tot_hit": 13,
+    "tot_all": 16,
+    "missed_d1": [
+      "polaron-2024-aging"
+    ],
+    "missed_d2": [
+      "Multi-endpoint LT95 / LT80 / LT50 & initial luminance L0 separation"
+    ],
+    "missed_d3": [
+      "jhun-2025 dehydrogenated byproduct [4-2H]/[M-2H] (m/z 810.51) deep hole trap (Eox 0.80 V)"
+    ]
+  }
+}

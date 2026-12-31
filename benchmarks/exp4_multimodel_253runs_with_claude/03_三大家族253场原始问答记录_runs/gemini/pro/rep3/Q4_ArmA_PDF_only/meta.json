@@ -1,0 +1,39 @@
+{
+  "family": "gemini",
+  "tier": "pro",
+  "resolved_model": "gemini-helium-tiered-xhigh",
+  "repeat": "rep3",
+  "qid": "Q4",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "a2236b66-83ca-435e-bde0-d6fa56eb7ced",
+  "elapsed_sec": 368.02,
+  "tool_calls": 30,
+  "input_tokens": 133877,
+  "cached_tokens": 2037584,
+  "output_tokens": 70245,
+  "violations": [],
+  "answer_chars": 34395,
+  "score": {
+    "d1_hit": 4,
+    "d1_tot": 6,
+    "d2_hit": 3,
+    "d2_tot": 5,
+    "d3_hit": 4,
+    "d3_tot": 5,
+    "tot_hit": 11,
+    "tot_all": 16,
+    "missed_d1": [
+      "jin-2023-odbn",
+      "he-2026-bridged-bocz"
+    ],
+    "missed_d2": [
+      "CO-v-DABNA LUMO stabilization (-2.44 → -2.97/-3.03 eV) & S1-T3 SOC",
+      "Two <30 nm deep-blue topology strategies with quantitative device metrics"
+    ],
+    "missed_d3": [
+      "zheng-2025 radiative rate kr jump (10.2→23.5 & 6.0→24.6 x10^7 or 1.02→2.35 & 0.60→2.46 x10^8)"
+    ]
+  }
+}

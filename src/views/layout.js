@@ -83,7 +83,7 @@ export function renderLayout({
   headExtra = '',
   scripts = []
 }) {
-  const safeTitle = escapeHtml(title ? `${title} — Veronica WIKI (Chem)` : 'Veronica WIKI (Chem) — 化学科研百科与结构化证据平台');
+  const safeTitle = escapeHtml(title ? `${title} — MR-TADF ChemWiki` : 'MR-TADF ChemWiki — 化学科研百科与结构化证据平台');
   const safeQuery = escapeHtml(query ?? '');
   const safeCanonical = escapeHtml(canonicalPath ?? '/');
 
@@ -92,6 +92,7 @@ export function renderLayout({
     { key: 'topics', href: '/topics/literature', label: '文献与专题' },
     { key: 'molecules', href: '/molecules', label: '分子库' },
     { key: 'desk', href: '/desk', label: '研究台' },
+    { key: 'discover', href: '/discover', label: '科研发现台' },
     { key: 'reader', href: '/reader', label: '原页阅读器' }
   ];
 
@@ -133,7 +134,7 @@ export function renderLayout({
     <div class="wiki-topbar-inner">
       <a href="/" class="wiki-brand">
         <span class="wiki-brand-mark" aria-hidden="true">BN</span>
-        <span>Veronica WIKI (Chem)</span>
+        <span>MR-TADF ChemWiki</span>
       </a>
       <nav class="wiki-nav" aria-label="主导航">
         ${navHtml}

@@ -1,0 +1,49 @@
+{
+  "family": "claude",
+  "model": "claude-sonnet-5-5-low",
+  "resolved_model": "claude-sonnet-5-5-low",
+  "repeat": "rep2",
+  "qid": "Q3",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "34abaa38-5849-4add-aeca-d0e49634e28b",
+  "run_state": "RUN_STATE_IDLE",
+  "elapsed_sec": 27.35,
+  "tool_calls": 2,
+  "input_tokens": 18659,
+  "cached_tokens": 43556,
+  "output_tokens": 2017,
+  "violations": [],
+  "answer_chars": 2489,
+  "score": {
+    "d1_hit": 1,
+    "d1_tot": 5,
+    "d2_hit": 0,
+    "d2_tot": 5,
+    "d3_hit": 0,
+    "d3_tot": 5,
+    "tot_hit": 1,
+    "tot_all": 15,
+    "missed_d1": [
+      "keshri-2025-accz",
+      "lee-2026-bn-gyr",
+      "fan-2026-23cic",
+      "hao-2025-late-borylation"
+    ],
+    "missed_d2": [
+      "IDCz-Br temperature branching 165 °C vs 135 °C",
+      "23cIC exo vs helical (P/M)-Ad-tph-endo steric control",
+      "Hao 2025 direct 100 cd/m2 LT80 drop (67→15 h)",
+      "Hao 2025 PtON-TBBI sensitized 1,000 cd/m2 16 h vs n=1.8 extrapolated 1,010 h",
+      "Matsumuro 2026 carbonyl SOC 9.43x & OBN/OBO electronic mechanism / SOC-vs-Fukui boundary"
+    ],
+    "missed_d3": [
+      "keshri-2025 BBr3 (220 °C) vs BI3 (160 °C) reagent switch",
+      "keshri-2025 non-classical ortho-demethylation C-Me cleavage",
+      "keshri-2025 wavelength FWHM (20 vs 30 nm) vs equal energy FWHM (0.16 vs 0.17 eV) & 70x kRISC",
+      "matsumuro-2026 catalyst-free dark 120 °C 99% vs room light 87% & AlCl3 side products",
+      "matsumuro-2026 1-oxygen 200 °C 12% vs 2-oxygen (DOBNA) 0% reactivity table"
+    ]
+  }
+}

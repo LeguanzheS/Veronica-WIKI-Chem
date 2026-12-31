@@ -1,0 +1,17 @@
+{
+  "reason": "Round 2 incremental append: tanaka-2021-dabna-ome O-bridged scaffold",
+  "before_sha256": "c9d7881e23379680f3ed5cad573074d3969b0382cd44e39dd021cec548548ebe",
+  "after_sha256": "cd1a9a2b79a4f6eb6d818939cee560b5cf4dc710e17ff0e287d333633236ef4c",
+  "changes": [
+    {
+      "before_line": 8,
+      "after_line": 8,
+      "before": [],
+      "after": [
+        "\r\n",
+        "## 氧桥 π 扩展衍生物（Round 2 · Tanaka 2021）\r\n",
+        "[[tanaka-2021-dabna-ome]] 在五环稠合骨架中引入氧桥得到 ν-DABNA-O-Me（[器件与光谱](../../sources/tanaka-2021-dabna-ome.pdf#page=3)），主体改为 DOBNA-Tol，不覆盖 Round 1 的 mCBP 条件。\r\n"
+      ]
+    }
+  ]
+}

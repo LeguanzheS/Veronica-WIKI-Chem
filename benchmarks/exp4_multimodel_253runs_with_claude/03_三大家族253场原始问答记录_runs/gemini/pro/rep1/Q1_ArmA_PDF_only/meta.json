@@ -1,0 +1,38 @@
+{
+  "family": "gemini",
+  "tier": "pro",
+  "resolved_model": "gemini-helium-tiered-xhigh",
+  "repeat": "rep1",
+  "qid": "Q1",
+  "arm": "ArmA_PDF_only",
+  "attempt": 1,
+  "status": "ok",
+  "conversation_id": "7a81a839-dcb9-47b6-aa62-2314db393235",
+  "elapsed_sec": 453.7,
+  "tool_calls": 32,
+  "input_tokens": 170100,
+  "cached_tokens": 2744226,
+  "output_tokens": 83626,
+  "violations": [],
+  "answer_chars": 45176,
+  "score": {
+    "d1_hit": 6,
+    "d1_tot": 8,
+    "d2_hit": 4,
+    "d2_tot": 5,
+    "d3_hit": 4,
+    "d3_tot": 5,
+    "tot_hit": 14,
+    "tot_all": 18,
+    "missed_d1": [
+      "chen-2025-dbsebn",
+      "chen-2024-pxse-bn"
+    ],
+    "missed_d2": [
+      "Same-host heavy-atom >80x kRISC jump vs 2-3x tau_DF shortening & Phi_PF collapse"
+    ],
+    "missed_d3": [
+      "chen-2025 Table 1 tau_PF (3.5→0.7 ns) & kr^S (9.4e7→1.3e7)"
+    ]
+  }
+}

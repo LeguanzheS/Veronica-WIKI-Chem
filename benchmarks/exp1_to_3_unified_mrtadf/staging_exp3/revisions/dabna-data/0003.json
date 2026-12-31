@@ -1,0 +1,18 @@
+{
+  "reason": "Round 4 incremental append: shizu-2022 raw/corrected vibronic rates + data-reuse link",
+  "before_sha256": "2f66329600f3d962c8c824746d9ce4c34bef21f0e2a8e56c2d330f0bbb91020b",
+  "after_sha256": "62fcb65eba6088f21bc9fba35c6384dcf2e8b72034692b9ba4d99af9da6c87b9",
+  "changes": [
+    {
+      "before_line": 16,
+      "after_line": 16,
+      "before": [],
+      "after": [
+        "\r\n",
+        "## Round 4 · 激发态动力学计算与实验数据复用防重（Shizu & Kaji 2022）\r\n",
+        "- [[shizu-2022]] · DABNA-1（EOM-CCSD/TPSSh 原始能隙 ΔE(T₂−T₁)=252 meV）：k_RISC(calc, raw) = 1.7 × 10³ s⁻¹；能隙修正（ΔE(T₂−T₁)=192 meV）：k_RISC(calc, corr) = 1.9 × 10⁴ s⁻¹（[Table 1](../../sources/shizu-2022.pdf#page=3)）。\r\n",
+        "- `[data-reuse -> hatakeyama-2016]`：Table 1 同列引用的实验值 `1.0 × 10⁴ s⁻¹` 指向 [[hatakeyama-2016]] `R1-04`，不新增独立实验计数。\r\n"
+      ]
+    }
+  ]
+}

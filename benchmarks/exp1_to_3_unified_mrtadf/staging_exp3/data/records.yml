@@ -1,0 +1,157 @@
+- id: R1-01
+  paper: hatakeyama-2016
+  material: DABNA-1
+  metric: Delta_E_ST
+  value: 0.15 eV
+  condition: '77 K EtOH solution, Table 1 #page=3'
+- id: R1-02
+  paper: hatakeyama-2016
+  material: DABNA-1
+  metric: Delta_E_ST
+  value: 0.18 eV
+  condition: '77 K 1 wt% mCBP film, Table 1 #page=3'
+- id: R1-03
+  paper: hatakeyama-2016
+  material: DABNA-1
+  metric: Phi_PL
+  value: 88%
+  condition: '300 K 1 wt% mCBP film, Table 1 #page=3'
+- id: R1-04
+  paper: hatakeyama-2016
+  material: DABNA-1
+  metric: k_RISC
+  value: 1.0e4 s^-1
+  condition: '300 K 1 wt% mCBP film, Table 1-2 #page=3-4'
+- id: R1-05
+  paper: hatakeyama-2016
+  material: DABNA-1
+  metric: EQE
+  value: 13.5%
+  condition: '1 wt% mCBP OLED @ 0.6 cd/m^2, #page=3-4'
+- id: R1-06
+  paper: hatakeyama-2016
+  material: DABNA-2
+  metric: Delta_E_ST
+  value: 0.14 eV
+  condition: '77 K 1 wt% mCBP film, Table 1 #page=3'
+- id: R1-07
+  paper: hatakeyama-2016
+  material: DABNA-2
+  metric: EQE
+  value: 20.2%
+  condition: '1 wt% mCBP OLED @ 3.2 cd/m^2, #page=3-4'
+- id: R1-08
+  paper: hatakeyama-2016
+  material: DABNA-2
+  metric: EQE
+  value: 13.4%
+  condition: '1 wt% mCBP OLED @ 100 cd/m^2, #page=4'
+- id: R1-09
+  paper: hatakeyama-2016
+  material: DABNA-2
+  metric: EQE
+  value: 14.8%
+  condition: '5 wt% mCBP OLED @ 100 cd/m^2 (EL 471 nm), Note 27 #page=5'
+- id: R2-01
+  paper: tanaka-2021-dabna-ome
+  material: v-DABNA-O-Me
+  metric: EL_peak_FWHM
+  value: 465 / 23 nm
+  condition: '1 wt% DOBNA-Tol OLED, #page=3'
+- id: R2-02
+  paper: tanaka-2021-dabna-ome
+  material: v-DABNA-O-Me
+  metric: EQE_max
+  value: 29.5%
+  condition: '1 wt% DOBNA-Tol OLED, #page=3'
+- id: R2-03
+  paper: tanaka-2021-dabna-ome
+  material: v-DABNA-O-Me
+  metric: EQE_1000
+  value: 26.9%
+  condition: '1 wt% DOBNA-Tol OLED @ 1000 cd/m^2, #page=3'
+- id: R2-04
+  paper: tanaka-2021-dabna-ome
+  material: v-DABNA-O-Me
+  metric: LT50
+  value: 314 h
+  condition: '1 wt% DOBNA-Tol OLED @ L0 = 100 cd/m^2, #page=4'
+- id: R3-01
+  paper: hu-2022-bnsese-preprint
+  material: BNSSe
+  metric: k_RISC
+  value: 6.0e5 s^-1
+  condition: '1 wt% DMIC-TRZ film, #page=4'
+- id: R3-02
+  paper: hu-2022-bnsese-preprint
+  material: BNSeSe
+  metric: k_RISC
+  value: 2.0e6 s^-1
+  condition: '1 wt% DMIC-TRZ film, #page=4'
+- id: R3-03
+  paper: hu-2022-bnsese-preprint
+  material: BNSeSe (Device D)
+  metric: EQE_max
+  value: 36.8%
+  condition: '1 wt% in DMIC-TRZ green OLED (512/48 nm), #page=4-5'
+- id: R3-04
+  paper: hu-2022-bnsese-preprint
+  material: BNSeSe (Device D)
+  metric: EQE_1000
+  value: 34.0%
+  condition: '1 wt% in DMIC-TRZ green OLED @ 1000 cd/m^2, #page=4-5'
+- id: R3-05
+  paper: hu-2022-bnsese-preprint
+  material: BNSeSe+BN3 (Device E)
+  metric: EQE_max_1000
+  value: 40.5% / 32.4%
+  condition: '25 wt% BNSeSe sensitizer + 1 wt% BN3 yellow OLED, Table 2 #page=5'
+- id: R4-01
+  paper: shizu-2022
+  material: DABNA-1
+  metric: k_RISC_calc_raw
+  value: 1.7e3 s^-1
+  condition: 'Raw EOM-CCSD/TD-TPSSh gap (Delta E_T2-T1 = 252 meV), Table 1 #page=3'
+- id: R4-02
+  paper: shizu-2022
+  material: DABNA-1
+  metric: k_RISC_calc_corrected
+  value: 1.9e4 s^-1
+  condition: 'Gap-corrected vibronic model (Delta E_T2-T1 = 192 meV), Table 1 #page=3'
+- id: R4-03
+  paper: shizu-2022
+  material: DABNA-1
+  metric: Delta_E_ST_EOM_CCSD
+  value: 0.241 eV (raw) / 0.180 eV (shifted)
+  condition: 'EOM-CCSD/6-31G S1-T1 gap, #page=2-3'
+- id: R4-REUSE-01
+  paper: shizu-2022
+  material: DABNA-1
+  metric: k_RISC_exp_ref
+  value: 1.0e4 s^-1
+  condition: data-reuse pointer -> R1-04 (hatakeyama-2016#page=3-4)
+  is_data_reuse_ref: true
+- id: R5-01
+  paper: hall-2022-correlation
+  material: DABNA-1
+  metric: Delta_E_ST_TD_B3LYP
+  value: 0.49 eV
+  condition: 'Vertical TD-B3LYP/6-31G(d), #page=15,22'
+- id: R5-02
+  paper: hall-2022-correlation
+  material: DABNA-1
+  metric: Delta_E_ST_SCS_CC2
+  value: 0.16 eV
+  condition: 'Vertical SCS-CC2/cc-pVDZ (S1=3.26, T1=3.10 eV), Table 2 #page=22'
+- id: R5-03
+  paper: hall-2022-correlation
+  material: DABNA-2
+  metric: Delta_E_ST_SCS_CC2
+  value: 0.14 eV
+  condition: 'Vertical SCS-CC2/cc-pVDZ vs TD-B3LYP 0.42 eV, #page=15'
+- id: R5-04
+  paper: hall-2022-correlation
+  material: 35-emitter MR-TADF set
+  metric: MAD_Delta_E_ST
+  value: 0.04 eV (SCS-CC2) vs 0.29 eV (TD-B3LYP)
+  condition: 'Table 1 statistical benchmark across 35 MR-TADF emitters, #page=15'
